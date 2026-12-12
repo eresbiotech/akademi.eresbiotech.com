@@ -62,6 +62,72 @@
 .safe-outline{position:absolute;top:14%;bottom:35%;left:6%;right:12%;border:2px dashed #167b53;background:#3dbb6309}
 #safe-toggle[aria-pressed=true]{background:#e4f0e7;border-color:#589b76}
 
+
+/* V3 — scientific cinema. Important copy stays safe; imagery is deliberately full bleed. */
+.stage{--ink:#18333b;--accent:#156b70;background:#edf3f1;color:var(--ink)}
+.stage:before{background:radial-gradient(ellipse at 74% 70%,#d1e6e7 0%,transparent 62%),radial-gradient(ellipse at 0% 22%,#f1e9f9 0%,transparent 54%),linear-gradient(155deg,#fffdf8,#e6efeb)}
+.stage:after{display:none}
+.brand{top:14.6%;left:8%;right:13%;height:4.4%;border:0;padding:0;z-index:5}
+.brand img{width:25cqw;height:7cqw}.brand span{font-size:2.6cqw;letter-spacing:.12em}
+.scene-text{top:20.2%;left:8%;right:14%;height:auto;min-height:0;overflow:visible;z-index:5}
+.scene-kicker{font-size:2.7cqw;letter-spacing:.09em;margin:0 0 1.2cqw;color:#496a6d}
+.scene-title{font-size:7.6cqw;font-weight:760;line-height:1.02;letter-spacing:-.045em;color:#142d35}
+.scene-title em{color:#176b70}
+.scene-sub{font-size:3.5cqw;font-weight:550;color:#3f5b62;margin:1.6cqw 0 0;line-height:1.25}
+.visual{position:absolute;left:0;right:0;top:30.8%;height:69.2%;background:transparent;overflow:hidden;border:0;border-radius:0;box-shadow:none;z-index:1}
+.model{position:absolute;inset:0;overflow:visible}
+#ex-universe{position:absolute;left:-4%;top:-4%;width:108%;height:88%;transform-origin:50% 45%;transform:scale(1.15);filter:saturate(1.13) contrast(1.035);mix-blend-mode:multiply;mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 78%,transparent 100%);-webkit-mask-image:linear-gradient(to bottom,transparent 0%,#000 14%,#000 78%,transparent 100%)}
+.stage[data-scene="dna"] #ex-universe{transform:scale(1.42) rotate(-19deg);transform-origin:50% 43%;top:-5%}
+.stage[data-scene="cell"] #ex-universe{transform:scale(1.14);top:-4%}
+.stage[data-scene="protein"] #ex-universe{transform:scale(1.22) rotate(8deg);top:-5%}
+.visual-label{left:8%;top:42.5%;bottom:auto;max-width:76%;font-size:2.7cqw;line-height:1.2;font-weight:650;color:#33575d;background:#f7fbf5e8;border:0;border-left:2px solid #398d89;border-radius:0;padding:1.3cqw 2cqw;z-index:4;backdrop-filter:blur(8px)}
+.scene-index{position:absolute;left:8%;bottom:10%;font-size:10cqw;font-weight:250;letter-spacing:-.05em;color:#356d702c;z-index:0;pointer-events:none}
+.ambient-orbit{position:absolute;left:-30%;width:160%;height:36%;bottom:-20%;border:1px solid #80a9b239;border-radius:50%;transform:rotate(-19deg);box-shadow:0 0 0 4cqw #a9d7da12,0 0 0 9cqw #a9d7da0b;z-index:0;pointer-events:none}
+.stage[data-scene="dna-task"],.stage[data-scene="data-task"]{--ink:#dff5ee;background:#102d39}
+.stage[data-scene="dna-task"]:before,.stage[data-scene="data-task"]:before{background:radial-gradient(ellipse at 90% 70%,#246470 0%,transparent 53%),linear-gradient(145deg,#172d3b,#102e3c 65%,#163f48)}
+.stage[data-scene="dna-task"] .scene-title,.stage[data-scene="data-task"] .scene-title{color:#f4fcf7}
+.stage[data-scene="dna-task"] .scene-title em,.stage[data-scene="data-task"] .scene-title em{color:#9ce9d1}
+.stage[data-scene="dna-task"] .scene-sub,.stage[data-scene="data-task"] .scene-sub{color:#d7e9e6}
+.stage[data-scene="dna-task"] .scene-kicker,.stage[data-scene="data-task"] .scene-kicker{color:#a2d8d3}
+.stage[data-scene="dna-task"] .brand img,.stage[data-scene="data-task"] .brand img{content:url("/assets/logo-light.svg")}
+.stage[data-scene="dna-task"] .brand span,.stage[data-scene="data-task"] .brand span b,.stage[data-scene="dna-task"] .brand span b{color:#b7d8d5}
+.stage[data-scene="data-task"] .brand span{color:#b7d8d5}
+.stage[data-scene="dna-task"] .visual,.stage[data-scene="data-task"] .visual{top:34%;height:66%;left:0;right:0;overflow:visible}
+.stage[data-scene="dna-task"] .demo,.stage[data-scene="data-task"] .demo{position:absolute;inset:0;display:block;padding:3cqw 14% 0 8%;background:transparent;color:#dceeea}
+.demo h3{font-size:3.2cqw;color:#b8e4d9;margin:0 0 2.3cqw;font-weight:600;line-height:1.2}
+#dna-demo .seq-label{color:#b8d5d3;font-size:2.8cqw;line-height:1.2;margin:0 0 1.1cqw}
+#dna-demo>div{margin-bottom:2cqw}
+.seq{gap:.7cqw}.seq b{height:6.1cqw;background:#244854;color:#ddf5eb;border:1px solid #52828a;border-radius:1.1cqw;font-size:3.7cqw}
+.seq .found{background:#b5f0cf;color:#153d38;border:2px solid #e1ffed;box-shadow:0 0 5cqw #7ceccf55}
+.feedback{font-size:3.4cqw;color:#b4f3da;font-weight:650;line-height:1.25;min-height:0;margin:1.1cqw 0 0}
+#r-demo{padding-top:1.6cqw!important}
+#r-demo h3{display:none}
+.chart{height:24cqw;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:2cqw;border-bottom:1px solid #95c5c66b;margin:0 0 2.8cqw;padding:0;align-items:stretch;background:repeating-linear-gradient(to top,transparent 0,transparent calc(25% - 1px),#84b8bf26 25%)}
+.barcol{display:block;position:relative;height:100%;font-size:3cqw;color:#e3f7ee}
+.barcol i{position:absolute;bottom:0;left:12%;width:76%;height:calc(var(--v)*7.4%);border-radius:1.1cqw 1.1cqw 0 0;background:linear-gradient(0deg,#377f95,#9ce7d6);box-shadow:0 0 2cqw #94e5d42e}
+.barcol span{position:absolute;bottom:calc(var(--v)*7.4% + .6cqw);left:0;right:0;text-align:center;font-size:3cqw}
+.barcol small{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:2.5cqw;color:#bbdad8;padding-top:.5cqw}
+.barcol.dim{opacity:.17}
+#r-demo .seq-label{font-size:3cqw;color:#bde0d9;margin:3.8cqw 0 0}
+.slider{background:#42616b;margin:1.5cqw 0 1.8cqw;height:1.3cqw}
+.slider:before{background:#94d9c4}.slider:after{background:#b7f0d3;width:3.5cqw;height:3.5cqw;box-shadow:0 0 3cqw #a7f4d75e}
+.mira{top:61.8%;left:8%;right:14%;height:auto;padding:0;border:0;display:block;z-index:5}
+.mira b{display:none}.mira span{font-size:2.6cqw;color:#b3d7d5;line-height:1.2;font-weight:500}
+.stage[data-scene="end"]:before{background:linear-gradient(140deg,#f5f8f2,#d5e8e6)}
+.stage[data-scene="end"] .scene-text{top:20.2%;height:auto}
+.stage[data-scene="end"] .scene-title{font-size:8.4cqw}
+.stage[data-scene="end"] .visual{top:33%;height:67%;left:0;right:0;background:transparent;overflow:hidden}
+.stage[data-scene="end"] .model{display:block;opacity:.68}
+.stage[data-scene="end"] #ex-universe{top:18%;left:17%;width:100%;height:95%;transform:scale(1.28) rotate(-12deg);mask-image:linear-gradient(160deg,transparent 0%,transparent 24%,#000 50%,#000 80%,transparent 100%);-webkit-mask-image:linear-gradient(160deg,transparent 0%,transparent 24%,#000 50%,#000 80%,transparent 100%)}
+.stage[data-scene="end"] .visual-label{display:none}
+.stage[data-scene="end"] .demo{position:absolute;inset:0;display:block;background:transparent;padding:0;z-index:5}
+.stage[data-scene="end"] .end-invite{position:absolute;left:8%;right:14%;top:12%;padding:3.6cqw 0;border:0;border-top:1px solid #759d95;max-width:76%}
+.end-invite p{font-size:3.9cqw;color:#3e6264;line-height:1.2;margin:0 0 2.6cqw}
+.end-invite strong{font-size:6.2cqw;line-height:1.08;color:#175b63;letter-spacing:-.04em}
+.stage[data-scene="end"] .footer{top:57.8%;left:8%;right:14%;font-size:3.4cqw;color:#234d53;z-index:6;white-space:nowrap}
+.visual-enter{animation:cinema-in .48s ease-out both}@keyframes cinema-in{from{opacity:.3;transform:translateY(1.2cqw) scale(1.025)}to{opacity:1;transform:translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){.visual-enter{animation:none}}
+
 </style>
 </head>
 <body>
@@ -79,16 +145,16 @@
 <div class="stage-shell studio-full" id="stage-shell">
 <div class="stage" id="stage" data-scene="dna" aria-label="9:16 reklam sahnesi">
 <div class="brand"><img src="/images/logos/Eres_Yatay_AcikZemin.svg" alt="ERES Biotech"><span>EXPLORE <b> / 2026</b></span></div>
-<div class="scene-text" id="scene-text"><p class="scene-kicker" id="kicker">YAŞAM BİLİMLERİ</p><h2 class="scene-title" id="title">Bilimi sadece okuma.<br><em>Kurcala.</em></h2><p class="scene-sub" id="subtitle">Biyoinformatiğin dünyasını deneyimle.</p></div>
+<div class="scene-text" id="scene-text"><p class="scene-kicker" id="kicker">YAŞAM BİLİMLERİ</p><h2 class="scene-title" id="title">DNA’yı sadece okuma.<br><em>Kurcala.</em></h2><p class="scene-sub" id="subtitle">Biyoinformatiğin dünyasını deneyimle.</p></div>
 <div class="visual" id="visual">
 <div class="model" id="model"><canvas id="ex-universe" width="640" height="500" aria-label="Etkileşimli bilimsel model"></canvas><div class="visual-label" id="model-label">B-form DNA · Temsili model</div></div>
-<div class="demo hidden" id="dna-demo"><h3>Bir harf, iki dizi.</h3><div><div class="seq-label">Referans</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b>A</b><b>C</b><b>G</b><b>T</b></div></div><div><div class="seq-label">Örnek</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b id="base">G</b><b>C</b><b>G</b><b>T</b></div></div><p class="feedback" id="dna-feedback">Farklı bazı bul.</p><div class="seq-label">Temsili dizi</div></div>
-<div class="demo hidden" id="r-demo"><h3>Grafiğin arkasındaki veri</h3><div class="chart" id="chart"></div><div class="seq-label">Gösterim eşiği: <b id="threshold">0</b></div><div class="slider" id="slider"></div><p class="feedback" id="r-feedback">6 gen görünür.</p><div class="seq-label">Temsili veri · Görsel filtre</div></div>
+<div class="demo hidden" id="dna-demo"><h3>Bir harf, iki dizi.</h3><div><div class="seq-label">Referans</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b>A</b><b>C</b><b>G</b><b>T</b></div></div><div><div class="seq-label">Örnek</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b id="base">G</b><b>C</b><b>G</b><b>T</b></div></div><p class="feedback" id="dna-feedback">Farklı bazı bul.</p></div>
+<div class="demo hidden" id="r-demo"><h3>Grafiğin arkasındaki veri</h3><div class="chart" id="chart"></div><div class="seq-label">Gösterim eşiği: <b id="threshold">0</b></div><div class="slider" id="slider"></div><p class="feedback" id="r-feedback">6 gen görünür.</p></div>
 <div class="demo hidden" id="routes-demo"><div class="route-card"><b>Biyoinformatiğe Giriş</b><small>Omik veriler · Araştırma mantığı</small></div><div class="route-card active"><b>R ile Biyolojik Veri Analizi</b><small>Kendi verini keşfet →</small></div><div class="route-card"><b>Protein Modelleme</b><small>Moleküler yapıları incele</small></div></div>
-<div class="demo hidden" id="end-demo"><div class="end-invite"><span class="end-rule"></span><p>Ücretsiz bilimsel keşif.<br>Üyelik gerektirmez.</p><strong>Explore’u şimdi dene →</strong></div></div>
+<div class="demo hidden" id="end-demo"><div class="end-invite"><p>Ücretsiz. Üyelik gerektirmez.</p><strong>Explore’u dene →</strong></div></div>
 </div>
 <div class="mira" id="mira"><b>Mira’nın notu</b><span id="mira-text">Birlikte kurcalayarak başlayalım mı?</span></div>
-<div class="footer" id="footer">ERES Biyoinformatik Akademi</div><div class="safe-guide" id="safe-guide" hidden aria-hidden="true"><div class="unsafe-top">ÜST ARAYÜZ</div><div class="unsafe-bottom">AÇIKLAMA / CTA ARAYÜZÜ</div><div class="unsafe-right">♥<br>◯<br>↗</div><div class="safe-outline"></div></div>
+<div class="footer" id="footer">ERES Biyoinformatik Akademi</div><div class="scene-index" id="scene-index" aria-hidden="true">01 / 06</div><div class="ambient-orbit" aria-hidden="true"></div><div class="safe-guide" id="safe-guide" hidden aria-hidden="true"><div class="unsafe-top">ÜST ARAYÜZ</div><div class="unsafe-bottom">AÇIKLAMA / CTA ARAYÜZÜ</div><div class="unsafe-right">♥<br>◯<br>↗</div><div class="safe-outline"></div></div>
 </div></div>
 </main>
 <!-- Private control bridge for the existing Explore renderer. Not visible in the recording. -->
@@ -102,19 +168,12 @@
 (function(){
 "use strict";
 const $=id=>document.getElementById(id);
-const scenes=[
- {id:"dna",from:0,to:3.2,kicker:"YAŞAM BİLİMLERİ",title:"Bilimi sadece okuma.<br><em>Kurcala.</em>",sub:"Biyoinformatiğin dünyasını deneyimle.",model:"dna",label:"B-form DNA · Temsili model",mira:"Birlikte kurcalayarak başlayalım mı?"},
- {id:"cell",from:3.2,to:5.8,kicker:"01 / KEŞFET",title:"Bir hücrenin<br><em>içine bak.</em>",sub:"Biyolojik yapıların ardındaki verileri düşün.",model:"cell",label:"Ökaryotik hücre · Temsili model",mira:"Her yapının anlatacağı bir hikâye var."},
- {id:"protein",from:5.8,to:8.5,kicker:"02 / İNCELE",title:"Proteinin yapısını<br><em>keşfet.</em>",sub:"Diziden moleküler yapıya.",model:"protein",label:"Crambin · PDB 1CRN · Cα omurgası",mira:"Görünüş kadar bilimsel kanıt da önemli."},
- {id:"dna-task",from:8.5,to:11.2,kicker:"03 / DENE",title:"Küçük bir fark.<br><em>Yeni bir soru.</em>",sub:"DNA dizilerini karşılaştır.",demo:"dna-demo",mira:"İşte burada, bir baz değişmiş!"},
- {id:"data-task",from:11.2,to:14.3,kicker:"04 / ANALİZ ET",title:"Verilerle<br><em>çalışmaya başla.</em>",sub:"Bir filtre, grafiği nasıl değiştirir?",demo:"r-demo",mira:"Neyi gördüğümüz, nasıl baktığımıza bağlı."},
- {id:"end",from:14.3,to:18,kicker:"KEŞFE DAVET",title:"Biyoinformatiği<br><em>deneyerek keşfet.</em>",sub:"Kendi araştırmana uygun öğrenme rotasını bul.",demo:"end-demo",mira:"",footer:"akademi.eresbiotech.com"}
-];
-const values=[3,8,5,10,2,7];values.forEach((v,i)=>{const col=document.createElement("div");col.className="barcol";col.dataset.value=String(v);const label=document.createElement("span");label.textContent=String(v);const bar=document.createElement("i");bar.style.height=(v*8)+"%";const name=document.createElement("small");name.textContent="G"+(i+1);col.append(label,bar,name);$("chart").append(col);});
+const scenes=[{"id":"dna","from":0,"to":3.1,"kicker":"ERES / BİYOİNFORMATİK","title":"DNA’yı sadece okuma.<br><em>Kurcala.</em>","sub":"Biyoinformatiği deneyimle.","model":"dna","label":"B-DNA · İdealize model","mira":""},{"id":"cell","from":3.1,"to":5.7,"kicker":"01 / HÜCRESEL KEŞİF","title":"Hücrenin<br><em>içine bak.</em>","sub":"Biyolojik sistemleri keşfet.","model":"cell","label":"Ökaryotik hücre · Temsili model","mira":""},{"id":"protein","from":5.7,"to":8.4,"kicker":"02 / YAPISAL BİYOİNFORMATİK","title":"Diziden<br><em>üç boyutlu yapıya.</em>","sub":"Gerçek bir protein yapısını incele.","model":"protein","label":"Crambin · PDB 1CRN · Cα omurgası","mira":""},{"id":"dna-task","from":8.4,"to":11.3,"kicker":"03 / DİZİ ANALİZİ","title":"Bir baz değişirse<br><em>ne olur?</em>","sub":"Dizileri karşılaştır. Farkı bul.","demo":"dna-demo","mira":"Temsili DNA dizisi · Araştırmanın ilk adımı"},{"id":"data-task","from":11.3,"to":14.3,"kicker":"04 / BİYOLOJİK VERİ","title":"Veriyi<br><em>kendin incele.</em>","sub":"Filtrele. Görselleştir. Sorgula.","demo":"r-demo","mira":"Temsili ekspresyon verisi · Görsel filtre"},{"id":"end","from":14.3,"to":18,"kicker":"ERES EXPLORE","title":"Biyoinformatiğe<br><em>ilk adımını at.</em>","sub":"Kendi araştırmana uygun öğrenme rotasını keşfet.","model":"protein","demo":"end-demo","label":"Crambin · 1CRN","mira":"","footer":"akademi.eresbiotech.com"}];
+const values=[3,8,5,10,2,7];values.forEach((v,i)=>{const col=document.createElement("div");col.className="barcol";col.dataset.value=String(v);const label=document.createElement("span");label.textContent=String(v);const bar=document.createElement("i");col.style.setProperty("--v",String(v));const name=document.createElement("small");name.textContent="G"+(i+1);col.append(label,bar,name);$("chart").append(col);});
 let frame=0,countdown=0,begin=0,current=-1,playing=false,active=false;
 function modelMotion(on){const b=$("ex-motion");const paused=b.getAttribute("aria-pressed")==="true";if(on===paused)b.click();}
 function enter(index){
- const s=scenes[index];current=index;$("stage").dataset.scene=s.id;
+ const s=scenes[index];current=index;$("stage").dataset.scene=s.id;$("scene-index").textContent=String(index+1).padStart(2,"0")+" / 06";
  $("kicker").textContent=s.kicker;$("title").innerHTML=s.title;$("subtitle").textContent=s.sub;$("mira-text").textContent=s.mira;$("mira").hidden=!s.mira;$("footer").textContent=s.footer||"ERES Biyoinformatik Akademi";
  $("model").classList.toggle("hidden",!s.model);["dna-demo","r-demo","routes-demo","end-demo"].forEach(id=>$(id).classList.toggle("hidden",s.demo!==id));
  if(s.model){document.querySelector('[data-universe="'+s.model+'"]').click();$("model-label").textContent=s.label;modelMotion(true);}
@@ -122,12 +181,13 @@ function enter(index){
  $("scene-text").classList.remove("fade");void $("scene-text").offsetWidth;$("scene-text").classList.add("fade");
  $("base").classList.remove("found","pulse");$("dna-feedback").textContent="Farklı bazı bul.";
  setThreshold(0);
+ $("visual").classList.remove("visual-enter");void $("visual").offsetWidth;$("visual").classList.add("visual-enter");
 }
 function setThreshold(v){$("threshold").textContent=v;$("slider").style.setProperty("--v",(v*10)+"%");let count=0;document.querySelectorAll("#chart .barcol").forEach(n=>{const show=Number(n.dataset.value)>=v;n.classList.toggle("dim",!show);if(show)count++;});$("r-feedback").textContent=count+" gen görünür.";}
 function showTime(t){const i=Math.max(0,scenes.findIndex(s=>t>=s.from&&t<s.to));if(i!==current)enter(i);const elapsed=t-scenes[i].from;if(scenes[i].id==="dna-task"&&elapsed>.8&&!$("base").classList.contains("found")){$("base").classList.add("found","pulse");$("dna-feedback").textContent="5. baz: A → G farkı!";}if(scenes[i].id==="data-task")setThreshold(Math.min(8,Math.max(0,Math.floor((elapsed-.35)*3.4))));$("progress").style.width=Math.min(100,t/18*100)+"%";}
 function stop(){cancelAnimationFrame(frame);clearInterval(countdown);playing=false;active=false;$("start").disabled=false;}
 function reset(){stop();enter(0);modelMotion(false);$("progress").style.width="0%";$("status").textContent="Hazır. Sahne 1 gösteriliyor.";}
-function tick(now){if(!playing)return;const t=(now-begin)/1000;if(t>=18){stop();$("progress").style.width="100%";$("status").textContent="Bitti. Ekran kaydını durdurabilirsiniz.";return;}showTime(t);$("status").textContent="Oynatılıyor · "+t.toFixed(1)+" / 18 sn";frame=requestAnimationFrame(tick);}
+function tick(now){if(!playing)return;const t=(now-begin)/1000;if(t>=18){stop();$("progress").style.width="100%";$("status").textContent="Bitti. Ekran kaydını durdurabilirsiniz.";modelMotion(false);return;}showTime(t);$("status").textContent="Oynatılıyor · "+t.toFixed(1)+" / 18 sn";frame=requestAnimationFrame(tick);}
 function start(){if(active)return;reset();setSafe(false);active=true;$("start").disabled=true;let n=3;$("status").textContent="Başlıyor: "+n;countdown=setInterval(()=>{n--;if(n>0){$("status").textContent="Başlıyor: "+n;return;}clearInterval(countdown);playing=true;begin=performance.now();enter(0);frame=requestAnimationFrame(tick);},1000);}
 function setSafe(on){$("safe-guide").hidden=!on;$("safe-toggle").setAttribute("aria-pressed",String(on));} $("safe-toggle").addEventListener("click",()=>setSafe($("safe-guide").hidden));$("start").addEventListener("click",start);$("reset").addEventListener("click",reset);
 $("full").addEventListener("click",async()=>{try{await $("stage-shell").requestFullscreen();$("status").textContent="Tam ekran. Başlatmak için Space; çıkmak için Esc.";}catch(e){$("status").textContent="Tam ekran açılamadı. Seçili ekran bölgesini kaydedin.";}});
