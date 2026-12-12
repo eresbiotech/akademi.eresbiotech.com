@@ -14,14 +14,15 @@
       <div class="ex-canvas-wrap">
         <canvas id="ex-universe" width="640" height="500" role="img" aria-label="Döndürülebilir, temsili üç boyutlu DNA sarmalı">DNA, hücre ve protein modellerinin kavramsal görselleştirmesi.</canvas>
         <span class="ex-crosshair" aria-hidden="true">+</span>
-        <div class="ex-scene-label"><span id="ex-scene-index">01 / 03</span><strong id="ex-scene-title">DNA · Çift sarmal</strong><small id="ex-scene-fact">Baz çiftleri genetik bilginin yapı taşlarıdır.</small></div>
+        <div class="ex-scene-label"><span id="ex-scene-index">01 / 03</span><strong id="ex-scene-title">DNA · B-form çift sarmal</strong><small id="ex-scene-fact">Baz çiftleri ve şeker-fosfat omurgasının temsili modeli.</small></div>
       </div>
       <div class="ex-scene-tabs" aria-label="Görselleştirme katmanı">
         <button type="button" data-universe="dna" aria-pressed="true"><span>01</span> DNA’yı çevir</button>
         <button type="button" data-universe="cell" aria-pressed="false"><span>02</span> Hücreye bak</button>
         <button type="button" data-universe="protein" aria-pressed="false"><span>03</span> Proteini incele</button>
       </div>
-      <div class="ex-scene-controls"><button type="button" id="ex-turn-left" aria-label="Modeli sola döndür">↶</button><span>Dokunun, sürükleyin, döndürün.</span><button type="button" id="ex-turn-right" aria-label="Modeli sağa döndür">↷</button><span class="ex-scene-caption">Temsili model</span></div><p class="ex-scene-mira"><span class="ex-mira-label">Mira’nın ipucu</span><span id="ex-mira-scene" aria-live="polite">İki ipliğin birbirine nasıl sarıldığını fark ettin mi? Biraz çevir, başka bir açıdan bak.</span></p>
+      <div class="ex-scene-controls"><button type="button" id="ex-turn-left" aria-label="Modeli sola döndür">↶</button><span>Dokunun, sürükleyin, döndürün.</span><button type="button" id="ex-turn-right" aria-label="Modeli sağa döndür">↷</button><span class="ex-scene-caption">Bilimsel görselleştirme</span></div><p class="ex-scene-mira"><span class="ex-mira-label">Mira’nın ipucu</span><span id="ex-mira-scene" aria-live="polite">İki ipliğin birbirine nasıl sarıldığını fark ettin mi? Biraz çevir, başka bir açıdan bak.</span></p>
+      <div id="ex-model-legend" class="ex-model-legend" aria-label="Model açıklaması"><div data-model-legend="dna"><span><i style="background:#84d4bc"></i> Omurga</span><span><i style="background:#e6b372"></i> Baz çiftleri</span><small>İdealize B-DNA · Atomik model değildir.</small></div><div data-model-legend="cell" hidden><span><i style="background:#b9a8e8"></i> Çekirdek</span><span><i style="background:#e6b372"></i> Mitokondri</span><span><i style="background:#73a9bf"></i> ER</span><span><i style="background:#b69bd0"></i> Golgi</span><small>Temsili ökaryotik hücre · Ölçekli değildir.</small></div><div data-model-legend="protein" hidden><span><i style="background:#b9a8e8"></i> Heliks</span><span><i style="background:#e6b372"></i> Beta tabaka</span><span><i style="background:#84d4bc"></i> Bağlantı bölgeleri</span><small>Cα omurgası · <a href="https://www.rcsb.org/structure/1CRN" target="_blank" rel="noopener noreferrer">RCSB PDB: 1CRN ↗</a></small></div></div>
       <noscript><p>Bilimsel modelleri etkileşimli keşfetmek için JavaScript'i etkinleştirin.</p></noscript>
     </div>
   </header>
@@ -245,6 +246,17 @@
 @media(max-width:850px){.ex26 .ex-immersive h1{font-size:clamp(2.4rem,7.5vw,3.8rem)}}
 @media(max-width:400px){.ex-scene-tabs button{font-size:.72rem;padding:7px 3px}.ex-mira-more{align-items:flex-start;padding:14px;gap:12px}.ex-mira-monogram{flex-basis:42px;height:42px;font-size:24px}}
 
+
+/* Bio studio: airy exhibit detail without competing with the models. */
+.ex-canvas-wrap{aspect-ratio:1.18;background:#f7f4ef}
+.ex-scene-label{background:#fffdf6e8;backdrop-filter:blur(8px)}
+.ex-model-legend{margin:0 12px 12px;padding:10px 12px;border:1px solid #e1e6df;border-radius:10px;background:#fffefb;font-size:.77rem;color:#3d5758}
+.ex-model-legend>div{display:flex;align-items:center;flex-wrap:wrap;gap:7px 12px}
+.ex-model-legend span{display:inline-flex;align-items:center;gap:5px;white-space:nowrap}
+.ex-model-legend i{width:9px;height:9px;border-radius:50%;display:inline-block;border:1px solid #52666b35}
+.ex26 .ex-model-legend small{flex-basis:100%;margin:2px 0 0;color:#53686b;font-size:.75rem}
+.ex-model-legend a{font-weight:700;text-decoration:underline}
+@media(max-width:850px){.ex-canvas-wrap{aspect-ratio:1.3}}
 </style>
 <script>
 (function(){
@@ -260,5 +272,5 @@ root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{ro
 root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
 })();
 </script>
-<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-mira" defer></script>
+<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-biostudio" defer></script>
 {{ end }}
