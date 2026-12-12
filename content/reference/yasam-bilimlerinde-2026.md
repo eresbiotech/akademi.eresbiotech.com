@@ -26,6 +26,8 @@ sources = ["[2026: Research in Review — Nature Biotechnology](https://www.natu
 
 {{< annual-review-2026 mode="science" >}}
 
+**[ERES 2026 Explore: İnteraktif bilimsel keşif deneyimini açın →](/eres-2026-explore/)**
+
 ## 01 · Yapay zekâ: Biyolojiyi okumaktan tasarlamaya
 
 Yapay zekâ artık sadece kod yazmak veya veri analiz etmek için kullanılmıyor. Genom dizilerini modellemek, protein tasarlamak ve yeni biyolojik hipotezler geliştirmek de mümkün hâle geliyor. [Evo 2 çalışması](https://pubmed.ncbi.nlm.nih.gov/41781614/) bu dönüşümün dikkat çekici örneklerinden biri.
