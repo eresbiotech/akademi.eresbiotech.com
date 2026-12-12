@@ -2,7 +2,7 @@
 {{- $checkout := .Params.checkout_url -}}
 {{- $support := partial "support/whatsapp-url.html" (dict "message" "Merhaba, 7 program + 5 saat bire bir mentörlük Full Access paketi hakkında bilgi almak istiyorum.") -}}
 {{- $visual := resources.Get "images/course-proof/intro-course-geo2r-r.jpg" -}}
-<link rel="stylesheet" href="{{ "css/cyber-monday-2026.css" | relURL }}?v=20261212-3">
+<link rel="stylesheet" href="{{ "css/cyber-monday-2026.css" | relURL }}?v=20261212-4">
 <div class="cm-sale">
   <div class="container cm-topline">
     <a href="{{ "/" | relURL }}">ERES Akademi</a><span aria-hidden="true">/</span>
@@ -15,7 +15,8 @@
         <h1 id="cm-page-title">Biyoinformatikte kendi yolunu çiz. <em>Tek başına değil.</em></h1>
         <p class="cm-hero-lead">7 asenkron program, 5 saat bire bir mentörlük ve derslerde canlı destek. Hangi sırayla ilerleyeceğini ve takıldığında kime soracağını bilerek.</p>
         <p class="cm-hero-price">{{ .Params.price }}</p>
-        <p class="cm-hero-start"><strong>7 programa 2 yıl erişim.</strong> Kayıt sonrası kişiye özel başlangıç.</p>
+        <p class="cm-hero-value"><strong>7 program · 5 saat bire bir mentörlük · 2 yıl erişim</strong></p>
+        <p class="cm-hero-start">Kayıt sonrası kişiye özel başlangıç.</p>
         {{ with .Params.mentorship_capacity }}<p class="cm-hero-start" style="font-size:16px;margin:8px 0 16px"><strong>Yeni dönem kontenjanı: {{ . }} kişi</strong></p>{{ end }}
         <div class="cm-hero-actions">
           <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
@@ -40,6 +41,8 @@
     </div>
   </section>
 
+
+  <section class="cm-intro-note" aria-label="Programın amacı"><div class="container"><p>Biyoinformatik öğrenirken herkesin ihtiyaçları, araştırma alanı ve ilerleme hızı farklıdır. Bu nedenle eğitimlerimizi bire bir mentörlükle birleştirdik.{{ with .Params.mentorship_capacity }} Her katılımcıya yeterli zaman ayırabilmek için yeni dönem kontenjanımızı {{ . }} kişiyle sınırlı tutuyoruz.{{ end }}</p></div></section>
 
   {{ with .Params.campaign_image }}
   <section class="cm-feature-showcase" aria-label="Mentörlü program görseli">
@@ -143,12 +146,16 @@
             <a href="{{ $programUrl }}" aria-label="{{ .title }} programının detaylarını inceleyin">Program detayları <span aria-hidden="true">↗</span></a>
           </div></details>
         {{ end }}
+        <article class="cm-course cm-package-summary">
+          <p class="cm-course-label">Mentörlü Full Access</p>
+          <h3>Yedi programın tamamı bir arada.</h3>
+          <p>2 yıl erişim · 5 saat bire bir mentörlük · WhatsApp desteği</p>
+          <strong class="cm-summary-price">{{ .Params.price }}</strong>
+          <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
+        </article>
       </div>
       <p class="cm-program-footnote">Bu liste programların konu kapsamını özetler; kesin modül, video veya uygulama sayısı taahhüdü değildir. Ayrıntılar için eğitim sayfalarını inceleyebilirsiniz.</p>
-      <div class="cm-section-action">
-        <div><strong>Yedi programın tamamı bir arada.</strong><p>Önce 2 saat bire bir, derslerde canlı destek, sonrasında 3 saat bire bir mentörlük.</p></div>
-        <a class="cm-button cm-button-dark" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
-      </div>
+
     </div>
   </section>
 
@@ -211,7 +218,7 @@
 
   <section class="cm-section cm-section-faq" id="sorular" aria-labelledby="cm-faq-title">
     <div class="container cm-faq-grid">
-      <div><p class="cm-kicker">SIK SORULAN SORULAR</p><h2 id="cm-faq-title">Karar vermeden önce bilmeniz gerekenler.</h2><p>Başka sorunuz varsa WhatsApp üzerinden yazabilirsiniz.</p><a class="cm-text-link" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Yazılı destek alın <span aria-hidden="true">↗</span></a></div>
+      <div class="cm-faq-aside"><p class="cm-kicker">SIK SORULAN SORULAR</p><h2 id="cm-faq-title">Karar vermeden önce bilmeniz gerekenler.</h2><p>Başka sorunuz varsa WhatsApp üzerinden yazabilirsiniz.</p><a class="cm-text-link" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Yazılı destek alın <span aria-hidden="true">↗</span></a><div class="cm-faq-price"><span>Mentörlü Full Access</span><strong>{{ .Params.price }}</strong><p>7 program · 5 saat bire bir · 2 yıl erişim</p><a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır</a></div></div>
       <div class="cm-faq-list">
         {{ range $i, $faq := .Params.faqs }}<details open><summary>{{ $faq.question }}</summary><div class="cm-faq-answer">{{ $faq.answer }}</div></details>{{ end }}
       </div>
@@ -225,7 +232,7 @@
         <h2 id="cm-final-title">Bir sonraki analize, daha hazırlıklı başlayın.</h2>
         <p>Yedi asenkron program. Öncesinde 2 saat bire bir hazırlık, öğrenirken canlı destek, bitirdikten sonra 3 saat bire bir değerlendirme. Toplam 5 saat kişisel mentörlük, tek pakette.</p>
       </div>
-      <div class="cm-final-action"><span>MENTÖRLÜ FULL ACCESS FİYATI</span><strong>{{ .Params.price }}</strong><a class="cm-button cm-button-gold cm-button-full" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a><small>7 programa 2 yıl erişim · Güvenli ödeme: ERES Kampüs / Payhip</small></div>
+      <div class="cm-final-action"><span>MENTÖRLÜ FULL ACCESS FİYATI</span><strong>{{ .Params.price }}</strong><a class="cm-button cm-button-gold cm-button-full" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a><small>7 programa 2 yıl erişim · Güvenli ödeme: ERES Kampüs / Payhip</small><a class="cm-exit-link" href="{{ "program-paketleri/" | relURL }}">Şimdi değilse diğer programlara göz atın →</a></div>
     </div>
   </section>
   <div class="cm-mobile-cta" aria-label="Mentörlü paket kayıt bağlantısı"><span><small>7 program + 5 saat bire bir</small><strong>{{ .Params.price }}</strong></span><a href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-payment-provider="eres-kampus">Yerimi ayır</a></div>
