@@ -24,10 +24,10 @@ const initialStatus=by("status");
 function selection(){return document.querySelector('[data-universe][aria-pressed="true"]')?.dataset.universe||"dna";}
 function paused(){return by("ex-motion")?.getAttribute("aria-pressed")==="true";}
 function background(key){return key==="dna"?0xeaf2f4:key==="cell"?0xe5f1ec:0xeeeaf4;}
-function surface(fn,color,opacity=1,nu=56,nv=30){
+function surface(fn,color,opacity=1,nu=56,nv=30,reverse=false){
  const vertexArr=[],faceArr=[];
  for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++)vertexArr.push(fn(i/nu*Math.PI*2,j/nv*Math.PI));
- for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const k=j*(nu+1)+i,l=k+nu+1;faceArr.push(k,k+1,l,k+1,l+1,l);}
+ for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const k=j*(nu+1)+i,l=k+nu+1;if(reverse)faceArr.push(k,l,k+1,k+1,l,l+1);else faceArr.push(k,k+1,l,k+1,l+1,l);}
  // Accumulate smooth area-weighted vertex normals.
  const normals=vertexArr.map(()=>vec(0,0,0));
  for(let i=0;i<faceArr.length;i+=3){
@@ -45,7 +45,7 @@ function ellipsoid(p,r,col,opacity=1,rough=.025,rotation=0){
   const a=1+rough*(Math.sin(u*5+v*3)*Math.sin(v*4)+.5*Math.cos(u*8-v*3));
   const x=r[0]*Math.sin(v)*Math.cos(u)*a,y=r[1]*Math.sin(v)*Math.sin(u)*a,z=r[2]*Math.cos(v)*a;
   return vec(p[0]+x*co-y*si,p[1]+x*si+y*co,p[2]+z);
- },col,opacity,48,26);
+ },col,opacity,48,26,true);
 }
 function torus(p,R,r,col,rotation=0,flatten=.45,open=0){
  const co=Math.cos(rotation),si=Math.sin(rotation);
@@ -123,9 +123,9 @@ function drawMode(key){
  if(!ready)return;
  if(mode===key){annotate(key);return;}
  try{
-  mode=key;host.dataset.scienceMode=key;viewer.clear();viewer.setBackgroundColor(background(key),0);
+  mode=key;host.dataset.scienceMode=key;viewer.resize();viewer.clear();viewer.setBackgroundColor(background(key),0);
   if(key==="cell")cell();else molecule(key);
-  if(studio)viewer.zoom(.87);
+  if(studio)viewer.zoom(1.10);
   viewer.render();
   old.dataset.scientific="true";old.style.visibility="hidden";host.style.visibility="visible";annotate(key);
  }catch(e){console.warn("ERES WebGL fallback",e);fallback();}
@@ -133,7 +133,7 @@ function drawMode(key){
 function tick(now){
  raf=0;
  if(!ready||document.hidden)return;
- if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{viewer.rotate(dt*(studio?.016:.010),"y",0);}catch(e){fallback();return;}}
+ if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{viewer.rotate(dt*(studio ? .012 : .010),"y",0);}catch(e){fallback();return;}}
  if(ready)raf=requestAnimationFrame(tick);
 }
 function schedule(){if(ready&&!raf&&!document.hidden){last=0;raf=requestAnimationFrame(tick);}}
