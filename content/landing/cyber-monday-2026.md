@@ -1,21 +1,17 @@
 ---
-title: "Cyber Monday: 7 Program + 5 Saat Bire Bir Mentörlük ve Canlı Destek"
+title: "Mentörlü Biyoinformatik Full Access | 7 Program + 5 Saat"
 seo_title: "7 Biyoinformatik Programı + 5 Saat Mentörlük ve Canlı Destek | ERES"
-description: "7 asenkron biyoinformatik programı, derslere başlamadan önce 2 saat bire bir mentörlük, derslerde canlı destek ve sonrasında 3 saat mentörlük. Cyber Monday 8.000 TL. 5 kişilik kontenjan, son kayıt 1 Aralık 2026 saat 11.30 (Türkiye)."
-og_title: "7 Program + 5 Saat Bire Bir Mentörlük — Cyber Monday 2026"
-og_description: "Yalnızca 5 kişilik kontenjan. 1 Aralık 2026 saat 11.30’da kayıt kapanıyor. 7 asenkron program, önce 2 saat + sonra 3 saat bire bir mentörlük, derslerde canlı destek: 8.000 TL."
+description: "Yedi asenkron biyoinformatik programı, 5 saat bire bir mentörlük ve planlanan canlı ders desteği. Full Access: 12.500 TL."
+og_title: "Biyoinformatikte kendi yolunu çiz. Tek başına değil. | ERES"
+og_description: "7 asenkron program, 5 saat bire bir mentörlük ve canlı ders desteği. 12.500 TL; kayıt sonrası kişiye özel başlangıç."
 date: 2026-11-26
 draft: false
 type: "landing"
 layout: "cyber-monday"
 url: "/cyber-monday-2026/"
-checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=2VGJlwYNzD"
+checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=nKGvQ8KaBb"
 campaign_image: ""
-price: "8.000 TL"
-regular_bundle_price: "12.500 TL"
-campaign_end: "1 Aralık 2026, saat 11.30 (Türkiye saati)"
-campaign_end_iso: "2026-12-01T11:30:00+03:00"
-seat_limit: 5
+price: "12.500 TL"
 programs:
   - title: "Biyoinformatiğe Giriş ve Büyük Veri"
     slug: "biyoinformatik-giris-egitim-buyuk-veri-kurs"
@@ -95,11 +91,7 @@ faqs:
   - question: "Derslere ne zaman erişebilirim?"
     answer: "Ödeme tamamlandıktan sonra ERES Kampüs hesabınız üzerinden yedi programa erişebilirsiniz. Planlanan 2 saatlik bire bir başlangıç mentörlüğünü tamamladıktan sonra derslerde kendi hızınızda ilerlemeniz önerilir."
   - question: "Sertifika veya katılım belgesi var mı?"
-    answer: "Belge ve tamamlama koşulları programlara göre değişebilir. Ayrıntıları ilgili eğitim sayfalarından inceleyebilirsiniz; bu kampanya ayrı bir resmî yeterlilik veya diploma vaat etmez."
-  - question: "Taksitle satın alabilir miyim?"
-    answer: "Bankanıza veya ödeme sağlayıcısına bağlı taksit seçenekleri sunuluyorsa ödeme ekranında gösterilir. Kesin seçenekler Payhip ödeme adımında görünür."
-  - question: "Kaç kişilik kontenjan var?"
-    answer: "Mentörlük kapasitesi nedeniyle bu kampanya paketi en fazla 5 katılımcıyla sınırlıdır. 5 kişilik kontenjan toplam kapasitedir; anlık kalan kontenjan sayısı değildir. Kontenjan dolarsa son tarih beklenmeden kayıt kapatılır."
-  - question: "Kampanya ne zamana kadar geçerli?"
-    answer: "Bu kampanya 1 Aralık 2026 Salı günü Türkiye saatiyle 11.30’da veya 5 kişilik kontenjan dolduğunda (hangisi önce gerçekleşirse) sona erer. Saat sınırı Türkiye saatidir (UTC+03.00)."
+    answer: "Belge ve tamamlama koşulları programlara göre değişebilir. Ayrıntıları ilgili eğitim sayfalarından inceleyebilirsiniz; bu paket ayrı bir resmî yeterlilik veya diploma vaat etmez."
+  - question: "Mentörlük görüşmelerini ne zaman planlayabiliriz?"
+    answer: "Kayıttan sonra yazılı iletişimle karşılıklı takvim uygunluğuna göre görüşmelerimizi planlarız."
 ---
