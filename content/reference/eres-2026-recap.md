@@ -27,6 +27,8 @@ Bir genin işlevini araştırmak, R ile biyolojik verileri görselleştirmek vey
 
 {{< annual-review-2026 mode="recap" >}}
 
+**[ERES 2026 Explore: İnteraktif bilimsel keşif deneyimini açın →](/eres-2026-explore/)**
+
 ## Yılın favorileri
 
 İncelediğimiz dönemsel eğitim kayıtlarında üç program öne çıktı. Her biri farklı bir araştırma ihtiyacına cevap veriyor.
