@@ -15,6 +15,7 @@ aliases:
 checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=nKGvQ8KaBb"
 campaign_image: ""
 price: "12.500 TL"
+mentorship_capacity: 5
 programs:
   - title: "Biyoinformatiğe Giriş ve Büyük Veri"
     slug: "biyoinformatik-giris-egitim-buyuk-veri-kurs"
