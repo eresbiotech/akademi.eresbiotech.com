@@ -2,15 +2,13 @@
 title: "Mentörlü Biyoinformatik Full Access | 7 Program + 5 Saat"
 seo_title: "7 Biyoinformatik Programı + 5 Saat Mentörlük ve Canlı Destek | ERES"
 description: "Yedi asenkron biyoinformatik programı, 5 saat bire bir mentörlük ve planlanan canlı ders desteği. Full Access: 12.500 TL."
-og_title: "7 Program + 5 Saat Bire Bir Mentörlük | ERES Akademi"
-og_description: "Kendi öğrenme rotanızı oluşturun. 7 biyoinformatik programı, 5 saat bire bir mentörlük ve canlı ders desteği: 12.500 TL."
+og_title: "Biyoinformatikte kendi yolunu çiz. Tek başına değil. | ERES"
+og_description: "7 asenkron program, 5 saat bire bir mentörlük ve canlı ders desteği. 12.500 TL; kayıt sonrası kişiye özel başlangıç."
 date: 2026-11-26
 draft: false
 type: "landing"
 layout: "cyber-monday"
-url: "/mentorlu-biyoinformatik/"
-aliases:
-  - "/cyber-monday-2026/"
+url: "/cyber-monday-2026/"
 checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=2VGJlwYNzD"
 campaign_image: ""
 price: "12.500 TL"
@@ -94,8 +92,6 @@ faqs:
     answer: "Ödeme tamamlandıktan sonra ERES Kampüs hesabınız üzerinden yedi programa erişebilirsiniz. Planlanan 2 saatlik bire bir başlangıç mentörlüğünü tamamladıktan sonra derslerde kendi hızınızda ilerlemeniz önerilir."
   - question: "Sertifika veya katılım belgesi var mı?"
     answer: "Belge ve tamamlama koşulları programlara göre değişebilir. Ayrıntıları ilgili eğitim sayfalarından inceleyebilirsiniz; bu paket ayrı bir resmî yeterlilik veya diploma vaat etmez."
-  - question: "Taksitle satın alabilir miyim?"
-    answer: "Bankanıza veya ödeme sağlayıcısına bağlı taksit seçenekleri sunuluyorsa ödeme ekranında gösterilir. Kesin seçenekler Payhip ödeme adımında görünür."
   - question: "Mentörlük görüşmelerini ne zaman planlayabiliriz?"
     answer: "Kayıttan sonra yazılı iletişimle karşılıklı takvim uygunluğuna göre görüşmelerimizi planlarız."
 ---
