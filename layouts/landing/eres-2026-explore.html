@@ -2,32 +2,32 @@
 <section class="ex26" id="ex26">
   <nav class="ex-crumb" aria-label="Sayfa yolu"><a href="{{ "/reference/" | relURL }}">Reference Hub</a> / ERES 2026 Explore</nav>
   <header class="ex-hero ex-immersive">
-    <div class="ex-hero-copy"><p class="ex-kicker"><span class="ex-live-dot"></span> ERES EXPLORE <span class="ex-edition">/ 2026 EDITION</span></p>
-      <h1>Yaşamın koduna<br><em>dokunun.</em></h1>
-      <p>Bir baz değiştiğinde ne olur? Bir hücreyi veriden nasıl tanırız? Bir protein yapısı bize ne anlatır?</p>
-      <p class="ex-hero-sub">Biyoinformatiğin dünyasına küçük bir giriş. Döndürün, katmanları değiştirin, keşfedin.</p>
-      <a class="ex-primary" href="#ex-stations">İlk keşfe başlayın <span aria-hidden="true">↗</span></a>
+    <div class="ex-hero-copy"><p class="ex-kicker"><span class="ex-live-dot"></span> ERES EXPLORE <span class="ex-edition">/ 2026</span></p>
+      <h1>Bilimi sadece okumayın.<br><em>Kurcalayın.</em></h1>
+      <p>DNA’yı çevirin, veriyi filtreleyin, proteinleri inceleyin. Biyoinformatiğin dünyasına küçük, etkileşimli bir giriş yapın.</p>
+      <p class="ex-hero-sub"><span class="ex-mira-label">Mira’nın keşif notu</span> Ben de ilk başta her şeyi bilmiyordum. Birlikte kurcalayarak başlayalım mı?</p>
+      <a class="ex-primary" href="#ex-stations">Keşif laboratuvarına geçin <span aria-hidden="true">↓</span></a>
       <small>Ücretsiz keşif deneyimi · Üyelik gerekmez</small>
     </div>
     <div class="ex-scene" aria-label="Etkileşimli bilimsel görselleştirme">
-      <div class="ex-scene-head"><span>LIVE / CONCEPT LAB</span><button type="button" id="ex-motion" aria-pressed="false" aria-label="Animasyonu durdur">Ⅱ</button></div>
+      <div class="ex-scene-head"><span>MIRA’NIN KEŞİF LABORATUVARI</span><button type="button" id="ex-motion" aria-pressed="false" aria-label="Animasyonu durdur">Ⅱ</button></div>
       <div class="ex-canvas-wrap">
         <canvas id="ex-universe" width="640" height="500" role="img" aria-label="Döndürülebilir, temsili üç boyutlu DNA sarmalı">DNA, hücre ve protein modellerinin kavramsal görselleştirmesi.</canvas>
         <span class="ex-crosshair" aria-hidden="true">+</span>
         <div class="ex-scene-label"><span id="ex-scene-index">01 / 03</span><strong id="ex-scene-title">DNA · Çift sarmal</strong><small id="ex-scene-fact">Baz çiftleri genetik bilginin yapı taşlarıdır.</small></div>
       </div>
       <div class="ex-scene-tabs" aria-label="Görselleştirme katmanı">
-        <button type="button" data-universe="dna" aria-pressed="true"><span>01</span> DNA</button>
-        <button type="button" data-universe="cell" aria-pressed="false"><span>02</span> HÜCRE</button>
-        <button type="button" data-universe="protein" aria-pressed="false"><span>03</span> PROTEİN</button>
+        <button type="button" data-universe="dna" aria-pressed="true"><span>01</span> DNA’yı çevir</button>
+        <button type="button" data-universe="cell" aria-pressed="false"><span>02</span> Hücreye bak</button>
+        <button type="button" data-universe="protein" aria-pressed="false"><span>03</span> Proteini incele</button>
       </div>
-      <div class="ex-scene-controls"><button type="button" id="ex-turn-left" aria-label="Modeli sola döndür">↶</button><span>Sürükleyerek döndürün</span><button type="button" id="ex-turn-right" aria-label="Modeli sağa döndür">↷</button><span class="ex-scene-caption">Temsili model</span></div>
+      <div class="ex-scene-controls"><button type="button" id="ex-turn-left" aria-label="Modeli sola döndür">↶</button><span>Dokunun, sürükleyin, döndürün.</span><button type="button" id="ex-turn-right" aria-label="Modeli sağa döndür">↷</button><span class="ex-scene-caption">Temsili model</span></div><p class="ex-scene-mira"><span class="ex-mira-label">Mira’nın ipucu</span><span id="ex-mira-scene" aria-live="polite">İki ipliğin birbirine nasıl sarıldığını fark ettin mi? Biraz çevir, başka bir açıdan bak.</span></p>
       <noscript><p>Bilimsel modelleri etkileşimli keşfetmek için JavaScript'i etkinleştirin.</p></noscript>
     </div>
   </header>
   <section class="ex-intro" id="ex-stations">
     <div><p class="ex-kicker">01 / KEŞİF ALANI</p><h2>Keşif laboratuvarı</h2><p>Dört küçük bilimsel deney. Her biri bir araştırma sorusunu görünür kılıyor. İstediğiniz yerden başlayın.</p></div>
-    <div class="ex-pass"><strong id="ex-count" aria-live="polite">0 / 4 istasyon keşfedildi</strong><progress id="ex-progress" value="0" max="4" aria-label="Keşif ilerlemesi"></progress><small>Her keşif koleksiyonunuza yeni bir bilimsel kavram ekler.</small></div>
+    <div class="ex-pass"><span class="ex-mira-label">Keşif koleksiyonunuz</span><strong id="ex-count" aria-live="polite">0 / 4 keşif</strong><progress id="ex-progress" value="0" max="4" aria-label="Keşif ilerlemesi"></progress><small>Her denemede yeni bir kavram. Acele etmeye gerek yok.</small></div>
   </section>
   <div class="ex-collection" aria-label="Keşif koleksiyonunuz">
     <span data-token="dna"><b>◎</b> Dizi karşılaştırma</span>
@@ -39,13 +39,13 @@
   <noscript><p>İnteraktif istasyonlar için JavaScript gereklidir. Aşağıdaki eğitim bağlantıları ve yıllık değerlendirme yazıları JavaScript olmadan da kullanılabilir.</p></noscript>
   <div class="ex-grid">
     <article class="ex-station" id="ex-dna">
-      <div class="ex-tag"><span>01 · GENOMİK</span><span data-done="dna">Keşfe açık</span></div>
+      <div class="ex-tag"><span>01 · GENOMİK</span><span data-done="dna">Keşfe hazır</span></div>
       <h3>Bir harf, iki dizi.</h3><p>İki temsili DNA dizisini karşılaştırın. Farklı olan bazın üzerine dokunun.</p>
       <div class="ex-lab ex-dna-lab">
         <div class="ex-seq"><span>Referans</span><div aria-label="Referans dizi A C G T A C G T"><b>A</b><b>C</b><b>G</b><b>T</b><b>A</b><b>C</b><b>G</b><b>T</b></div></div>
         <div class="ex-seq"><span>Örnek</span><div id="ex-bases" aria-label="Örnek dizisinde bir baz seçin">{{ range $i,$b := slice "A" "C" "G" "T" "G" "C" "G" "T" }}<button type="button" data-base="{{ $i }}" aria-label="{{ add $i 1 }}. baz: {{ $b }}">{{ $b }}</button>{{ end }}</div></div>
       </div>
-      <p class="ex-feedback" id="ex-dna-msg" aria-live="polite">Hangi pozisyonda farklılık var?</p>
+      <p class="ex-mira-note"><span class="ex-mira-label">Mira’nın notu</span> Küçük bir dizi farkı, yepyeni bir araştırma sorusunun başlangıcı olabilir.</p><p class="ex-feedback" id="ex-dna-msg" aria-live="polite">Hangi pozisyonda farklılık var?</p>
       <p class="ex-note">Bir dizi farkı tek başına işlevsel etki veya hastalık kanıtı değildir.</p>
       {{ with site.GetPage "/post/ncbi-ensembl-ucsc-genom-tarayicisi-uygulamali-egitim" }}<a class="ex-link" href="{{ .RelPermalink }}">Genomik veri kaynaklarını keşfedin →</a>{{ end }}
     </article>
@@ -61,7 +61,7 @@
           {{ end }}
         </div>
       </div>
-      <p class="ex-feedback" id="ex-r-msg" aria-live="polite">Tüm genler görünüyor. Eşiği değiştirin.</p>
+      <p class="ex-mira-note"><span class="ex-mira-label">Mira’nın notu</span> Bir filtre, neyi gördüğümüz kadar neyi gözden kaçırdığımızı da değiştirir.</p><p class="ex-feedback" id="ex-r-msg" aria-live="polite">Tüm genler görünüyor. Eşiği değiştirin.</p>
       <p class="ex-note">Bu yalnızca görselleştirme filtresidir; istatistiksel anlamlılık testi değildir. Veriler sentetiktir.</p>
       {{ with site.GetPage "/post/biyoinformatik-icin-r-programlama" }}<a class="ex-link" href="{{ .RelPermalink }}">R ile biyolojik veri analizi →</a>{{ end }}
     </article>
@@ -79,7 +79,7 @@
         <button type="button" class="ex-toggle" id="ex-confidence" aria-pressed="false">Güven katmanını göster</button>
         <label for="ex-rotate">Şemayı döndür</label><input type="range" id="ex-rotate" min="-180" max="180" value="0" step="5">
       </div>
-      <p class="ex-feedback" id="ex-protein-msg" aria-live="polite">Bir yapı tahminiyle deneysel yapı kanıtı aynı şey değildir.</p>
+      <p class="ex-mira-note"><span class="ex-mira-label">Mira’nın notu</span> Güzel görünen bir yapı beni de heyecanlandırıyor. Ama önce güven bilgisine bakalım!</p><p class="ex-feedback" id="ex-protein-msg" aria-live="polite">Bir yapı tahminiyle deneysel yapı kanıtı aynı şey değildir.</p>
       <p class="ex-note">Kavramsal 2B çizim; gerçek protein yapısı veya gerçek pLDDT verisi değildir.</p>
       {{ with site.GetPage "/post/uygulamali_yapisal_biyoinformatik_ve_in_silico_protein_modelleme" }}<a class="ex-link" href="{{ .RelPermalink }}">Protein modellemeyi keşfedin →</a>{{ end }}
     </article>
@@ -94,29 +94,29 @@
           <button type="button" data-ai="2">AI'dan aynı yorumu yeniden isterim.</button>
         </div>
       </div>
-      <p class="ex-feedback" id="ex-ai-msg" aria-live="polite">Bir yaklaşım seçin.</p>
+      <p class="ex-mira-note"><span class="ex-mira-label">Mira’nın notu</span> Bilimde en sevdiğim sorulardan biri: Bir dakika, bunu nasıl biliyoruz?</p><p class="ex-feedback" id="ex-ai-msg" aria-live="polite">Bir yaklaşım seçin.</p>
       <p class="ex-note">İstatistiksel anlamlılık ve biyolojik önem farklı kavramlardır.</p>
       {{ with site.GetPage "/post/biyoinformatik-giris-egitim-buyuk-veri-kurs" }}<a class="ex-link" href="{{ .RelPermalink }}">Biyoinformatiğin temel mantığını öğrenin →</a>{{ end }}
     </article>
   </div>
   <section class="ex-route" id="ex-route">
-    <p class="ex-kicker">02 / KENDİ ARAŞTIRMANIZA TAŞIYIN</p><h2>Şimdi hangi bilimsel sorunun peşindesiniz?</h2><p>İlginizi çeken alanı seçin. Bu seçim bir yetkinlik testi değil, ilgili ERES programlarına ulaşmanın kısa bir yoludur.</p>
+    <p class="ex-kicker">02 / KENDİ ARAŞTIRMANIZA TAŞIYIN</p><h2>Sizi en çok hangi bilimsel soru heyecanlandırıyor?</h2><p>Merak ettiğiniz alanı seçin; bilimsel ilginizi araştırma pratiğine taşıyabileceğiniz eğitimleri keşfedin. Bu bir yetkinlik testi değil.</p>
     <div class="ex-choices" aria-label="Araştırma ilgi alanları">
       <button type="button" data-route="intro" aria-pressed="false">Biyoinformatiğe giriş</button><button type="button" data-route="tools" aria-pressed="false">Diziler ve veri tabanları</button><button type="button" data-route="genome" aria-pressed="false">Genomlar</button><button type="button" data-route="r" aria-pressed="false">Veri analizi &amp; R</button><button type="button" data-route="single" aria-pressed="false">Tek hücre</button><button type="button" data-route="protein" aria-pressed="false">Protein yapıları</button><button type="button" data-route="phylo" aria-pressed="false">Evrimsel ilişkiler</button>
     </div>
     <div class="ex-result" id="ex-result" aria-live="polite">
-      <p id="ex-route-hint">İlgi alanınızı seçtiğinizde önerilen program burada açılır.</p>
+      <p id="ex-route-hint">Bir alan seçin, ilgili öğrenme rotasını birlikte açalım.</p>
       {{ $routes := slice (dict "key" "intro" "path" "/post/biyoinformatik-giris-egitim-buyuk-veri-kurs" "why" "Omik veri türleri, araştırma soruları ve temel hesaplamalı yaklaşım için başlangıç.") (dict "key" "tools" "path" "/post/biyoinformatik-veritabanlari-araclar-egitimi" "why" "Dizi karşılaştırmaları ve biyolojik kayıtları keşfetmek için.") (dict "key" "genome" "path" "/post/ncbi-ensembl-ucsc-genom-tarayicisi-uygulamali-egitim" "why" "Gen, transkript ve genom koordinatlarıyla çalışmak için.") (dict "key" "r" "path" "/post/biyoinformatik-icin-r-programlama" "why" "Veri düzenleme, görselleştirme ve R ile araştırma uygulamaları için.") (dict "key" "single" "path" "/post/tek-hucre-rna-seq-analizi-egitimi" "why" "Hücresel çeşitliliği ve tek hücre verisi analizini keşfetmek için.") (dict "key" "protein" "path" "/post/uygulamali_yapisal_biyoinformatik_ve_in_silico_protein_modelleme" "why" "PDB, AlphaFold ve modelleme çıktılarının yorumlanması için.") (dict "key" "phylo" "path" "/post/phyml-uygulamali-filogenetik-egitimi" "why" "Dizi hizalama ve moleküler filogenetik yöntemleri için.") }}
       {{ range $routes }}{{ $r := . }}{{ with site.GetPage $r.path }}
       <div class="ex-course" data-course="{{ $r.key }}" hidden>
         {{ with .Params.images }}<img src="{{ index . 0 | relURL }}" alt="" loading="lazy">{{ end }}
-        <div><span class="ex-kicker">KEŞİF ROTANIZ</span><h3>{{ .Title }}</h3><p>{{ $r.why }}</p><a class="ex-primary" href="{{ .RelPermalink }}">Programı ve kayıt seçeneklerini inceleyin →</a></div>
+        <div><span class="ex-kicker">KEŞİF ROTANIZ</span><h3>{{ .Title }}</h3><p>{{ $r.why }}</p><a class="ex-primary" href="{{ .RelPermalink }}">Bu alanda derinleşin · Eğitim ve kayıt →</a></div>
       </div>
       {{ end }}{{ end }}
     </div>
     <p><a class="ex-link" href="{{ "/post/" | relURL }}">Tüm eğitimleri görün →</a> · {{ with site.GetPage "/canli-egitimler/bire-bir-mentorlu-biyoinformatige-giris" }}<a class="ex-link" href="{{ .RelPermalink }}">Mentörlük hakkında bilgi alın →</a>{{ end }}</p>
   </section>
-  <section class="ex-reading"><p class="ex-kicker">03 / 2026 YILLIK DEĞERLENDİRME</p><h2>Keşif burada bitmiyor.</h2><div class="ex-read-grid">
+  <aside class="ex-mira-more"><div class="ex-mira-monogram" aria-hidden="true">M<span>.</span></div><div><span class="ex-mira-label">~/mira/gizli-debug-defteri/</span><h3>Kod çalışmadı. Hikâye devam ediyor.</h3><p>Mira’nın biyoinformatiğe başlama hikâyesini, küçük keşiflerini ve debug notlarını merak ediyorsanız defterine uğrayın.</p><a href="{{ "/miranin-debug-defteri/" | relURL }}">Mira’nın Debug Defteri →</a></div></aside><section class="ex-reading"><p class="ex-kicker">03 / 2026 YILLIK DEĞERLENDİRME</p><h2>Merakın devamı var.</h2><div class="ex-read-grid">
     {{ range slice "/reference/yasam-bilimlerinde-2026" "/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi" "/reference/eres-2026-recap" }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>Yazıyı okuyun →</span></a>{{ end }}{{ end }}
   </div><p><a class="ex-link" href="https://forms.gle/MHuCVcbLWQvn8Y3U9">Türkiye'de yaşam bilimlerinde yapay zekâ araştırmamıza katılın →</a></p></section>
 </section>
@@ -186,14 +186,73 @@
 @media(max-width:400px){.ex-scene-tabs button span{display:none}.ex-scene-controls{gap:5px}.ex-scene-caption{margin-left:0}.ex26 .ex-lab{padding:12px}.ex-seq>div{gap:2px}.ex26 .ex-seq button,.ex26 .ex-seq b{min-height:37px}}
 @media(prefers-reduced-motion:reduce){.ex26 *{transition:none!important;scroll-behavior:auto!important}}
 
+
+/* Mira daylight edition: warm, readable, scoped. */
+.ex26{--ink:#263a41;--muted:#52666b;--teal:#236c64;--line:#d6e4df;--pale:#f0f7f2}
+.ex26 .ex-immersive{background:radial-gradient(ellipse at 90% 8%,#e9e2f6 0%,transparent 48%),radial-gradient(ellipse at 18% 95%,#f8e9d7 0%,transparent 52%),linear-gradient(125deg,#fffcf7,#eaf5ee);border:1px solid #dce8dc;box-shadow:0 15px 42px #3c645b15;color:#263a41}
+.ex26 .ex-immersive h1{color:#203c40;font-size:clamp(2.45rem,4.6vw,4.25rem);font-weight:750;letter-spacing:-.052em;line-height:1.07;margin:20px 0}
+.ex26 .ex-immersive h1 em{color:#2b786c}
+.ex26 .ex-immersive .ex-kicker{color:#276b62;letter-spacing:.1em}
+.ex-live-dot{background:#3a9682;box-shadow:0 0 0 4px #3a968219}
+.ex-edition{color:#677c79}
+.ex26 .ex-immersive p:not(.ex-kicker){color:#405c60;font-size:1.04rem;line-height:1.6}
+.ex26 .ex-immersive .ex-hero-sub{max-width:100%;background:#ffffffbd;border:1px solid #e1e3d5;border-left:3px solid #d4a76a;border-radius:3px 12px 12px 3px;padding:13px 15px;color:#435655;font-size:.92rem}
+.ex26 .ex-immersive .ex-primary,.ex26 .ex-primary{background:#276e65;color:#fff;border-color:#276e65;box-shadow:0 6px 14px #276e651b}
+.ex26 .ex-immersive .ex-primary:hover{background:#1e5d55;box-shadow:0 9px 20px #276e6530}
+.ex26 .ex-immersive small{color:#536d6c}
+.ex-mira-label{display:block;color:#93652f;font-weight:750;font-size:.73rem;letter-spacing:.035em;margin-bottom:4px}
+.ex-scene{background:#fffdf8;border:1px solid #cfdfdb;box-shadow:0 10px 30px #476e631b}
+.ex-scene-head{color:#536f73;border-bottom:1px solid #e4e9e1;background:#fffdf8;font-size:.7rem;letter-spacing:.05em}
+.ex-scene-head button,.ex-scene-controls button{background:#edf5ef;color:#285c58;border-color:#c8dbd2}
+.ex-crosshair{color:#7a9396}
+.ex-scene-label{background:#fffdf6ed;border-color:#d9e3db;box-shadow:0 3px 14px #506b6110}
+.ex-scene-label span{color:#427e78}.ex-scene-label strong{color:#26443f}.ex26 .ex-scene-label small{color:#53696a;font-size:.79rem}
+.ex-scene-tabs{background:#fffdf8;border-top:1px solid #e4e9e1;gap:7px;padding:10px}
+.ex-scene-tabs button{background:#f0f5f1;color:#355e59;border-color:#d5e4dc;font-size:.79rem;line-height:1.35;letter-spacing:0;min-height:46px}
+.ex-scene-tabs button span{color:#426f69}
+.ex-scene-tabs button[aria-pressed=true]{background:#d2ede0;color:#22584f;border-color:#82bba7;box-shadow:inset 0 -2px #84bca8}
+.ex-scene-tabs button:hover:not([aria-pressed=true]){background:#e4efe6}
+.ex-scene-controls{background:#fffdf8;color:#556d6b;font-size:.78rem}
+.ex-scene-caption{color:#637774}
+.ex26 .ex-immersive .ex-scene-mira{margin:0 12px 12px;padding:11px 13px;background:#fbf2e3;border:1px solid #efdec3;border-radius:10px;font-size:.86rem;color:#5c5141;line-height:1.5;min-height:75px}
+.ex-station{box-shadow:0 5px 24px #345f5110;border:1px solid #dde6e0;background:#fffefb}
+.ex-station:hover{box-shadow:0 10px 28px #345f5119}
+.ex26 .ex-lab{background:#eff7f1;color:#31514e;border:1px solid #dae8de}
+#ex-r .ex-lab{background:#f0f1fa;border-color:#dde1f1}
+#ex-protein .ex-lab{background:#f6eff8;border-color:#e9daed}
+#ex-ai .ex-lab{background:#faf4e9;border-color:#eee2cb}
+.ex26 .ex-lab label,.ex26 .ex-lab .ex-seq>span{color:#486762}
+.ex26 .ex-seq b,.ex26 .ex-seq button{background:#fffefa;color:#304a48;border-color:#d0e1d8}
+.ex26 .ex-seq button:hover{background:#e0f1e5}
+.ex26 .ex-seq button.ex-correct{background:#c4edd6;color:#215a40;border-color:#559d78;box-shadow:0 0 12px #76ba9240}
+.ex26 .ex-seq button.ex-retry{border-color:#d6a05c;background:#fff2df}
+.ex26 .ex-bar{background:linear-gradient(0deg,#6d81be,#a6b6e3);box-shadow:0 0 10px #6f81bc13}
+.ex26 .ex-lab input[type=range]{accent-color:#397b72}
+.ex26 .ex-ai-lab blockquote{background:#fffdf7;color:#4d4941;border-color:#cb9a58}
+.ex26 .ex-ai-lab blockquote small{color:#6e6558}
+.ex26 .ex-lab .ex-answers button,.ex26 .ex-lab .ex-toggle{background:#fffefa;color:#405853;border-color:#d5e1db}
+.ex26 .ex-lab .ex-answers button.ex-selected,.ex26 .ex-lab .ex-toggle[aria-pressed=true]{background:#d4eee0;color:#23594b;border-color:#81b69b}
+.ex26 .ex-protein-lab .ex-confidence-on .ex-p-high{stroke:#3d69b8}.ex26 .ex-protein-lab .ex-confidence-on .ex-p-med{stroke:#268a91}.ex26 .ex-protein-lab .ex-confidence-on .ex-p-low{stroke:#bc7b2c}
+.ex26 .ex-mira-note{margin:0 0 10px;padding:11px 13px;border:1px solid #ede1ce;border-radius:10px;background:#fff8ed;font-size:.86rem;color:#5b5449;line-height:1.55}
+.ex26 .ex-feedback{font-size:.94rem;line-height:1.55;color:#304a44}
+.ex26 .ex-note{font-size:.82rem;color:#52676a;line-height:1.5}
+.ex26 .ex-tag{font-size:.73rem;letter-spacing:.035em}
+.ex26 .ex-route{background:linear-gradient(145deg,#f1f7ed,#f6f0fb);border-color:#dce5dc}
+.ex-mira-more{display:flex;gap:17px;align-items:center;background:#fff7e9;border:1px solid #eddfc6;padding:20px;border-radius:15px;margin:24px 0 40px}
+.ex-mira-monogram{flex:0 0 58px;height:58px;display:grid;place-content:center;position:relative;border-radius:18px;background:#eedabf;color:#614936;font:750 31px Georgia,serif}
+.ex-mira-monogram span{position:absolute;bottom:10px;right:10px;color:#368a75}
+.ex-mira-more h3{font-size:1.15rem;letter-spacing:-.015em;margin:3px 0 6px}.ex-mira-more p{font-size:.9rem;color:#5c615b;margin:0 0 6px}.ex-mira-more a{font-size:.9rem;font-weight:700}
+@media(max-width:850px){.ex26 .ex-immersive h1{font-size:clamp(2.4rem,7.5vw,3.8rem)}}
+@media(max-width:400px){.ex-scene-tabs button{font-size:.72rem;padding:7px 3px}.ex-mira-more{align-items:flex-start;padding:14px;gap:12px}.ex-mira-monogram{flex-basis:42px;height:42px;font-size:24px}}
+
 </style>
 <script>
 (function(){
 "use strict";
 const root=document.getElementById("ex26"); if(!root)return;
 const by=id=>document.getElementById(id);const done=new Set();
-function complete(key){if(done.has(key))return;done.add(key);const label=root.querySelector('[data-done="'+key+'"]');label.textContent="Keşfedildi ✓";label.classList.add("ex-done");label.closest(".ex-station").classList.add("is-complete");const token=root.querySelector('[data-token="'+key+'"]');if(token){token.classList.add("is-earned");token.querySelector("b").textContent="✓";}by("ex-count").textContent=done.size+" / 4 istasyon keşfedildi";by("ex-progress").value=done.size;if(done.size===4)by("ex-finished").hidden=false;}
-root.querySelectorAll("[data-base]").forEach(b=>b.addEventListener("click",()=>{root.querySelectorAll("[data-base]").forEach(x=>x.classList.remove("ex-retry","ex-correct"));if(Number(b.dataset.base)===4){b.classList.add("ex-correct");by("ex-dna-msg").textContent="Tam burada! 5. pozisyonda A → G farkı var. Şimdi bu farkın hangi genomik bağlamda olduğunu araştırabilirsiniz.";complete("dna");}else{b.classList.add("ex-retry");by("ex-dna-msg").textContent="Bu pozisyonda bazlar aynı. Dizileri yan yana karşılaştırıp başka bir baz seçin.";}}));
+function complete(key){if(done.has(key))return;done.add(key);const label=root.querySelector('[data-done="'+key+'"]');label.textContent="Keşfedildi ✓";label.classList.add("ex-done");label.closest(".ex-station").classList.add("is-complete");const token=root.querySelector('[data-token="'+key+'"]');if(token){token.classList.add("is-earned");token.querySelector("b").textContent="✓";}by("ex-count").textContent=done.size+" / 4 keşif";by("ex-progress").value=done.size;if(done.size===4)by("ex-finished").hidden=false;}
+root.querySelectorAll("[data-base]").forEach(b=>b.addEventListener("click",()=>{root.querySelectorAll("[data-base]").forEach(x=>x.classList.remove("ex-retry","ex-correct"));if(Number(b.dataset.base)===4){b.classList.add("ex-correct");by("ex-dna-msg").textContent="Mira: İşte bulduk! 5. pozisyonda A → G farkı var. Bir sonraki soru: Bu fark genomun neresinde?";complete("dna");}else{b.classList.add("ex-retry");by("ex-dna-msg").textContent="Mira: Burada ikisi aynı. Biraz daha yakından bakalım, başka bir baz deneyin.";}}));
 by("ex-threshold").addEventListener("input",e=>{const v=Number(e.target.value);by("ex-thresh-value").textContent=v;let count=0;root.querySelectorAll("[data-val]").forEach(x=>{const keep=Number(x.dataset.val)>=v;x.classList.toggle("ex-filtered",!keep);if(keep)count++;});by("ex-r-msg").textContent=count+" gen seçilen gösterim eşiğini karşılıyor. Filtreleme, hangi verileri görünür kıldığınızı değiştirir.";complete("r");});
 by("ex-confidence").addEventListener("click",e=>{const on=e.target.getAttribute("aria-pressed")!=="true";e.target.setAttribute("aria-pressed",String(on));e.target.textContent=on?"Güven katmanını gizle":"Güven katmanını göster";by("ex-protein-shape").classList.toggle("ex-confidence-on",on);by("ex-protein-msg").textContent=on?"Mavi: yüksek, turkuaz: orta, kesikli turuncu: düşük temsili güven. Düşük güvenli bölgeleri yorumlarken dikkatli olun.":"Güven bilgisi gizlendi. Bir modelin görünüşü tek başına güvenilirliğini göstermez.";if(on)complete("protein");});
 by("ex-rotate").addEventListener("input",e=>{by("ex-protein-shape").setAttribute("transform","rotate("+Number(e.target.value)+" 150 90)");});
@@ -201,5 +260,5 @@ root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{ro
 root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
 })();
 </script>
-<script src="{{ "js/eres-explore-universe.js" | relURL }}" defer></script>
+<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-mira" defer></script>
 {{ end }}
