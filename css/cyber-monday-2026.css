@@ -87,3 +87,46 @@
 .cm-mentor-bio{font-size:.92rem;color:#4e6477;margin:10px 0 5px;line-height:1.55}
 @media(max-width:960px){.cm-hero-grid{grid-template-columns:1fr}.cm-hero-visual{display:none}.cm-hero-copy{max-width:690px}}
 @media(max-width:700px){.cm-hero-grid{padding-block:26px 32px}.cm-hero h1{font-size:clamp(2rem,7.7vw,2.8rem)}.cm-hero-actions{gap:12px}.cm-hero-actions .cm-button{width:100%;justify-content:center}.cm-hero-question{display:block;width:100%;text-align:center}}
+
+/* Visual audit: high contrast, compact academic landing page */
+.cm-sale{font-size:16px;--cm-navy:#092748;--cm-muted:#40576b}
+.cm-hero,.cm-final,.cm-mid-urgency{background:#092748;color:#fff}
+.cm-hero h1 em{color:#fff}.cm-hero h1{max-width:22ch}
+.cm-hero-visual{background:#fff;border-radius:14px;padding:10px;color:#243d50}
+.cm-hero-visual img{border-radius:8px;box-shadow:none;object-fit:contain}
+.cm-hero-visual p{font-size:13px;color:#40576b;margin:8px 6px 2px}
+.cm-hero-lead{font-size:17px}.cm-hero-start{font-size:14px}
+.cm-sale a:not(.cm-button):not(.cm-hero-question):not(.cm-mobile-cta a){color:#08796f}
+.cm-topline{color:#40576b}
+.cm-section,.cm-mentor-feature,.cm-section-tinted,.cm-feature-showcase{background:#fff;padding-block:clamp(30px,4.5vw,58px)}
+.cm-section-head{margin-bottom:24px}
+.cm-mentor-panel,.cm-outcomes article,.cm-fit-no{background:#fff;border:1px solid #c9d8df;box-shadow:none}
+.cm-mentor-phase-live{background:#fff;color:#102d4c;border:1px solid #c9d8df;border-top:4px solid #a4b7c2}
+.cm-mentor-phase-live .cm-phase-time,.cm-mentor-phase-live .cm-phase-extra{color:#40576b}
+.cm-mentor-phase-live .cm-phase-large,.cm-mentor-phase-live h3{color:#102d4c}
+.cm-mentor-phase-live p{color:#40576b}
+.cm-phase-large small{font-size:.64em}.cm-phase-live-label{font-size:clamp(1.45rem,2.7vw,2rem)}
+.cm-sale .cm-kicker,.cm-eyebrow,.cm-course-label,.cm-phase-time,.cm-outcome-index,.cm-mid-eyebrow{font-size:13px!important;letter-spacing:.035em}
+.cm-sale .cm-mentor-phase p,.cm-sale .cm-mentor-topics p,.cm-sale .cm-outcomes p,.cm-sale .cm-course-body p,.cm-sale .cm-course-body li,.cm-sale .cm-steps p,.cm-sale .cm-fit-card li,.cm-sale .cm-faq-answer,.cm-sale .cm-mentor-bio{font-size:16px;line-height:1.6;color:#40576b}
+.cm-sale .cm-mentor-journey-note,.cm-sale .cm-program-footnote,.cm-sale .cm-scope-note,.cm-sale .cm-mentor-note{font-size:14px!important;color:#40576b!important;background:#fff}
+.cm-mentor-profile{display:grid;grid-template-columns:minmax(0,1fr);gap:15px;margin:18px 0}
+.cm-mentor-photo{width:min(100%,280px);height:280px;object-fit:cover;object-position:88% 72%;border-radius:14px}
+.cm-mentor-profile small{font-size:14px;color:#40576b}
+.cm-mentor-grid{gap:30px}.cm-mentor-feature .cm-mentor-grid{padding-top:24px}
+.cm-mentor-journey-note{margin-bottom:24px!important}
+.cm-mid-urgency{padding-block:24px}
+.cm-outcomes article{padding:18px}.cm-outcome-index{margin-bottom:10px}
+.cm-course-grid{align-items:start}.cm-course:last-child{grid-column:1/-1}
+.cm-course{padding:18px 22px}.cm-course summary{cursor:pointer;list-style:none}.cm-course summary::-webkit-details-marker{display:none}.cm-course summary::after{content:"+";float:right;font-size:20px;color:#08796f}.cm-course[open] summary::after{content:"−"}.cm-course-label{display:block}.cm-course-title{display:inline-block;font-size:19px;font-weight:800;max-width:90%}.cm-course-body{padding-top:10px}.cm-course-body ul{margin-bottom:8px}.cm-course-body a{font-weight:800;text-decoration:underline;text-underline-offset:3px}
+.cm-section-action{background:#fff;border:1px solid #c9d8df}
+.cm-section-action .cm-button,.cm-mobile-cta a{background:#f2bd57;color:#173047!important}
+.cm-fit-yes{background:#e8f7f1}.cm-steps article{border-top:1px solid #c9d8df}
+.cm-final-action{border:1px solid #6f879d;background:#153653}.cm-final-action>strong{color:#f2bd57}
+.cm-evidence-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.cm-evidence-grid figure{margin:0;border:1px solid #c9d8df;border-radius:14px;padding:10px;background:#fff}
+.cm-evidence-grid img{width:100%;height:auto;display:block;border-radius:8px}
+.cm-evidence-grid figcaption{font-size:15px;font-weight:700;padding:10px 4px 4px}
+.cm-clinical-example{margin-top:24px;padding:22px;border:1px solid #c9d8df;border-radius:14px}.cm-clinical-example p{font-size:16px}
+@media(max-width:960px){.cm-hero-visual{display:block;max-width:600px}.cm-hero-grid{gap:20px}}
+@media(max-width:700px){.cm-hero-visual{display:block}.cm-hero h1{font-size:clamp(2rem,7.7vw,2.8rem)}.cm-outcomes{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.cm-outcomes article{padding:12px}.cm-outcomes h3{font-size:16px}.cm-sale .cm-outcomes p{font-size:15px}.cm-course{padding:14px}.cm-course-title{font-size:17px}.cm-evidence-grid{grid-template-columns:1fr}.cm-mobile-cta{display:none}.cm-mobile-cta-visible .cm-mobile-cta{display:flex}.cm-mobile-cta small{font-size:12px}.cm-final{padding-bottom:calc(100px + env(safe-area-inset-bottom))}.cm-mentor-photo{height:260px}.cm-section{padding-block:36px}}
+@media(max-width:360px){.cm-outcomes{grid-template-columns:1fr}}
