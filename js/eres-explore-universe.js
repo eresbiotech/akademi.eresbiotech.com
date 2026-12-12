@@ -119,8 +119,8 @@ function protein(){
  }
  jobs.sort((a,b)=>a.z-b.z).forEach(j=>j.draw());
 }
-function draw(){background();if(mode==="dna")dna();else if(mode==="cell")cell();else protein();}
-function tick(t){frame=0;if(!playing||!visible)return;const dt=prev?Math.min(t-prev,50):16;prev=t;if(!dragging)angle+=dt*.00028;draw();frame=requestAnimationFrame(tick);}
+function draw(){if(canvas.dataset.scientific==='true')return;background();if(mode==="dna")dna();else if(mode==="cell")cell();else protein();}
+function tick(t){frame=0;if(!playing||!visible)return;const dt=prev?Math.min(t-prev,100):16;prev=t;if(!dragging)angle+=dt*.00028;if(canvas.dataset.scientific!=='true')draw();frame=requestAnimationFrame(tick);}
 function schedule(){if(playing&&visible&&!frame){prev=0;frame=requestAnimationFrame(tick);}else if((!playing||!visible)&&frame){cancelAnimationFrame(frame);frame=0;}}
 function motion(){const b=get("ex-motion");b.textContent=playing?"Ⅱ":"▶";b.setAttribute("aria-pressed",String(!playing));b.setAttribute("aria-label",playing?"Animasyonu durdur":"Animasyonu başlat");schedule();}
 get("ex-motion").addEventListener("click",()=>{playing=!playing;motion();draw();});
