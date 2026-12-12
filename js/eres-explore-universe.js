@@ -112,7 +112,7 @@ function protein(){
  drawShadow();const jobs=[];
  for(let i=0;i<proteinCA.length-1;i++){
   const a=proteinCA[Math.max(0,i-1)],b=proteinCA[i],c=proteinCA[i+1],d=proteinCA[Math.min(proteinCA.length-1,i+2)];
-  const res=i+1,helix=(res>=7&&res<=19)||(res>=23&&res<=30),sheet=(res>=2&&res<=4)||(res>=32&&res<=34);
+  const res=i+1,helix=(res>=7&&res<=19)||(res>=23&&res<=30),sheet=(res>=1&&res<=4)||(res>=32&&res<=35);
   const pal=helix?palette.lilac:sheet?palette.gold:palette.mint;
   const width=helix?6.5:sheet?7.6:3.6;
   for(let j=0;j<5;j++){const p=project(...catmull(a,b,c,d,j/5)),q=project(...catmull(a,b,c,d,(j+1)/5));jobs.push({z:(p.z+q.z)/2,draw:()=>mixTube(p,q,pal,width)});}
