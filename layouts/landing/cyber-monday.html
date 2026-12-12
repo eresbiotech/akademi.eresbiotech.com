@@ -23,9 +23,19 @@
         </div>
         <p class="cm-hero-start" style="margin-top:12px">Ödeme sonrası ders erişiminiz başlar. İlk görüşmenizi kayıt e-postamıza yanıt vererek planlayabilirsiniz.</p>
       </div>
+      {{ if and (fileExists "static/images/mentorlu-dersler/seurat-preview.webp") (fileExists "static/images/mentorlu-dersler/seurat-preview.mp4") }}
+        <figure class="cm-hero-visual cm-real-media" style="margin:0;overflow:hidden">
+          <video controls muted playsinline loop preload="none" poster="{{ "images/mentorlu-dersler/seurat-preview.webp" | relURL }}" width="1040" height="536" aria-label="Meme kanseri verisi üzerinde Seurat iş akışından altı saniyelik sessiz ders kesiti" style="display:block;width:100%;height:auto;border-radius:8px;background:#f4f6f8">
+            <source src="{{ "images/mentorlu-dersler/seurat-preview.mp4" | relURL }}" type="video/mp4">
+            <img src="{{ "images/mentorlu-dersler/seurat-preview.webp" | relURL }}" alt="RStudio'da Seurat kodu ve kalite kontrol grafikleri" width="1040" height="536">
+          </video>
+          <figcaption style="padding:12px 6px 2px"><strong style="display:block;color:#092748;font-size:16px">Meme kanseri verisiyle tek hücre analizi</strong><span style="display:block;font-size:14px;color:#40576b;margin-top:4px">ERES dersinden gerçek bir RStudio / Seurat kesiti · 6 sn, sessiz</span></figcaption>
+        </figure>
+      {{ else }}
       {{ with $visual }}
         {{- $heroVisual := .Fit "640x380 webp q80" -}}
         <div class="cm-hero-visual"><img src="{{ $heroVisual.RelPermalink }}" alt="GEO2R çıktısından R ile filtreleme ve biyolojik yoruma geçişi anlatan ders ekranı" width="{{ $heroVisual.Width }}" height="{{ $heroVisual.Height }}" fetchpriority="high"><p>ERES ders içeriğinden: GEO2R çıktısını R ile inceleme</p></div>
+      {{ end }}
       {{ end }}
     </div>
   </section>
@@ -145,10 +155,21 @@
   <section class="cm-section cm-evidence" aria-labelledby="cm-evidence-title">
     <div class="container">
       <div class="cm-section-head"><p class="cm-kicker">Derslerden örnekler</p><h2 id="cm-evidence-title">Çalışacağınız içerikleri önceden görün.</h2><p>ERES eğitim materyallerinden örnekler. Bunlar öğrenci başarı sonuçları veya klinik doğrulama değildir.</p></div>
+      {{ if and (fileExists "static/images/mentorlu-dersler/single-cell-concepts.webp") (fileExists "static/images/mentorlu-dersler/seurat-interpretation.webp") (fileExists "static/images/mentorlu-dersler/pymol-protein.webp") }}
+      <div class="cm-evidence-grid">
+        <figure style="grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center;gap:20px;padding:18px">
+          <a href="{{ "images/mentorlu-dersler/pymol-protein.webp" | relURL }}" target="_blank" rel="noopener"><img src="{{ "images/mentorlu-dersler/pymol-protein.webp" | relURL }}" alt="PyMOL ekranında protein ve ligand yapısının gerçek ders kesiti" width="555" height="220" loading="lazy"></a>
+          <figcaption><strong>Yapısal biyoinformatik: protein–ligand ilişkisi</strong><p style="font-size:15px;font-weight:400;color:#40576b;margin:6px 0">AutoDockTools ve PyMOL ile moleküler kenetlenme sonuçlarının görsel olarak nasıl incelendiğini gösteren ders örneği.</p></figcaption>
+        </figure>
+        <figure><a href="{{ "images/mentorlu-dersler/single-cell-concepts.webp" | relURL }}" target="_blank" rel="noopener"><img src="{{ "images/mentorlu-dersler/single-cell-concepts.webp" | relURL }}" alt="Seurat, Scanpy, hücresel heterojenlik ve marker gen kavram kartı" width="1080" height="980" loading="lazy"></a><figcaption>Tek hücre RNA-seq: kavramları yerli yerine oturtun</figcaption></figure>
+        <figure><a href="{{ "images/mentorlu-dersler/seurat-interpretation.webp" | relURL }}" target="_blank" rel="noopener"><img src="{{ "images/mentorlu-dersler/seurat-interpretation.webp" | relURL }}" alt="Seurat analizinde filtreleme, normalizasyon, PCA, UMAP ve biyolojik yorum ayrımları" width="1088" height="1078" loading="lazy"></a><figcaption>Seurat: analiz adımlarını doğru yorumlayın</figcaption></figure>
+      </div>
+      {{ else }}
       <div class="cm-evidence-grid">
         {{ with resources.Get "images/course-proof/intro-course-roadmap.jpg" }}{{ $img := .Fit "720x520 webp q85" }}<figure><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="Biyoinformatik ders çalışma rotası"><figcaption>Çalışma rotası ve temel kavramlar</figcaption></figure>{{ end }}
         {{ with resources.Get "images/course-proof/intro-course-blast-guide.jpg" }}{{ $img := .Fit "720x520 webp q85" }}<figure><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="BLAST sonuçlarını inceleme ders materyali"><figcaption>BLAST sonuçlarını okuma ve yorumlama</figcaption></figure>{{ end }}
       </div>
+      {{ end }}
       <div class="cm-clinical-example"><p class="cm-kicker">Hekimler ve araştırmacılar için örnek çalışma</p><h3>Bir vaka-kontrol araştırmasında gen ekspresyonu nasıl karşılaştırılır?</h3><p>Kamuya açık GEO veri setinde grupları tanımlama, GEO2R sonuçlarını inceleme ve R ile filtreleme ve görselleştirme yaklaşımını öğrenin. Bu senaryo araştırma amaçlıdır; klinik tanı veya tedavi önerisi değildir.</p></div>
     </div>
   </section>
