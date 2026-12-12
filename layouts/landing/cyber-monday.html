@@ -16,6 +16,7 @@
         <p class="cm-hero-lead">7 asenkron program, 5 saat bire bir mentörlük ve derslerde canlı destek. Hangi sırayla ilerleyeceğini ve takıldığında kime soracağını bilerek.</p>
         <p class="cm-hero-price">{{ .Params.price }}</p>
         <p class="cm-hero-start"><strong>7 programa 2 yıl erişim.</strong> Kayıt sonrası kişiye özel başlangıç.</p>
+        {{ with .Params.mentorship_capacity }}<p class="cm-hero-start" style="font-size:16px;margin:8px 0 16px"><strong>Yeni dönem kontenjanı: {{ . }} kişi</strong></p>{{ end }}
         <div class="cm-hero-actions">
           <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
           <a class="cm-hero-question" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Önce soru sorayım · WhatsApp</a>
