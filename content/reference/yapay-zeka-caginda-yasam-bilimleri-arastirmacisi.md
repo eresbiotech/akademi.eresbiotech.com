@@ -28,6 +28,8 @@ ERES olarak teknolojinin ne kadar güçlü olduğu kadar, **araştırmacının b
 
 {{< annual-review-2026 mode="perspective" >}}
 
+**[ERES 2026 Explore: İnteraktif bilimsel keşif deneyimini açın →](/eres-2026-explore/)**
+
 ## 01 · Biyoinformatik sadece uzmanların alanı mı?
 
 Bir hekimin genomik varyantları araştırabilmesi veya bir biyoloğun transkriptomik verileri yorumlayabilmesi için mesleğini değiştirmesi gerekmiyor.
