@@ -25,6 +25,17 @@ jobs:
       - name: Build
         run: hugo --minify
 
+      - name: Cache scientific viewer assets on same origin
+        continue-on-error: true
+        shell: bash
+        run: |
+          mkdir -p public/js/vendor public/models
+          curl --fail --location --retry 2 --connect-timeout 8 --max-time 45 https://cdnjs.cloudflare.com/ajax/libs/3Dmol/2.5.5/3Dmol-min.js -o /tmp/eres-3dmol.js && test "$(wc -c < /tmp/eres-3dmol.js)" -gt 100000 && mv /tmp/eres-3dmol.js public/js/vendor/3Dmol-min.js || echo "::warning::3Dmol download unavailable; client CDN fallbacks remain available"
+          for id in 1BNA 1CRN; do
+            curl --fail --location --retry 2 --connect-timeout 8 --max-time 30 "https://files.rcsb.org/download/${id}.pdb" -o "/tmp/${id}.pdb" && grep -q '^ATOM  ' "/tmp/${id}.pdb" && mv "/tmp/${id}.pdb" "public/models/${id}.pdb" || echo "::warning::PDB ${id} unavailable; client PDB fallbacks remain available"
+          done
+          ls -lh public/js/vendor public/models
+
       - name: Deploy
         uses: peaceiris/actions-gh-pages@v3
         if: github.ref == 'refs/heads/master'
