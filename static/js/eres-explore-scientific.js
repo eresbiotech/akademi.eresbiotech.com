@@ -14,7 +14,7 @@ host.id="ex-scientific-viewer";
 host.setAttribute("aria-label","Etkileşimli bilimsel üç boyutlu model");
 host.style.cssText="position:absolute;inset:0;overflow:hidden;z-index:1;visibility:hidden;";
 parent.insertBefore(host,old.nextSibling);
-let viewer=null,mode=null,ready=false,visible=true,raf=0,last=0,activeKey="";
+let viewer=null,mode=null,ready=false,visible=true,raf=0,last=0,activeKey="",cellPhase=0;
 const sources={dna:"1BNA",protein:"1CRN"};
 const pdb={};
 const reduced=window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -24,65 +24,79 @@ const initialStatus=by("status");
 function selection(){return document.querySelector('[data-universe][aria-pressed="true"]')?.dataset.universe||"dna";}
 function paused(){return by("ex-motion")?.getAttribute("aria-pressed")==="true";}
 function background(key){return key==="dna"?0xeaf2f4:key==="cell"?0xe5f1ec:0xeeeaf4;}
-function surface(fn,color,opacity=1,nu=56,nv=30,reverse=false){
+// Cell-only geometry. Keep the experimental DNA and protein renderers unchanged.
+function mesh(fn,color,nu=52,nv=28,reverse=false){
  const vertexArr=[],faceArr=[];
- for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++)vertexArr.push(fn(i/nu*Math.PI*2,j/nv*Math.PI));
- for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){const k=j*(nu+1)+i,l=k+nu+1;if(reverse)faceArr.push(k,l,k+1,k+1,l,l+1);else faceArr.push(k,k+1,l,k+1,l+1,l);}
- // Accumulate smooth area-weighted vertex normals.
- const normals=vertexArr.map(()=>vec(0,0,0));
- for(let i=0;i<faceArr.length;i+=3){
-  const ia=faceArr[i],ib=faceArr[i+1],ic=faceArr[i+2],a=vertexArr[ia],b=vertexArr[ib],c=vertexArr[ic];
-  const u=vec(b.x-a.x,b.y-a.y,b.z-a.z),v=vec(c.x-a.x,c.y-a.y,c.z-a.z);
-  const n=vec(u.y*v.z-u.z*v.y,u.z*v.x-u.x*v.z,u.x*v.y-u.y*v.x);
-  for(const k of [ia,ib,ic]){normals[k].x+=n.x;normals[k].y+=n.y;normals[k].z+=n.z;}
+ for(let j=0;j<=nv;j++)for(let i=0;i<=nu;i++){
+  const p=fn(i/nu*2*Math.PI,j/nv*Math.PI);
+  vertexArr.push(new window.$3Dmol.Vector3(p.x,p.y,p.z));
  }
- for(const n of normals){const d=Math.hypot(n.x,n.y,n.z)||1;n.x/=d;n.y/=d;n.z/=d;}
- viewer.addCustom({vertexArr,faceArr,normalArr:normals,color,opacity});
+ for(let j=0;j<nv;j++)for(let i=0;i<nu;i++){
+  const k=j*(nu+1)+i,l=k+nu+1;
+  if(reverse)faceArr.push(k,l,k+1,k+1,l,l+1);else faceArr.push(k,k+1,l,k+1,l+1,l);
+ }
+ // Let 3Dmol compute normals. Use opaque double-sided meshes, with explicit bounding volumes.
+ viewer.addCustom({vertexArr,faceArr,color,opacity:1,side:2,clickable:true});
 }
-function ellipsoid(p,r,col,opacity=1,rough=.025,rotation=0){
+function ellipsoid(p,r,col,rotation=0,rough=.018){
  const co=Math.cos(rotation),si=Math.sin(rotation);
- surface((u,v)=>{
-  const a=1+rough*(Math.sin(u*5+v*3)*Math.sin(v*4)+.5*Math.cos(u*8-v*3));
-  const x=r[0]*Math.sin(v)*Math.cos(u)*a,y=r[1]*Math.sin(v)*Math.sin(u)*a,z=r[2]*Math.cos(v)*a;
+ mesh((u,v)=>{
+  const f=1+rough*Math.sin(v)*Math.sin(5*u+3*v)*Math.sin(4*v);
+  const x=r[0]*Math.sin(v)*Math.cos(u)*f,y=r[1]*Math.sin(v)*Math.sin(u)*f,z=r[2]*Math.cos(v)*f;
   return vec(p[0]+x*co-y*si,p[1]+x*si+y*co,p[2]+z);
- },col,opacity,48,26,true);
+ },col,44,24,true);
 }
-function torus(p,R,r,col,rotation=0,flatten=.45,open=0){
+function curvedSac(p,r,width,color,rotation=0,arc=.8){
  const co=Math.cos(rotation),si=Math.sin(rotation);
- surface((u,v)=>{const t=u*(1-open)+open*Math.PI;const x=(R+r*Math.cos(v*2))*Math.cos(t),y=(R+r*Math.cos(v*2))*Math.sin(t)*flatten,z=r*Math.sin(v*2);return vec(p[0]+x*co-y*si,p[1]+x*si+y*co,p[2]+z);},col,1,48,14);
+ mesh((u,v)=>{
+  const t=(u-Math.PI)*arc, a=r+width*Math.cos(v*2);
+  const x=a*Math.cos(t),y=a*Math.sin(t)*.68,z=width*Math.sin(v*2);
+  return vec(p[0]+x*co-y*si,p[1]+x*si+y*co,p[2]+z);
+ },color,48,16);
 }
 function cell(){
- // Transparent irregular cell membrane. 3D organelles sit at different depths.
- ellipsoid([0,0,0],[17,15,12],0x83b7af,.14,.08,.12);
- ellipsoid([0,0,0],[16.5,14.5,11.6],0xa0c8bf,.075,.08,.12);
- ellipsoid([-3.2,.8,-.7],[6.7,6.1,5.4],0x9c8ac4,.94,.055,-.22);
- ellipsoid([-2.0,1.6,4.2],[2.1,1.9,1.45],0x695d98,.93,.08);
- // Mitochondria with translucent outer membranes and folded inner membranes.
- const mitos=[[[8.5,6.1,2.3],.6],[[7.8,-6.4,3],-.7],[[-9.4,-7.3,2.1],.2],[[-8.5,8,-1],-.5]];
+ // An open cutaway: the rear half of the membrane is drawn as a shallow bowl.
+ // Open front deliberately reveals organelles instead of relying on transparency sorting.
+ mesh((u,v)=>{
+  const t=Math.PI/2+v/2, a=1+.025*Math.sin(5*u)*Math.sin(t);
+  return vec(17*a*Math.sin(t)*Math.cos(u),15*a*Math.sin(t)*Math.sin(u),12*Math.cos(t));
+ },0x80b7ae,72,32,true);
+ // Membrane rim, closed double-layer contour.
+ mesh((u,v)=>{
+  const q=v*2,r=.32;
+  return vec((17+r*Math.cos(q))*Math.cos(u),(15+r*Math.cos(q))*Math.sin(u),r*Math.sin(q));
+ },0x3d8e89,84,16);
+ // Distinct nucleus and nucleolus at the exposed cut face.
+ ellipsoid([-3.2,.6,1.2],[6.1,5.6,4.0],0x9e8bc4,-.22,.035);
+ viewer.addSphere({center:vec(-2.1,1.4,5.1),radius:1.65,color:0x63568c});
+ // Mitochondria cutaway: outer oval and exposed inner folds in contrasting tones.
+ const mitos=[[[8.5,6.1,1.2],.55],[[7.8,-6.9,1.7],-.65],[[-9.8,-7.2,1.1],.32],[[-8.7,8.2,.8],-.45]];
  mitos.forEach(([p,a])=>{
-  ellipsoid(p,[4.1,2.1,2],0xe1a36a,.38,.07,a);
+  ellipsoid(p,[3.8,1.8,1.3],0xc58055,a,.045);
   const co=Math.cos(a),si=Math.sin(a);
+  ellipsoid([p[0],p[1],p[2]+.7],[3.3,1.35,.8],0xe6b77f,a,.035);
   for(let j=-2;j<=2;j++){
-   const cx=p[0]+j*1.18*co,cy=p[1]+j*1.18*si;
-   ellipsoid([cx,cy,p[2]],[.22,1.55,1.45],0xae654e,.92,.13,a+.32*Math.sin(j));
+   const d=j*1.05;
+   ellipsoid([p[0]+d*co,p[1]+d*si,p[2]+1.32],[.16,1.0,.20],0xa55f50,a+.18*Math.sin(j),.01);
   }
  });
- // Rough ER: undulating, continuous cisternae near nucleus.
- for(let j=0;j<5;j++){
-  const z=-3+j*.74;
-  torus([-3,1,z],7.2+j*.48,.3,0x4f9fae,.55,.78,.19);
+ // Rough endoplasmic reticulum, short curved cisternae surrounding the nucleus.
+ for(let j=0;j<4;j++)curvedSac([-4.0,.4,-.3+j*.28],6.3+j*.45,.24,0x4c91a0,1.6,.39);
+ // Golgi stack: flattened curved cisternae, distinct from the ER.
+ for(let j=0;j<5;j++)ellipsoid([7.6,1.0+j*.65,1.0+j*.21],[3.0-j*.29,.30,.68],0xb7a0ce,-.32,.065);
+ for(let i=0;i<45;i++){
+  const t=i*2.399963,rr=9+4.1*Math.sin(i*71.37)**2;
+  viewer.addSphere({center:vec(rr*Math.cos(t),rr*.84*Math.sin(t),.2+1.3*Math.sin(i*3.11)),radius:i%9===0?.53:.14,color:i%9===0?0xa98c65:0x527c83});
  }
- // Golgi: stacked, flattened, gently curved sacs, not discrete toy blocks.
- for(let j=0;j<5;j++){
-  ellipsoid([6.4,2.3+j*.68,-3+j*.3],[3.9-j*.32,.33,1.3],0xc39cc7,.93,.14,-.35);
- }
- // Vesicles and ribosomes. Use small spheres only for actual particulate structures.
- for(let i=0;i<55;i++){
-  const t=i*2.399963,u=(i+.5)/55,rad=9.0+4.7*Math.sin(i*71.37)**2;
-  const x=rad*Math.cos(t)*Math.sqrt(1-(2*u-1)**2),y=rad*Math.sin(t)*Math.sqrt(1-(2*u-1)**2),z=9*(2*u-1);
-  viewer.addSphere({center:vec(x,y,z),radius:i%13===0?.66:.17,color:i%13===0?0xb58c63:0x507e83,opacity:.82});
- }
+ // Stable cell-specific camera bounds. Invisible coordinate anchors don't appear in the image.
+ const anchor=viewer.addModel("6\nCell framing anchors\nC -18 0 0\nC 18 0 0\nC 0 -16 0\nC 0 16 0\nC 0 0 -13\nC 0 0 7\n","xyz");
+ anchor.setStyle({},{});
  viewer.zoomTo();
+ if(typeof viewer.setSlab==="function")viewer.setSlab(-65,65);
+ // Reset inherited molecule orientation while retaining the newly calculated center and zoom.
+ const view=viewer.getView();
+ if(Array.isArray(view)&&view.length>=8){view[4]=0;view[5]=0;view[6]=0;view[7]=1;viewer.setView(view);}
+ viewer.rotate(-10,"x",0);viewer.rotate(12,"y",0);
 }
 function molecule(key){
  const m=viewer.addModel(pdb[key],"pdb");
@@ -126,8 +140,8 @@ function drawMode(key){
  if(mode===key){annotate(key);return;}
  try{
   mode=key;host.dataset.scienceMode=key;viewer.resize();viewer.clear();viewer.setBackgroundColor(background(key),0);
-  if(key==="cell")cell();else molecule(key);
-  if(studio)viewer.zoom(1.10);
+  if(key==="cell"){cellPhase=0;cell();}else molecule(key);
+  if(studio)viewer.zoom(key==="cell"?1.03:1.10);
   viewer.render();
   old.dataset.scientific="true";old.style.visibility="hidden";host.style.visibility="visible";annotate(key);
  }catch(e){console.warn("ERES WebGL fallback",e);fallback(e);}
@@ -135,7 +149,7 @@ function drawMode(key){
 function tick(now){
  raf=0;
  if(!ready||document.hidden)return;
- if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{viewer.rotate(dt*(studio ? .012 : .010),"y",0);}catch(e){fallback(e);return;}}
+ if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{if(mode==="cell"){const oldPhase=cellPhase;cellPhase+=dt*.001;viewer.rotate(23*(Math.sin(cellPhase)-Math.sin(oldPhase)),"y",0);}else viewer.rotate(dt*(studio ? .012 : .010),"y",0);}catch(e){fallback(e);return;}}
  if(ready)raf=requestAnimationFrame(tick);
 }
 function schedule(){if(ready&&!raf&&!document.hidden){last=0;raf=requestAnimationFrame(tick);}}
