@@ -15,12 +15,12 @@
         <h1 id="cm-page-title">Biyoinformatikte kendi yolunu çiz. <em>Tek başına değil.</em></h1>
         <p class="cm-hero-lead">7 asenkron program, 5 saat bire bir mentörlük ve derslerde canlı destek. Hangi sırayla ilerleyeceğini ve takıldığında kime soracağını bilerek.</p>
         <p class="cm-hero-price">{{ .Params.price }}</p>
-        <p class="cm-hero-start">Kayıt sonrası kişiye özel başlangıç.</p>
+        <p class="cm-hero-start"><strong>7 programa 2 yıl erişim.</strong> Kayıt sonrası kişiye özel başlangıç.</p>
         <div class="cm-hero-actions">
           <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
           <a class="cm-hero-question" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Önce soru sorayım · WhatsApp</a>
         </div>
-        <p class="cm-hero-start" style="margin-top:12px">Ödemeniz tamamlandığında ERES Kampüs hesabınızdan derslere erişebilir, ilk görüşmenizi WhatsApp üzerinden planlayabilirsiniz.</p>
+        <p class="cm-hero-start" style="margin-top:12px">Ödeme sonrası ders erişiminiz başlar. İlk görüşmenizi kayıt e-postamıza yanıt vererek planlayabilirsiniz.</p>
       </div>
       {{ with $visual }}
         {{- $heroVisual := .Fit "640x380 webp q80" -}}
@@ -59,7 +59,7 @@
           <span class="cm-phase-time">02 · EĞİTİMLER BOYUNCA</span>
           <strong class="cm-phase-large cm-phase-live-label">Canlı destek</strong>
           <h3>Derslerde canlı destek</h3>
-          <p>Asenkron programlarda ilerlerken takıldığınız kavram ve uygulamaları planlanan çevrim içi canlı soru-cevap görüşmelerinde ele alalım.</p>
+          <p>Derslerde takıldığınız noktaları WhatsApp üzerinden yazılı olarak sorun; ekran görüntüsü veya dosya paylaşabilirsiniz. İş günü içinde yanıt süresi genellikle 5 dakika ile 1 saat arasında değişir.</p>
           <span class="cm-phase-extra">5 saatlik bire bir mentörlüğe ek destek</span>
         </article>
         <article class="cm-mentor-phase cm-mentor-phase-primary">
@@ -69,14 +69,14 @@
           <p>Eğitim yolculuğunu tamamladıktan sonra çıktıları değerlendirelim; algoritmalar, araçlar, yapay zekâ, GitHub ve araştırma/kariyer hedeflerinizi birlikte ele alalım.</p>
         </article>
       </div>
-      <p class="cm-mentor-journey-note"><strong>5 saat bire bir = 2 saat başlangıç + 3 saat kapanış.</strong> Eğitim sürecindeki canlı destek ayrıca sunulur; 7/24 veya sınırsız bire bir görüşme vaadi değildir. Tüm canlı görüşmeler yazılı iletişimle, karşılıklı takvim uygunluğuna göre planlanır.</p>
+      <p class="cm-mentor-journey-note"><strong>5 saat bire bir = 2 saat başlangıç + 3 saat kapanış.</strong> Eğitim sürecindeki WhatsApp desteği bu 5 saatten ayrıdır. Görüşmeler kayıt e-postası ve karşılıklı takvim uygunluğu üzerinden planlanır.</p>
       <div class="cm-mentor-grid">
       <div class="cm-mentor-intro">
         <p class="cm-kicker">MENTÖRÜNÜZLE TANIŞIN</p>
         <h3 class="cm-mentor-subheading">Eğitimi kendi hedeflerinizle ilişkilendirin.</h3>
         <p>Bir araç neden bu sonucu verdi? Hangi konuya önce odaklanmalısınız? Öğrendiğiniz beceriyi araştırmanızda veya kariyerinizde nasıl kullanabilirsiniz? Bu soruları programın yalnızca sonunda değil, başlangıcında ve öğrenme sürecinde de ele alıyoruz.</p>
         <div class="cm-mentor-profile"><img src="https://elcineksi.com/images/elcin-arazi.jpg" alt="Elçin Ekşi, arazi çalışmasında" width="280" height="280" loading="lazy" decoding="async" class="cm-mentor-photo"><div><strong>Elçin Ekşi</strong><small>ERES Biyoteknoloji · Bire Bir Mentör</small><p class="cm-mentor-bio">Hacettepe Üniversitesi Biyoloji lisans mezunu. ODTÜ Arkeometri yüksek lisans mezunu. Ege Üniversitesi Biyoloji doktora öğrencisi.</p><a href="https://elcineksi.com/hakkimda/" target="_blank" rel="noopener noreferrer">Elçin Ekşi hakkında</a></div></div>
-        <p class="cm-mentor-note"><strong>İki ayrı bire bir aşama:</strong> Eğitimlere başlamadan önce 2 saat, eğitim yolculuğunu tamamladıktan sonra 3 saat. Bunlar toplam 5 saattir. Eğitimler boyunca canlı soru-cevap desteği ayrıca sunulur.</p>
+        <p class="cm-mentor-note"><strong>İki ayrı bire bir aşama:</strong> Eğitimlere başlamadan önce 2 saat, eğitim yolculuğunu tamamladıktan sonra 3 saat. Bunlar toplam 5 saattir. Eğitimler boyunca WhatsApp üzerinden yazılı destek ayrıca sunulur.</p>
       </div>
       <div class="cm-mentor-panel">
         <p class="cm-panel-title">Özellikle son 3 saatte derinleşebileceğiniz 5 başlık</p>
@@ -110,7 +110,7 @@
         <article><span class="cm-outcome-index">01</span><h3>Doğru veriye ulaşın</h3><p>Gen, transkript, dizi ve protein kayıtlarının hangi veri kaynağında bulunduğunu anlayın.</p></article>
         <article><span class="cm-outcome-index">02</span><h3>Analize başlayın</h3><p>R, GEO2R, genom tarayıcıları ve temel biyoinformatik araçlarını tanıyın.</p></article>
         <article><span class="cm-outcome-index">03</span><h3>Çıktıyı yorumlayın</h3><p>Grafik, hücre kümesi, protein yapısı veya filogenetik ağacın ne söylediğini sorgulayın.</p></article>
-        <article><span class="cm-outcome-index">04</span><h3>Öğrenirken destek alın</h3><p>İki bire bir mentörlük aşaması ve dersler boyunca canlı soru-cevap desteğiyle ilerleyin.</p></article>
+        <article><span class="cm-outcome-index">04</span><h3>Öğrenirken destek alın</h3><p>İki bire bir mentörlük aşaması ve dersler boyunca WhatsApp desteğiyle ilerleyin.</p></article>
       </div>
     </div>
   </section>
@@ -179,9 +179,9 @@
     <div class="container">
       <div class="cm-section-head"><p class="cm-kicker">NASIL İŞLER?</p><h2 id="cm-how-title">Satın aldıktan sonra süreç nasıl ilerler?</h2></div>
       <div class="cm-steps">
-        <article><span>01</span><h3>Kayıt ve erişim</h3><p>Ödemeniz tamamlandığında yedi programa ERES Kampüs hesabınızdan erişebilirsiniz. İlk görüşmenizi WhatsApp üzerinden birlikte planlarız.</p></article>
+        <article><span>01</span><h3>Kayıt ve erişim</h3><p>Ödeme tamamlandığında yedi programa 2 yıl erişiminiz başlar. Kayıt e-postamıza yanıt vererek ilk görüşmenizi planlayabilirsiniz.</p></article>
         <article><span>02</span><h3>2 saatlik başlangıç</h3><p>Derslere başlamadan önce Elçin Ekşi ile iki saatlik bire bir görüşmenizi planlayın, öğrenme rotanızı oluşturun.</p></article>
-        <article><span>03</span><h3>Canlı destekle öğrenme</h3><p>Programları kendi hızınızda takip edin; canlı soru-cevap görüşmelerinde uygulama sorularınızı konuşun.</p></article>
+        <article><span>03</span><h3>Canlı destekle öğrenme</h3><p>Programları kendi hızınızda takip edin; uygulama sorularınızı WhatsApp üzerinden yazılı olarak iletin.</p></article>
         <article><span>04</span><h3>3 saatlik kapanış</h3><p>Eğitimleri tamamladıktan sonra kalan üç saatlik bire bir mentörlükle öğrendiklerinizi değerlendirin.</p></article>
       </div>
     </div>
@@ -191,8 +191,7 @@
     <div class="container cm-faq-grid">
       <div><p class="cm-kicker">SIK SORULAN SORULAR</p><h2 id="cm-faq-title">Karar vermeden önce bilmeniz gerekenler.</h2><p>Başka sorunuz varsa WhatsApp üzerinden yazabilirsiniz.</p><a class="cm-text-link" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Yazılı destek alın <span aria-hidden="true">↗</span></a></div>
       <div class="cm-faq-list">
-        {{ range $i, $faq := .Params.faqs }}<details{{ if lt $i 3 }} open{{ end }}><summary>{{ $faq.question }}</summary><div class="cm-faq-answer">{{ $faq.answer }}</div></details>{{ end }}
-        <details><summary>Ödeme ekranında nasıl ilerleyeceğim?</summary><div class="cm-faq-answer">Ödeme ekranı İngilizce açılabilir. Hesabınız varsa Log in ile giriş yapın; yoksa Sign up to purchase adımından hesap oluşturun. Ülke alanı gösteriliyorsa Türkiye’yi seçin. Ödemeyi onaylamadan önce ürün adını ve toplam 12.500 TL tutarını kontrol edin. Farklı bir tutar görürseniz ödemeyi tamamlamayın. Sorunuz olursa <a href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden bize yazın.</a></div></details>
+        {{ range $i, $faq := .Params.faqs }}<details open><summary>{{ $faq.question }}</summary><div class="cm-faq-answer">{{ $faq.answer }}</div></details>{{ end }}
       </div>
     </div>
   </section>
@@ -204,7 +203,7 @@
         <h2 id="cm-final-title">Bir sonraki analize, daha hazırlıklı başlayın.</h2>
         <p>Yedi asenkron program. Öncesinde 2 saat bire bir hazırlık, öğrenirken canlı destek, bitirdikten sonra 3 saat bire bir değerlendirme. Toplam 5 saat kişisel mentörlük, tek pakette.</p>
       </div>
-      <div class="cm-final-action"><span>MENTÖRLÜ FULL ACCESS FİYATI</span><strong>{{ .Params.price }}</strong><a class="cm-button cm-button-gold cm-button-full" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a><small>Güvenli ödeme: ERES Kampüs / Payhip</small></div>
+      <div class="cm-final-action"><span>MENTÖRLÜ FULL ACCESS FİYATI</span><strong>{{ .Params.price }}</strong><a class="cm-button cm-button-gold cm-button-full" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a><small>7 programa 2 yıl erişim · Güvenli ödeme: ERES Kampüs / Payhip</small></div>
     </div>
   </section>
   <div class="cm-mobile-cta" aria-label="Mentörlü paket kayıt bağlantısı"><span><small>7 program + 5 saat bire bir</small><strong>{{ .Params.price }}</strong></span><a href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-payment-provider="eres-kampus">Yerimi ayır</a></div>
