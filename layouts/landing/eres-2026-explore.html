@@ -1,0 +1,128 @@
+{{ define "main" }}
+<section class="ex26" id="ex26">
+  <nav class="ex-crumb" aria-label="Sayfa yolu"><a href="{{ "/reference/" | relURL }}">Reference Hub</a> / ERES 2026 Explore</nav>
+  <header class="ex-hero">
+    <div><p class="ex-kicker">ERES · ANNUAL REVIEW 2026</p><h1>Bilimin içinde<br>bir keşif.</h1><p>Bir DNA dizisini karşılaştırın, veriyi görselleştirin, protein modellerini inceleyin. 2026'nın bilimsel dünyasını bu kez okuyarak değil, deneyerek keşfedin.</p><a class="ex-primary" href="#ex-stations">Keşfe başlayın <span aria-hidden="true">↓</span></a><small>Ücretsiz · Kayıt gerektirmez · Kendi hızınızda</small></div>
+    <svg viewBox="0 0 440 330" role="img" aria-label="DNA sarmalı, veri noktaları ve moleküler ağlardan oluşan bilimsel illüstrasyon">
+      <defs><radialGradient id="ex-glow"><stop stop-color="#39cbbb" stop-opacity=".4"/><stop offset="1" stop-color="#39cbbb" stop-opacity="0"/></radialGradient></defs>
+      <circle cx="224" cy="160" r="157" fill="url(#ex-glow)"/>
+      <g fill="none" stroke="#92d6cb" opacity=".35"><ellipse cx="220" cy="160" rx="190" ry="74" transform="rotate(-24 220 160)"/><ellipse cx="220" cy="160" rx="180" ry="84" transform="rotate(33 220 160)"/><circle cx="220" cy="160" r="122" stroke-dasharray="2 8"/></g>
+      <g fill="none" stroke-linecap="round" stroke-width="7"><path stroke="#90e7d8" d="M152 30C310 85 110 112 275 170S150 250 290 300"/><path stroke="#9cb8fa" d="M275 30C110 85 310 112 152 170S290 250 152 300"/></g>
+      <g stroke="#ecffff" stroke-width="2" opacity=".7"><path d="M172 39L255 39M192 57L234 57M211 75L213 75M196 98L232 98M175 119L251 119M161 145L269 145M163 169L263 169M189 191L239 191M205 213L224 213M197 238L240 238M174 260L260 260M154 284L286 284"/></g>
+      <g fill="#ffd48c"><circle cx="65" cy="90" r="7"/><circle cx="368" cy="108" r="8"/><circle cx="354" cy="263" r="5"/><circle cx="72" cy="238" r="5"/></g>
+      <g fill="#b2ece4"><circle cx="49" cy="168" r="3"/><circle cx="394" cy="207" r="4"/><circle cx="339" cy="42" r="4"/></g>
+    </svg>
+  </header>
+  <section class="ex-intro" id="ex-stations">
+    <div><p class="ex-kicker">01 / KEŞİF ALANI</p><h2>Bir araştırmacının masasındaki dört soru</h2><p>İstasyonları istediğiniz sırayla deneyin. Bunlar gerçek araştırma yöntemlerinin basitleştirilmiş, temsili örnekleridir.</p></div>
+    <div class="ex-pass"><strong id="ex-count" aria-live="polite">0 / 4 istasyon keşfedildi</strong><progress id="ex-progress" value="0" max="4" aria-label="Keşif ilerlemesi"></progress><small>Bu bir sınav değil; merakınıza göre ilerleyin.</small></div>
+  </section>
+  <noscript><p>İnteraktif istasyonlar için JavaScript gereklidir. Aşağıdaki eğitim bağlantıları ve yıllık değerlendirme yazıları JavaScript olmadan da kullanılabilir.</p></noscript>
+  <div class="ex-grid">
+    <article class="ex-station" id="ex-dna">
+      <div class="ex-tag"><span>01 · GENOMİK</span><span data-done="dna">Keşfe açık</span></div>
+      <h3>Bir harf, iki dizi.</h3><p>İki temsili DNA dizisini karşılaştırın. Farklı olan bazın üzerine dokunun.</p>
+      <div class="ex-lab ex-dna-lab">
+        <div class="ex-seq"><span>Referans</span><div aria-label="Referans dizi A C G T A C G T"><b>A</b><b>C</b><b>G</b><b>T</b><b>A</b><b>C</b><b>G</b><b>T</b></div></div>
+        <div class="ex-seq"><span>Örnek</span><div id="ex-bases" aria-label="Örnek dizisinde bir baz seçin">{{ range $i,$b := slice "A" "C" "G" "T" "G" "C" "G" "T" }}<button type="button" data-base="{{ $i }}" aria-label="{{ add $i 1 }}. baz: {{ $b }}">{{ $b }}</button>{{ end }}</div></div>
+      </div>
+      <p class="ex-feedback" id="ex-dna-msg" aria-live="polite">Hangi pozisyonda farklılık var?</p>
+      <p class="ex-note">Bir dizi farkı tek başına işlevsel etki veya hastalık kanıtı değildir.</p>
+      {{ with site.GetPage "/post/ncbi-ensembl-ucsc-genom-tarayicisi-uygulamali-egitim" }}<a class="ex-link" href="{{ .RelPermalink }}">Genomik veri kaynaklarını keşfedin →</a>{{ end }}
+    </article>
+    <article class="ex-station" id="ex-r">
+      <div class="ex-tag"><span>02 · VERİ ANALİZİ</span><span data-done="r">Keşfe açık</span></div>
+      <h3>Grafiğin arkasındaki veri</h3><p>Temsili gen ekspresyon verilerinde filtre eşiğini kaydırın. Grafiğin nasıl değiştiğini izleyin.</p>
+      <div class="ex-lab">
+        <label for="ex-threshold">Gösterim eşiği: <output id="ex-thresh-value">0</output> birim</label>
+        <input type="range" id="ex-threshold" min="0" max="10" step="1" value="0">
+        <div id="ex-bars" class="ex-bars" aria-label="Temsili ekspresyon grafiği">
+          {{ range $i,$v := slice 3 8 5 10 2 7 }}
+          <div class="ex-bar-col" data-val="{{ $v }}"><span>{{ $v }}</span><div class="ex-bar" style="height:{{ mul $v 10 }}%"></div><small>G{{ add $i 1 }}</small></div>
+          {{ end }}
+        </div>
+      </div>
+      <p class="ex-feedback" id="ex-r-msg" aria-live="polite">Tüm genler görünüyor. Eşiği değiştirin.</p>
+      <p class="ex-note">Bu yalnızca görselleştirme filtresidir; istatistiksel anlamlılık testi değildir. Veriler sentetiktir.</p>
+      {{ with site.GetPage "/post/biyoinformatik-icin-r-programlama" }}<a class="ex-link" href="{{ .RelPermalink }}">R ile biyolojik veri analizi →</a>{{ end }}
+    </article>
+    <article class="ex-station" id="ex-protein">
+      <div class="ex-tag"><span>03 · YAPISAL BİYOİNFORMATİK</span><span data-done="protein">Keşfe açık</span></div>
+      <h3>Güzel bir model, güvenilir bir model mi?</h3><p>Temsili protein modelinin güven katmanını açın; ardından modeli döndürerek farklı bölgeleri inceleyin.</p>
+      <div class="ex-lab ex-protein-lab">
+        <svg viewBox="0 0 300 180" role="img" aria-label="Protein zincirinin temsili şeması; güven katmanı renkleri ve çizgi stilleriyle gösterilir">
+          <g id="ex-protein-shape" fill="none" stroke="#507fa6" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
+            <path class="ex-p-high" d="M48 128C10 83 65 25 102 65S82 142 136 112S110 30 167 37S198 100 160 105"/>
+            <path class="ex-p-med" d="M160 105C139 137 184 149 205 121S229 64 258 85"/>
+            <path class="ex-p-low" d="M258 85C289 110 229 149 263 157"/>
+          </g>
+        </svg>
+        <button type="button" class="ex-toggle" id="ex-confidence" aria-pressed="false">Güven katmanını göster</button>
+        <label for="ex-rotate">Şemayı döndür</label><input type="range" id="ex-rotate" min="-180" max="180" value="0" step="5">
+      </div>
+      <p class="ex-feedback" id="ex-protein-msg" aria-live="polite">Bir yapı tahminiyle deneysel yapı kanıtı aynı şey değildir.</p>
+      <p class="ex-note">Kavramsal 2B çizim; gerçek protein yapısı veya gerçek pLDDT verisi değildir.</p>
+      {{ with site.GetPage "/post/uygulamali_yapisal_biyoinformatik_ve_in_silico_protein_modelleme" }}<a class="ex-link" href="{{ .RelPermalink }}">Protein modellemeyi keşfedin →</a>{{ end }}
+    </article>
+    <article class="ex-station" id="ex-ai">
+      <div class="ex-tag"><span>04 · AI &amp; BİLİMSEL MUHAKEME</span><span data-done="ai">Keşfe açık</span></div>
+      <h3>AI bir analiz önerdi. İlk karar sizde.</h3><p>Bir gen ekspresyon çalışmasında AI, sonuçları anlamlı ilan etti. Siz neyi kontrol ederdiniz?</p>
+      <div class="ex-lab ex-ai-lab">
+        <blockquote>“İki gruptaki ortalama ekspresyon farklı. Bu gen biyolojik olarak anlamlıdır.”<small>Temsili AI yanıtı</small></blockquote>
+        <div class="ex-answers">
+          <button type="button" data-ai="0">Grafik güzel görünüyor, sonucu kabul ederim.</button>
+          <button type="button" data-ai="1">Deney tasarımı, veri ve istatistiksel yöntemi kontrol ederim.</button>
+          <button type="button" data-ai="2">AI'dan aynı yorumu yeniden isterim.</button>
+        </div>
+      </div>
+      <p class="ex-feedback" id="ex-ai-msg" aria-live="polite">Bir yaklaşım seçin.</p>
+      <p class="ex-note">İstatistiksel anlamlılık ve biyolojik önem farklı kavramlardır.</p>
+      {{ with site.GetPage "/post/biyoinformatik-giris-egitim-buyuk-veri-kurs" }}<a class="ex-link" href="{{ .RelPermalink }}">Biyoinformatiğin temel mantığını öğrenin →</a>{{ end }}
+    </article>
+  </div>
+  <section class="ex-route" id="ex-route">
+    <p class="ex-kicker">02 / KENDİ ARAŞTIRMANIZA TAŞIYIN</p><h2>Şimdi hangi bilimsel sorunun peşindesiniz?</h2><p>İlginizi çeken alanı seçin. Bu seçim bir yetkinlik testi değil, ilgili ERES programlarına ulaşmanın kısa bir yoludur.</p>
+    <div class="ex-choices" aria-label="Araştırma ilgi alanları">
+      <button type="button" data-route="intro" aria-pressed="false">Biyoinformatiğe giriş</button><button type="button" data-route="tools" aria-pressed="false">Diziler ve veri tabanları</button><button type="button" data-route="genome" aria-pressed="false">Genomlar</button><button type="button" data-route="r" aria-pressed="false">Veri analizi &amp; R</button><button type="button" data-route="single" aria-pressed="false">Tek hücre</button><button type="button" data-route="protein" aria-pressed="false">Protein yapıları</button><button type="button" data-route="phylo" aria-pressed="false">Evrimsel ilişkiler</button>
+    </div>
+    <div class="ex-result" id="ex-result" aria-live="polite">
+      <p id="ex-route-hint">İlgi alanınızı seçtiğinizde önerilen program burada açılır.</p>
+      {{ $routes := slice (dict "key" "intro" "path" "/post/biyoinformatik-giris-egitim-buyuk-veri-kurs" "why" "Omik veri türleri, araştırma soruları ve temel hesaplamalı yaklaşım için başlangıç.") (dict "key" "tools" "path" "/post/biyoinformatik-veritabanlari-araclar-egitimi" "why" "Dizi karşılaştırmaları ve biyolojik kayıtları keşfetmek için.") (dict "key" "genome" "path" "/post/ncbi-ensembl-ucsc-genom-tarayicisi-uygulamali-egitim" "why" "Gen, transkript ve genom koordinatlarıyla çalışmak için.") (dict "key" "r" "path" "/post/biyoinformatik-icin-r-programlama" "why" "Veri düzenleme, görselleştirme ve R ile araştırma uygulamaları için.") (dict "key" "single" "path" "/post/tek-hucre-rna-seq-analizi-egitimi" "why" "Hücresel çeşitliliği ve tek hücre verisi analizini keşfetmek için.") (dict "key" "protein" "path" "/post/uygulamali_yapisal_biyoinformatik_ve_in_silico_protein_modelleme" "why" "PDB, AlphaFold ve modelleme çıktılarının yorumlanması için.") (dict "key" "phylo" "path" "/post/phyml-uygulamali-filogenetik-egitimi" "why" "Dizi hizalama ve moleküler filogenetik yöntemleri için.") }}
+      {{ range $routes }}{{ $r := . }}{{ with site.GetPage $r.path }}
+      <div class="ex-course" data-course="{{ $r.key }}" hidden>
+        {{ with .Params.images }}<img src="{{ index . 0 | relURL }}" alt="" loading="lazy">{{ end }}
+        <div><span class="ex-kicker">KEŞİF ROTANIZ</span><h3>{{ .Title }}</h3><p>{{ $r.why }}</p><a class="ex-primary" href="{{ .RelPermalink }}">Programı ve kayıt seçeneklerini inceleyin →</a></div>
+      </div>
+      {{ end }}{{ end }}
+    </div>
+    <p><a class="ex-link" href="{{ "/post/" | relURL }}">Tüm eğitimleri görün →</a> · {{ with site.GetPage "/canli-egitimler/bire-bir-mentorlu-biyoinformatige-giris" }}<a class="ex-link" href="{{ .RelPermalink }}">Mentörlük hakkında bilgi alın →</a>{{ end }}</p>
+  </section>
+  <section class="ex-reading"><p class="ex-kicker">03 / 2026 YILLIK DEĞERLENDİRME</p><h2>Keşif burada bitmiyor.</h2><div class="ex-read-grid">
+    {{ range slice "/reference/yasam-bilimlerinde-2026" "/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi" "/reference/eres-2026-recap" }}{{ with site.GetPage . }}<a href="{{ .RelPermalink }}"><strong>{{ .Title }}</strong><span>Yazıyı okuyun →</span></a>{{ end }}{{ end }}
+  </div><p><a class="ex-link" href="https://forms.gle/MHuCVcbLWQvn8Y3U9">Türkiye'de yaşam bilimlerinde yapay zekâ araştırmamıza katılın →</a></p></section>
+</section>
+<style>
+.ex26{--ink:#153344;--muted:#4a6674;--teal:#006e70;--line:#cfdee1;--pale:#f1f7f7;max-width:1120px;margin:0 auto;padding:24px clamp(14px,3vw,32px) 60px;color:var(--ink);font-family:inherit;line-height:1.55}
+.ex26 *{box-sizing:border-box}.ex26 [hidden]{display:none!important}.ex26 h1,.ex26 h2,.ex26 h3{color:var(--ink);line-height:1.13;letter-spacing:-.035em;margin:.35rem 0 .8rem}.ex26 h2{font-size:clamp(1.6rem,3vw,2.25rem)}.ex26 h3{font-size:1.42rem}.ex26 p{margin:0 0 1rem}.ex26 a{color:var(--teal)}.ex26 button,.ex26 input{font:inherit}.ex26 button{cursor:pointer}.ex26 button:focus-visible,.ex26 a:focus-visible,.ex26 input:focus-visible{outline:3px solid #bb7309;outline-offset:3px}
+.ex-crumb{font-size:.83rem;margin-bottom:18px;color:var(--muted)}.ex-hero{background:radial-gradient(ellipse at 75% 30%,#174b59,#102a40 70%);border-radius:25px;color:#e8f8f5;padding:clamp(25px,5vw,60px);display:grid;grid-template-columns:1.15fr 1fr;gap:15px;align-items:center;overflow:hidden}.ex-hero h1{font-size:clamp(2.7rem,6vw,5rem);color:#fff;letter-spacing:-.055em;line-height:1.02}.ex-hero p{max-width:480px;color:#d6eeea}.ex-hero svg{width:100%;height:auto}.ex-hero small{display:block;color:#b7d9d8;margin-top:14px}.ex-kicker{font-size:.72rem;letter-spacing:.14em;font-weight:750;color:var(--teal);text-transform:uppercase}.ex-hero .ex-kicker{color:#8be6cf}.ex26 .ex-primary{display:inline-block;background:var(--teal);border-radius:10px;padding:13px 18px;color:#fff;font-weight:700;text-decoration:none;line-height:1.4}.ex-hero .ex-primary{background:#a0eedb;color:#103d43}.ex-intro{display:grid;grid-template-columns:1fr minmax(190px,260px);align-items:end;gap:24px;margin:40px 0 20px;scroll-margin-top:20px}.ex-intro p{color:var(--muted)}.ex-pass{padding:15px;background:var(--pale);border:1px solid var(--line);border-radius:12px}.ex-pass strong,.ex-pass small{display:block}.ex-pass small{font-size:.78rem;color:var(--muted)}.ex-pass progress{width:100%;height:9px;accent-color:var(--teal)}
+.ex-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.ex-station{padding:clamp(16px,2.5vw,25px);border:1px solid var(--line);border-radius:18px;display:flex;flex-direction:column;min-width:0;background:#fff}.ex-station>p{color:var(--muted)}.ex-tag{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.68rem;font-weight:750;color:var(--teal);letter-spacing:.07em;margin-bottom:12px}.ex-tag span:last-child{letter-spacing:0;border-radius:20px;background:var(--pale);padding:3px 8px}.ex-tag .ex-done{background:#d6f2df!important;color:#17553a}.ex-lab{padding:14px;background:var(--pale);border-radius:12px;margin-bottom:10px;min-height:180px}.ex-lab label{display:block;font-size:.83rem;font-weight:650;margin:5px 0}.ex-lab input[type=range]{width:100%;accent-color:var(--teal);height:25px}.ex-seq{margin:10px 0}.ex-seq>span{font-size:.77rem;font-weight:700;display:block;margin-bottom:5px}.ex-seq>div{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px}.ex-seq b,.ex-seq button{display:grid;place-items:center;height:40px;border:1px solid var(--line);border-radius:6px;background:#fff;font-family:monospace;font-size:1rem;color:var(--ink);padding:0}.ex-seq button:hover{border-color:var(--teal)}.ex-seq button.ex-correct{background:#bcead9;border:2px solid var(--teal)}.ex-seq button.ex-retry{border:2px solid #bb7309}.ex26 .ex-feedback{font-size:.88rem;font-weight:650;color:var(--ink);min-height:2.8em;margin:.25rem 0 .65rem}.ex26 .ex-note{font-size:.77rem;color:var(--muted);margin-bottom:.8rem}.ex26 .ex-link{font-weight:700;text-decoration:underline;text-underline-offset:3px}.ex-station>.ex-link{margin-top:auto;font-size:.88rem}.ex-bars{display:flex;gap:7px;align-items:end;height:140px;padding:5px 2px 20px;border-bottom:1px solid #9fbabc}.ex-bar-col{position:relative;flex:1;height:100%;display:flex;align-items:center;justify-content:end;flex-direction:column;min-width:0}.ex-bar-col>span{font-size:.73rem;font-weight:700}.ex-bar{width:75%;min-width:10px;background:linear-gradient(#43b9a7,#006e70);border-radius:5px 5px 0 0;transition:height .2s,opacity .2s}.ex-bar-col small{position:absolute;bottom:-18px;font-size:.72rem}.ex-bar-col.ex-filtered .ex-bar{opacity:.12}.ex-bar-col.ex-filtered>span{opacity:.45}
+.ex-protein-lab svg{display:block;width:100%;height:145px}.ex-protein-lab .ex-confidence-on .ex-p-high{stroke:#1765b1}.ex-protein-lab .ex-confidence-on .ex-p-med{stroke:#0e9eb6}.ex-protein-lab .ex-confidence-on .ex-p-low{stroke:#cf8517;stroke-dasharray:5 6}.ex-toggle,.ex-answers button,.ex-choices button{border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);padding:10px 12px;text-align:left;font-weight:600;font-size:.86rem}.ex-toggle[aria-pressed=true],.ex-choices button[aria-pressed=true],.ex-answers button.ex-selected{background:#d8efea;border-color:var(--teal);color:#004e50}.ex-ai-lab blockquote{margin:0 0 10px;padding:8px 12px;border-left:3px solid var(--teal);font-size:.86rem;color:var(--ink)}.ex-ai-lab blockquote small{display:block;color:var(--muted);margin-top:5px}.ex-answers{display:grid;gap:6px}.ex-answers button:hover,.ex-toggle:hover,.ex-choices button:hover{border-color:var(--teal)}
+.ex-route{margin:40px 0;padding:clamp(18px,4vw,36px);background:var(--pale);border:1px solid var(--line);border-radius:20px}.ex-choices{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.ex-choices button{border-radius:24px;min-height:42px}.ex-result{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0 20px;min-height:90px}.ex-result p:last-child{margin-bottom:0}.ex-course{display:grid;grid-template-columns:minmax(110px,220px) 1fr;gap:20px;align-items:center}.ex-course img{width:100%;max-height:180px;object-fit:contain;border-radius:8px}.ex-course h3{font-size:1.45rem}.ex-read-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.ex-read-grid a{display:flex;flex-direction:column;justify-content:space-between;gap:12px;border:1px solid var(--line);padding:16px;border-radius:12px;color:var(--ink);text-decoration:none}.ex-read-grid a span{font-size:.83rem;color:var(--teal);font-weight:700}.ex-read-grid a:hover{border-color:var(--teal)}
+@media(max-width:740px){.ex-hero,.ex-intro,.ex-grid,.ex-read-grid{grid-template-columns:1fr}.ex-hero svg{max-height:210px}.ex-intro{gap:10px}.ex-course{grid-template-columns:1fr}.ex-course img{max-width:240px}.ex-hero{border-radius:18px}.ex26 .ex-primary{max-width:100%;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){.ex-bar{transition:none}}
+</style>
+<script>
+(function(){
+"use strict";
+const root=document.getElementById("ex26"); if(!root)return;
+const by=id=>document.getElementById(id);const done=new Set();
+function complete(key){if(done.has(key))return;done.add(key);const label=root.querySelector('[data-done="'+key+'"]');label.textContent="Keşfedildi ✓";label.classList.add("ex-done");by("ex-count").textContent=done.size+" / 4 istasyon keşfedildi";by("ex-progress").value=done.size;}
+root.querySelectorAll("[data-base]").forEach(b=>b.addEventListener("click",()=>{root.querySelectorAll("[data-base]").forEach(x=>x.classList.remove("ex-retry","ex-correct"));if(Number(b.dataset.base)===4){b.classList.add("ex-correct");by("ex-dna-msg").textContent="Tam burada! 5. pozisyonda A → G farkı var. Şimdi bu farkın hangi genomik bağlamda olduğunu araştırabilirsiniz.";complete("dna");}else{b.classList.add("ex-retry");by("ex-dna-msg").textContent="Bu pozisyonda bazlar aynı. Dizileri yan yana karşılaştırıp başka bir baz seçin.";}}));
+by("ex-threshold").addEventListener("input",e=>{const v=Number(e.target.value);by("ex-thresh-value").textContent=v;let count=0;root.querySelectorAll("[data-val]").forEach(x=>{const keep=Number(x.dataset.val)>=v;x.classList.toggle("ex-filtered",!keep);if(keep)count++;});by("ex-r-msg").textContent=count+" gen seçilen gösterim eşiğini karşılıyor. Filtreleme, hangi verileri görünür kıldığınızı değiştirir.";complete("r");});
+by("ex-confidence").addEventListener("click",e=>{const on=e.target.getAttribute("aria-pressed")!=="true";e.target.setAttribute("aria-pressed",String(on));e.target.textContent=on?"Güven katmanını gizle":"Güven katmanını göster";by("ex-protein-shape").classList.toggle("ex-confidence-on",on);by("ex-protein-msg").textContent=on?"Mavi: yüksek, turkuaz: orta, kesikli turuncu: düşük temsili güven. Düşük güvenli bölgeleri yorumlarken dikkatli olun.":"Güven bilgisi gizlendi. Bir modelin görünüşü tek başına güvenilirliğini göstermez.";if(on)complete("protein");});
+by("ex-rotate").addEventListener("input",e=>{by("ex-protein-shape").setAttribute("transform","rotate("+Number(e.target.value)+" 150 90)");});
+root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{root.querySelectorAll("[data-ai]").forEach(x=>x.classList.toggle("ex-selected",x===b));const n=Number(b.dataset.ai);by("ex-ai-msg").textContent=["Grafiğin görünüşü bilimsel geçerliliği kanıtlamaz. Veri ve yöntem hakkında hangi bilgilerin eksik olduğunu düşünün.","Evet. Örneklem, deney tasarımı, normalizasyon, istatistiksel varsayımlar ve biyolojik bağlam birlikte değerlendirilmelidir.","Aynı yanıtın tekrarlanması bağımsız doğrulama değildir. Veri ve yöntem üzerinden kontrol etmek daha güvenilir."][n];if(n===1)complete("ai");}));
+root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
+})();
+</script>
+{{ end }}
