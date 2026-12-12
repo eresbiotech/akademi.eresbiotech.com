@@ -90,12 +90,12 @@ function molecule(key){
   m.setStyle({},{});
   m.setStyle({chain:"A"},{stick:{radius:.17,color:0x227a83},sphere:{scale:.21,color:0x227a83}});
   m.setStyle({chain:"B"},{stick:{radius:.17,color:0x8278bd},sphere:{scale:.21,color:0x8278bd}});
-  m.addStyle({atom:["N1","N3","N7","N9","N2","N4","N6","O2","O4","O6"]},{sphere:{scale:.23,colorscheme:"Jmol"}});
+  m.setStyle({atom:["N1","N3","N7","N9","N2","N4","N6","O2","O4","O6"]},{sphere:{scale:.23,colorscheme:"Jmol"}},true);
   m.setStyle({resn:"HOH"},{});
  }else{
   m.setStyle({},{cartoon:{color:"spectrum",arrows:true,tubes:false,thickness:.35}});
   // Cysteine side chains as subtle atomic detail; no invented contacts.
-  m.addStyle({resn:"CYS"},{stick:{radius:.15,color:0xb28345}});
+  m.setStyle({resn:"CYS"},{stick:{radius:.15,color:0xb28345}},true);
   m.setStyle({resn:"HOH"},{});
  }
  viewer.zoomTo({resn:"HOH",invert:true});
