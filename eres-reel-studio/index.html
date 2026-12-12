@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="theme-color" content="#f7f4ed">
+<title>ERES Reel Studio · Kayıt modu</title>
+<style>
+:root{color-scheme:light;font:16px/1.45 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#eef2ee;color:#253e3e}*{box-sizing:border-box}body{margin:0;padding:20px}button,a{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible{outline:3px solid #b67a35;outline-offset:4px}.shell{max-width:1050px;margin:auto;display:grid;grid-template-columns:minmax(240px,400px) minmax(260px,430px);gap:30px;align-items:start;justify-content:center}h1{font-size:1.65rem;line-height:1.15;margin:5px 0 8px}.eyebrow{font-size:.7rem;letter-spacing:.12em;font-weight:800;color:#286d61}.panel{padding:18px;background:#fffdf8;border:1px solid #dbe3db;border-radius:16px}.panel p{font-size:.9rem;color:#4f6662;margin:.6rem 0 1rem}.controls{display:flex;gap:8px;flex-wrap:wrap;margin:16px 0}button{border:1px solid #b8d3c6;border-radius:8px;background:#fff;color:#245b53;padding:10px 14px;font-weight:700}.primary{background:#276e65;border-color:#276e65;color:#fff}button:disabled{opacity:.5;cursor:default}.status{font-size:.87rem;min-height:2.6em;font-weight:650;color:#395950}.stage-shell{display:flex;justify-content:center;align-items:center;min-width:0}.stage{width:min(100%,calc((100svh - 40px)*9/16));aspect-ratio:9/16;position:relative;overflow:hidden;isolation:isolate;container-type:inline-size;background:#fcf8ef;border-radius:0;box-shadow:0 15px 50px #24403724;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#213f3e}
+.stage:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 90% 10%,#e6ddf3,transparent 55%),radial-gradient(ellipse at 10% 90%,#f8e4cf,transparent 58%),linear-gradient(140deg,#fffcf5,#e6f2e9);z-index:-2}.stage:after{content:"";position:absolute;inset:0;background-image:radial-gradient(#6997871a .6px,transparent .6px);background-size:16px 16px;z-index:-1;pointer-events:none}
+.brand{position:absolute;top:10%;left:9%;right:13%;display:flex;align-items:center;gap:2cqw;font-weight:800;font-size:3.6cqw;letter-spacing:.12em;color:#286d61}.brand i{display:inline-block;width:2.1cqw;height:2.1cqw;border-radius:50%;background:#4ba08d;box-shadow:0 0 0 1cqw #4ba08d15}
+.scene-text{position:absolute;top:16%;left:8.5%;right:11%;z-index:2}.scene-kicker{font-size:3.4cqw;font-weight:800;letter-spacing:.1em;color:#88623b;margin:0 0 1.5cqw}.scene-title{font-size:8.1cqw;line-height:1.09;font-weight:790;letter-spacing:-.055em;margin:0;text-wrap:balance}.scene-title em{font-style:normal;color:#2e7e6e}.scene-sub{font-size:4.1cqw;line-height:1.35;font-weight:570;color:#496663;margin:3cqw 0 0;max-width:92%}
+.visual{position:absolute;left:6%;right:10%;top:36%;height:38%;background:#fffdf9;border:1px solid #d7e2d9;border-radius:4cqw;overflow:hidden;box-shadow:0 3cqw 7cqw #395b4e17}.model{position:absolute;inset:0;overflow:hidden}#ex-universe{width:100%;height:100%;display:block}.visual-label{position:absolute;left:4%;bottom:5%;background:#fffff1e9;color:#415c56;border:1px solid #d9e3d8;border-radius:2cqw;font-size:2.9cqw;font-weight:680;padding:1.2cqw 2cqw;max-width:92%}
+.demo{position:absolute;inset:0;padding:4cqw;display:grid;align-content:center;gap:3cqw;background:#f1f7f2;color:#304e49}.demo h3{font-size:4cqw;margin:0}.seq-label{font-size:3.1cqw;color:#496b65}.seq{display:grid;grid-template-columns:repeat(8,1fr);gap:.7cqw}.seq b{height:8cqw;border:1px solid #cfe2d5;background:#fff;border-radius:1.3cqw;display:grid;place-items:center;font:700 3.8cqw ui-monospace,monospace}.seq .found{background:#b8ebd0;color:#155a37;border:2px solid #529e77;box-shadow:0 0 3cqw #529e7740}.feedback{font-size:3.6cqw;font-weight:700;line-height:1.35;min-height:9cqw;margin:0}.chart{display:flex;align-items:end;gap:2cqw;height:27cqw;padding-top:3cqw;border-bottom:1px solid #a2b8b3}.barcol{height:100%;flex:1;display:flex;flex-direction:column;justify-content:end;align-items:center;font-size:3cqw;font-weight:700;transition:opacity .3s}.barcol i{display:block;width:80%;background:linear-gradient(0deg,#6c80bc,#bac8ed);border-radius:1cqw 1cqw 0 0}.barcol.dim{opacity:.2}.slider{height:2cqw;border-radius:2cqw;background:#cdd8eb;position:relative;margin:2cqw 1cqw}.slider:before{content:"";display:block;height:100%;width:var(--v,0%);background:#5c729f;border-radius:2cqw}.slider:after{content:"";position:absolute;top:50%;left:var(--v,0%);width:4.5cqw;height:4.5cqw;background:#6379ac;border:2px solid white;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 1px 3px #43577770}.route-card{background:#fff;border:1px solid #d4e3d9;padding:3cqw;border-radius:2.5cqw;display:grid;gap:1.3cqw}.route-card b{font-size:3.8cqw;line-height:1.2}.route-card small{font-size:3cqw;color:#52746a}.route-card.active{border:2px solid #72b09a;background:#e5f3e9}
+.mira{position:absolute;left:9%;right:12%;top:77%;display:flex;gap:2.5cqw;align-items:center;font-size:3.35cqw;color:#605343;line-height:1.35}.mira b{flex:0 0 7.5cqw;height:7.5cqw;display:grid;place-content:center;background:#eddbc1;border-radius:2.2cqw;color:#76512d;font:700 4.7cqw Georgia,serif}.mira span{font-weight:650}.footer{position:absolute;top:85%;left:9%;right:13%;font-size:3.1cqw;color:#3a675e;font-weight:700}.cta{display:inline-block;background:#276e65;color:white;padding:3cqw 4cqw;border-radius:2.5cqw;font-weight:750;font-size:4.4cqw;line-height:1.2}.end-title{font-size:9cqw}
+.stage[data-scene="end"] .visual{top:39%;height:32%}.stage[data-scene="end"] .scene-text{top:19%}.stage[data-scene="end"] .scene-title{font-size:9.2cqw}.stage[data-scene="end"] .mira{top:74%}.stage[data-scene="end"] .footer{top:83%}
+.hidden,[hidden]{display:none!important}.fade{animation:appear .36s ease both}@keyframes appear{from{opacity:0;transform:translateY(1.5cqw)}to{opacity:1;transform:translateY(0)}}.pulse{animation:pulse .45s ease both}@keyframes pulse{50%{transform:scale(1.09)}}
+.guide{font-size:.82rem;color:#526660}.guide ol{padding-left:20px;line-height:1.6}.panel a{color:#256b61}.timebar{height:5px;border-radius:9px;background:#e0e8df;overflow:hidden;margin:12px 0}.timebar i{height:100%;background:#4f9981;display:block;width:0%}.studio-full:fullscreen{width:100%;height:100%;display:flex;background:#101916;align-items:center;justify-content:center}.studio-full:fullscreen .stage{width:min(100vw,56.25vh);height:auto;max-width:none;box-shadow:none}
+@media(max-width:700px){body{padding:12px}.shell{display:flex;flex-direction:column;gap:16px;align-items:center}.stage-shell{width:100%;order:1}.stage{width:min(100%,400px)}.panel{width:min(100%,480px);order:2}}@media(prefers-reduced-motion:reduce){.fade,.pulse{animation:none}.barcol{transition:none}}
+</style>
+</head>
+<body>
+<main class="shell">
+<section class="panel">
+<p class="eyebrow">ERES · ÜRETİM ARAÇLARI</p>
+<h1>Reel Studio</h1>
+<p>Explore için hazır dikey reklam. Kayıt alanının dışında kalan bu kontrol paneli videoya dahil değildir.</p>
+<p><strong>Explore · Keşiften yetkinliğe</strong><br>18 saniye · 9:16 · Sessiz · Ekran kaydı için</p>
+<div class="controls"><button type="button" id="start" class="primary">3 sn sonra oynat</button><button type="button" id="reset">Başa al</button><button type="button" id="full">Tam ekran</button></div>
+<div class="status" id="status" role="status" aria-live="polite">Hazır. Sahne 1 gösteriliyor.</div>
+<div class="timebar" aria-hidden="true"><i id="progress"></i></div>
+<div class="guide"><strong>Mac'te kayıt alma</strong><ol><li>Shift + Command + 5 tuşlarına basın, seçili bölgeyi kaydetmeyi seçin.</li><li>Kayıt alanını yalnızca sağdaki dikey sahneye hizalayın ve kaydı başlatın.</li><li>“3 sn sonra oynat” düğmesine basın. İmleci sahnenin dışına çıkarın.</li><li>18 saniyelik sahne tamamlandığında kaydı durdurun. Baş ve sondaki beklemeyi kırpın.</li></ol><p>Bu araç dosya üretmez; mevcut Explore modelleri ve eğitimdeki temsili görevlerle otomatik bir reklam akışı oynatır.</p><p><a href="/eres-2026-explore/">Explore deneyimini aç →</a></p></div>
+</section>
+<div class="stage-shell studio-full" id="stage-shell">
+<div class="stage" id="stage" data-scene="dna" aria-label="9:16 reklam sahnesi">
+<div class="brand"><i></i> ERES EXPLORE</div>
+<div class="scene-text" id="scene-text"><p class="scene-kicker" id="kicker">YAŞAM BİLİMLERİ</p><h2 class="scene-title" id="title">Bilimi sadece okuma.<br><em>Kurcala.</em></h2><p class="scene-sub" id="subtitle">Biyoinformatiğin dünyasını deneyimle.</p></div>
+<div class="visual" id="visual">
+<div class="model" id="model"><canvas id="ex-universe" width="640" height="500" aria-label="Etkileşimli bilimsel model"></canvas><div class="visual-label" id="model-label">B-form DNA · Temsili model</div></div>
+<div class="demo hidden" id="dna-demo"><h3>Bir harf, iki dizi.</h3><div><div class="seq-label">Referans</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b>A</b><b>C</b><b>G</b><b>T</b></div></div><div><div class="seq-label">Örnek</div><div class="seq"><b>A</b><b>C</b><b>G</b><b>T</b><b id="base">G</b><b>C</b><b>G</b><b>T</b></div></div><p class="feedback" id="dna-feedback">Farklı bazı bul.</p><div class="seq-label">Temsili dizi</div></div>
+<div class="demo hidden" id="r-demo"><h3>Grafiğin arkasındaki veri</h3><div class="chart" id="chart"></div><div class="seq-label">Gösterim eşiği: <b id="threshold">0</b></div><div class="slider" id="slider"></div><p class="feedback" id="r-feedback">6 gen görünür.</p><div class="seq-label">Temsili veri · Görsel filtre</div></div>
+<div class="demo hidden" id="routes-demo"><div class="route-card"><b>Biyoinformatiğe Giriş</b><small>Omik veriler · Araştırma mantığı</small></div><div class="route-card active"><b>R ile Biyolojik Veri Analizi</b><small>Kendi verini keşfet →</small></div><div class="route-card"><b>Protein Modelleme</b><small>Moleküler yapıları incele</small></div></div>
+<div class="demo hidden" id="end-demo"><div style="text-align:center"><span class="eyebrow" style="font-size:3.2cqw">KENDİ ÖĞRENME ROTANI KEŞFET</span><p style="font-size:5.8cqw;font-weight:800;line-height:1.14;margin:3cqw 0">Ücretsiz bilimsel<br>keşif deneyimi</p><div class="cta">Şimdi dene ↗</div><p style="font-size:3.2cqw;margin:2.5cqw 0 0">Üyelik gerektirmez.</p></div></div>
+</div>
+<div class="mira" id="mira"><b>M.</b><span id="mira-text">Birlikte kurcalayarak başlayalım mı?</span></div>
+<div class="footer" id="footer">ERES Biyoinformatik Akademi</div>
+</div></div>
+</main>
+<!-- Private control bridge for the existing Explore renderer. Not visible in the recording. -->
+<div hidden aria-hidden="true">
+<button id="ex-motion" type="button" aria-pressed="false"></button><button id="ex-turn-left" type="button"></button><button id="ex-turn-right" type="button"></button>
+<button type="button" data-universe="dna"></button><button type="button" data-universe="cell"></button><button type="button" data-universe="protein"></button>
+<span id="ex-scene-index"></span><span id="ex-scene-title"></span><span id="ex-scene-fact"></span>
+</div>
+<script src="/js/eres-explore-universe.js?v=20261212-biostudio"></script>
+<script>
+(function(){
+"use strict";
+const $=id=>document.getElementById(id);
+const scenes=[
+ {id:"dna",from:0,to:3.2,kicker:"YAŞAM BİLİMLERİ",title:"Bilimi sadece okuma.<br><em>Kurcala.</em>",sub:"Biyoinformatiğin dünyasını deneyimle.",model:"dna",label:"B-form DNA · Temsili model",mira:"Birlikte kurcalayarak başlayalım mı?"},
+ {id:"cell",from:3.2,to:5.8,kicker:"01 / KEŞFET",title:"Bir hücrenin<br><em>içine bak.</em>",sub:"Biyolojik yapıların ardındaki verileri düşün.",model:"cell",label:"Ökaryotik hücre · Temsili model",mira:"Her yapının anlatacağı bir hikâye var."},
+ {id:"protein",from:5.8,to:8.5,kicker:"02 / İNCELE",title:"Proteinin yapısını<br><em>keşfet.</em>",sub:"Diziden moleküler yapıya.",model:"protein",label:"Crambin · PDB 1CRN · Cα omurgası",mira:"Görünüş kadar bilimsel kanıt da önemli."},
+ {id:"dna-task",from:8.5,to:11.2,kicker:"03 / DENE",title:"Küçük bir fark.<br><em>Yeni bir soru.</em>",sub:"DNA dizilerini karşılaştır.",demo:"dna-demo",mira:"İşte burada, bir baz değişmiş!"},
+ {id:"data-task",from:11.2,to:14.3,kicker:"04 / ANALİZ ET",title:"Verilerle<br><em>çalışmaya başla.</em>",sub:"Bir filtre, grafiği nasıl değiştirir?",demo:"r-demo",mira:"Neyi gördüğümüz, nasıl baktığımıza bağlı."},
+ {id:"end",from:14.3,to:18,kicker:"ERES BİYOİNFORMATİK AKADEMİ",title:"Merakını<br><em>yetkinliğe</em> dönüştür.",sub:"Kendi araştırman için öğrenme rotanı keşfet.",demo:"end-demo",mira:"Mira ile keşfe başla.",footer:"akademi.eresbiotech.com"}
+];
+const values=[3,8,5,10,2,7];values.forEach((v,i)=>{const col=document.createElement("div");col.className="barcol";col.dataset.value=String(v);const label=document.createElement("span");label.textContent=String(v);const bar=document.createElement("i");bar.style.height=(v*8)+"%";const name=document.createElement("small");name.textContent="G"+(i+1);col.append(label,bar,name);$("chart").append(col);});
+let frame=0,countdown=0,begin=0,current=-1,playing=false,active=false;
+function modelMotion(on){const b=$("ex-motion");const paused=b.getAttribute("aria-pressed")==="true";if(on===paused)b.click();}
+function enter(index){
+ const s=scenes[index];current=index;$("stage").dataset.scene=s.id;
+ $("kicker").textContent=s.kicker;$("title").innerHTML=s.title;$("subtitle").textContent=s.sub;$("mira-text").textContent=s.mira;$("footer").textContent=s.footer||"ERES Biyoinformatik Akademi";
+ $("model").classList.toggle("hidden",!s.model);["dna-demo","r-demo","routes-demo","end-demo"].forEach(id=>$(id).classList.toggle("hidden",s.demo!==id));
+ if(s.model){document.querySelector('[data-universe="'+s.model+'"]').click();$("model-label").textContent=s.label;modelMotion(true);}
+ else modelMotion(false);
+ $("scene-text").classList.remove("fade");void $("scene-text").offsetWidth;$("scene-text").classList.add("fade");
+ $("base").classList.remove("found","pulse");$("dna-feedback").textContent="Farklı bazı bul.";
+ setThreshold(0);
+}
+function setThreshold(v){$("threshold").textContent=v;$("slider").style.setProperty("--v",(v*10)+"%");let count=0;document.querySelectorAll("#chart .barcol").forEach(n=>{const show=Number(n.dataset.value)>=v;n.classList.toggle("dim",!show);if(show)count++;});$("r-feedback").textContent=count+" gen görünür.";}
+function showTime(t){const i=Math.max(0,scenes.findIndex(s=>t>=s.from&&t<s.to));if(i!==current)enter(i);const elapsed=t-scenes[i].from;if(scenes[i].id==="dna-task"&&elapsed>.8&&!$("base").classList.contains("found")){$("base").classList.add("found","pulse");$("dna-feedback").textContent="5. baz: A → G farkı!";}if(scenes[i].id==="data-task")setThreshold(Math.min(8,Math.max(0,Math.floor((elapsed-.35)*3.4))));$("progress").style.width=Math.min(100,t/18*100)+"%";}
+function stop(){cancelAnimationFrame(frame);clearInterval(countdown);playing=false;active=false;$("start").disabled=false;}
+function reset(){stop();enter(0);modelMotion(false);$("progress").style.width="0%";$("status").textContent="Hazır. Sahne 1 gösteriliyor.";}
+function tick(now){if(!playing)return;const t=(now-begin)/1000;if(t>=18){stop();$("progress").style.width="100%";$("status").textContent="Bitti. Ekran kaydını durdurabilirsiniz.";return;}showTime(t);$("status").textContent="Oynatılıyor · "+t.toFixed(1)+" / 18 sn";frame=requestAnimationFrame(tick);}
+function start(){if(active)return;reset();active=true;$("start").disabled=true;let n=3;$("status").textContent="Başlıyor: "+n;countdown=setInterval(()=>{n--;if(n>0){$("status").textContent="Başlıyor: "+n;return;}clearInterval(countdown);playing=true;begin=performance.now();enter(0);frame=requestAnimationFrame(tick);},1000);}
+$("start").addEventListener("click",start);$("reset").addEventListener("click",reset);
+$("full").addEventListener("click",async()=>{try{await $("stage-shell").requestFullscreen();$("status").textContent="Tam ekran. Başlatmak için Space; çıkmak için Esc.";}catch(e){$("status").textContent="Tam ekran açılamadı. Seçili ekran bölgesini kaydedin.";}});
+document.addEventListener("keydown",e=>{if(document.fullscreenElement&&e.code==="Space"){e.preventDefault();start();}});
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&active){reset();$("status").textContent="Sekme görünür değilken kayıt akışı durduruldu.";}});reset();
+})();
+</script>
+</body></html>
