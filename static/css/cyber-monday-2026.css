@@ -74,3 +74,16 @@
 
 .cm-hero-direct{margin-top:18px;min-width:min(100%,340px)}
 @media(max-width:520px){.cm-hero-direct{display:flex;width:100%;font-size:.9rem}}
+
+/* 2026-12-12: compact weekend sales hero; one primary action above the fold. */
+.cm-hero-grid{padding-block:clamp(26px,4vw,52px);gap:clamp(20px,3vw,48px);grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr)}
+.cm-hero h1{font-size:clamp(2rem,3.6vw,3.45rem);line-height:1.13;margin:0 0 14px;max-width:19ch}
+.cm-hero-lead{font-size:clamp(.95rem,1.3vw,1.09rem);line-height:1.55}
+.cm-hero-price{font-size:clamp(2rem,3.5vw,3rem);font-weight:850;line-height:1.1;color:#f4ca72;margin:18px 0 4px;letter-spacing:-.035em}
+.cm-hero-start{font-size:.86rem;color:#e7eff2;margin:0 0 12px}
+.cm-hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.cm-hero-question{color:#fff!important;text-decoration:underline;text-underline-offset:4px;font-size:.86rem}
+.cm-hero-visual img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 18px 50px #001a2d55}
+.cm-mentor-bio{font-size:.92rem;color:#4e6477;margin:10px 0 5px;line-height:1.55}
+@media(max-width:960px){.cm-hero-grid{grid-template-columns:1fr}.cm-hero-visual{display:none}.cm-hero-copy{max-width:690px}}
+@media(max-width:700px){.cm-hero-grid{padding-block:26px 32px}.cm-hero h1{font-size:clamp(2rem,7.7vw,2.8rem)}.cm-hero-actions{gap:12px}.cm-hero-actions .cm-button{width:100%;justify-content:center}.cm-hero-question{display:block;width:100%;text-align:center}}
