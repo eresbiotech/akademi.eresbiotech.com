@@ -274,6 +274,6 @@ root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{ro
 root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
 })();
 </script>
-<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-webgl" defer></script>
-<script src="{{ "js/eres-explore-scientific.js" | relURL }}?v=20261212-webgl" defer></script>
+<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-webgl-fix2" defer></script>
+<script src="{{ "js/eres-explore-scientific.js" | relURL }}?v=20261212-webgl-fix2" defer></script>
 {{ end }}
