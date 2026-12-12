@@ -257,6 +257,8 @@
 .ex26 .ex-model-legend small{flex-basis:100%;margin:2px 0 0;color:#53686b;font-size:.75rem}
 .ex-model-legend a{font-weight:700;text-decoration:underline}
 @media(max-width:850px){.ex-canvas-wrap{aspect-ratio:1.3}}
+
+.ex-canvas-wrap{isolation:isolate}.ex-canvas-wrap #ex-scientific-viewer{inset:0;z-index:1}.ex-canvas-wrap .ex-scene-label,.ex-canvas-wrap .ex-crosshair{z-index:3}
 </style>
 <script>
 (function(){
@@ -272,5 +274,6 @@ root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{ro
 root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
 })();
 </script>
-<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-biostudio" defer></script>
+<script src="{{ "js/eres-explore-universe.js" | relURL }}?v=20261212-webgl" defer></script>
+<script src="{{ "js/eres-explore-scientific.js" | relURL }}?v=20261212-webgl" defer></script>
 {{ end }}
