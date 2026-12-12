@@ -7,6 +7,12 @@
     <h1 id="reference-hub-title">Biyoinformatik için güvenilir bilgi, gerçek ilerleme.</h1>
     <p>{{ .Description }}</p>
   </header>
+  <section aria-labelledby="reference-explore-title" style="margin:1.25rem 0;padding:clamp(18px,3vw,30px);border-radius:16px;background:#102d42;color:#e4f5f2">
+    <p style="margin:0 0 .4rem;color:#91e3d6;font-size:.76rem;font-weight:750;letter-spacing:.1em">ERES · ANNUAL REVIEW 2026</p>
+    <h2 id="reference-explore-title" style="color:#fff;margin:.25rem 0 .65rem;line-height:1.2">Bu kez bilimi deneyerek keşfedin.</h2>
+    <p style="color:#d7eef0;margin:0 0 1rem">DNA dizilerini karşılaştırın, biyolojik verilerle oynayın ve kendi araştırma ilginize uygun öğrenme rotasını keşfedin.</p>
+    <a href="{{ "/eres-2026-explore/" | relURL }}" style="display:inline-block;background:#a0eedb;color:#103d43;font-weight:700;text-decoration:none;border-radius:8px;padding:10px 16px">ERES 2026 Explore →</a>
+  </section>
   <div class="email-signup-placement">{{ partial "email-signup.html" (dict "page" . "config" $emailSignup.reference_hub "instance" "reference-hub" "variant" "banner") }}</div>
   {{ $pages := where .RegularPages "Draft" false }}
   {{ if $pages }}
