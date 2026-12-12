@@ -1,5 +1,5 @@
 +++
-title = "ERES 2026 Recap: Bu Yıl Neleri Kaçırmış Olabilirsiniz?"
+title = "ERES 2026 Recap: Yılın Favori Eğitimleri ve Bilimsel Keşifleri"
 slug = "eres-2026-recap"
 date = "2026-12-12T04:28:00+03:00"
 lastmod = "2026-12-12"
@@ -16,14 +16,14 @@ categories = ["Güncel", "Biyoinformatik"]
 tags = ["biyoinformatik", "eğitim", "mentörlük", "ERES Akademi", "2026"]
 primary_keyword = "ERES 2026 recap"
 content_type = "news"
-answer_first = "İlk biyoinformatik analiziniz, kendi verinizle çalışmak, bir proteinin yapısını keşfetmek… Bilimsel yolculuğunuzda bu yıl hangi fırsatlar vardı?"
+answer_first = "Biyolojik veriden protein yapılarına, bilimsel mentörlükten açık bilime: ERES’te 2026’nın öne çıkan öğrenme deneyimleri ve araştırmalarınıza kazandırabileceğiniz yeni yetkinlikler."
 capability_bridge = "Kendi araştırma alanınıza uygun biyoinformatik öğrenme rotasını keşfetmek için ERES Akademi'nin eğitim portföyünü inceleyebilirsiniz."
 related_references = ["/reference/yasam-bilimlerinde-2026/", "/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi/"]
 +++
 
-2026'da ilk biyoinformatik analizinizi gerçekleştirmiş, R ile kendi verinizi incelemiş veya bir bilimsel uzmanla araştırma sorunuzu tartışmış olabilirdiniz.
+Bir genin işlevini araştırmak, R ile biyolojik verileri görselleştirmek veya bir proteinin üç boyutlu yapısını incelemek… Her biri yeni bilimsel soruların başlangıcı.
 
-ERES'te bu yıl derslerin ötesine geçerek bilimsel merakı uygulamayla buluşturmak üzerine çalıştık. **Peki siz neleri keşfedebilirdiniz?**
+2026'da ERES'te araştırmacıların bu soruları kendi çalışmalarıyla buluşturabileceği eğitimler ve bilimsel deneyimler geliştirdik. Yılın öne çıkanlarını birlikte keşfedelim.
 
 {{< annual-review-2026 mode="recap" >}}
 
@@ -35,7 +35,7 @@ ERES'te bu yıl derslerin ötesine geçerek bilimsel merakı uygulamayla buluşt
 - **Biyoinformatik için R Programlama:** Kendi verinizle çalışmaya başlamak, analizleri anlamak ve görselleştirmek.
 - **Yapısal Biyoinformatik ve Protein Modelleme:** PDB ve AlphaFold çıktılarını incelemek, moleküler yapıların anlamını değerlendirmek.
 
-## Bir eğitimden çok daha fazlası
+## Araştırma sorunuza uygun öğrenme deneyimleri
 
 Belki sizin ihtiyacınız yeni bir programlama dili değil, tezinizdeki bir gen listesini yorumlamak. Belki bir protein yapısını incelemek veya türler arasındaki evrimsel ilişkileri araştırmak.
 
@@ -57,13 +57,11 @@ Bire bir mentörlük görüşmelerinde ise standart bir müfredattan önce araş
 
 **NaturaLogic ve OpenLab Quest:** Biyoçeşitlilik verileri, açık bilim ve laboratuvar sürdürülebilirliğini deneyimsel öğrenmeyle buluşturan çalışmalar.
 
-## Bu yıl kaçırdıklarınızı düşünün
+## Bir sonraki bilimsel keşfiniz
 
-Bir veri tabanında doğru kaydı bulabilmek. Bir analiz sonucunu bağımsız değerlendirebilmek. Kendi araştırma sorunuz için uygun yöntemi seçebilmek.
+Biyolojik veri kaynaklarını daha bilinçli kullanmak, analiz sonuçlarını bağımsız değerlendirmek ve kendi araştırma sorunuz için uygun yöntemi seçmek, bilimsel çalışmalarınıza yeni olanaklar kazandırabilir.
 
-Bunlar yalnızca bir eğitim kataloğundaki başlıklar değil; bilimsel çalışmanızda kullanabileceğiniz yetkinlikler.
-
-Henüz başlamadıysanız, bugün araştırma alanınıza uygun bir adım atabilirsiniz.
+İlginizi çeken araştırma alanını seçin; ERES Akademi'nin kendi hızınızda çalışabileceğiniz programlarıyla keşfinizi derinleştirin.
 
 **[Kendi bilimsel öğrenme rotanızı seçin →](/post/)**
 
