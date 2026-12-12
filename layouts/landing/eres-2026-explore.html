@@ -1,22 +1,41 @@
 {{ define "main" }}
 <section class="ex26" id="ex26">
   <nav class="ex-crumb" aria-label="Sayfa yolu"><a href="{{ "/reference/" | relURL }}">Reference Hub</a> / ERES 2026 Explore</nav>
-  <header class="ex-hero">
-    <div><p class="ex-kicker">ERES · ANNUAL REVIEW 2026</p><h1>Bilimin içinde<br>bir keşif.</h1><p>Bir DNA dizisini karşılaştırın, veriyi görselleştirin, protein modellerini inceleyin. 2026'nın bilimsel dünyasını bu kez okuyarak değil, deneyerek keşfedin.</p><a class="ex-primary" href="#ex-stations">Keşfe başlayın <span aria-hidden="true">↓</span></a><small>Ücretsiz · Kayıt gerektirmez · Kendi hızınızda</small></div>
-    <svg viewBox="0 0 440 330" role="img" aria-label="DNA sarmalı, veri noktaları ve moleküler ağlardan oluşan bilimsel illüstrasyon">
-      <defs><radialGradient id="ex-glow"><stop stop-color="#39cbbb" stop-opacity=".4"/><stop offset="1" stop-color="#39cbbb" stop-opacity="0"/></radialGradient></defs>
-      <circle cx="224" cy="160" r="157" fill="url(#ex-glow)"/>
-      <g fill="none" stroke="#92d6cb" opacity=".35"><ellipse cx="220" cy="160" rx="190" ry="74" transform="rotate(-24 220 160)"/><ellipse cx="220" cy="160" rx="180" ry="84" transform="rotate(33 220 160)"/><circle cx="220" cy="160" r="122" stroke-dasharray="2 8"/></g>
-      <g fill="none" stroke-linecap="round" stroke-width="7"><path stroke="#90e7d8" d="M152 30C310 85 110 112 275 170S150 250 290 300"/><path stroke="#9cb8fa" d="M275 30C110 85 310 112 152 170S290 250 152 300"/></g>
-      <g stroke="#ecffff" stroke-width="2" opacity=".7"><path d="M172 39L255 39M192 57L234 57M211 75L213 75M196 98L232 98M175 119L251 119M161 145L269 145M163 169L263 169M189 191L239 191M205 213L224 213M197 238L240 238M174 260L260 260M154 284L286 284"/></g>
-      <g fill="#ffd48c"><circle cx="65" cy="90" r="7"/><circle cx="368" cy="108" r="8"/><circle cx="354" cy="263" r="5"/><circle cx="72" cy="238" r="5"/></g>
-      <g fill="#b2ece4"><circle cx="49" cy="168" r="3"/><circle cx="394" cy="207" r="4"/><circle cx="339" cy="42" r="4"/></g>
-    </svg>
+  <header class="ex-hero ex-immersive">
+    <div class="ex-hero-copy"><p class="ex-kicker"><span class="ex-live-dot"></span> ERES EXPLORE <span class="ex-edition">/ 2026 EDITION</span></p>
+      <h1>Yaşamın koduna<br><em>dokunun.</em></h1>
+      <p>Bir baz değiştiğinde ne olur? Bir hücreyi veriden nasıl tanırız? Bir protein yapısı bize ne anlatır?</p>
+      <p class="ex-hero-sub">Biyoinformatiğin dünyasına küçük bir giriş. Döndürün, katmanları değiştirin, keşfedin.</p>
+      <a class="ex-primary" href="#ex-stations">İlk keşfe başlayın <span aria-hidden="true">↗</span></a>
+      <small>Ücretsiz keşif deneyimi · Üyelik gerekmez</small>
+    </div>
+    <div class="ex-scene" aria-label="Etkileşimli bilimsel görselleştirme">
+      <div class="ex-scene-head"><span>LIVE / CONCEPT LAB</span><button type="button" id="ex-motion" aria-pressed="false" aria-label="Animasyonu durdur">Ⅱ</button></div>
+      <div class="ex-canvas-wrap">
+        <canvas id="ex-universe" width="640" height="500" role="img" aria-label="Döndürülebilir, temsili üç boyutlu DNA sarmalı">DNA, hücre ve protein modellerinin kavramsal görselleştirmesi.</canvas>
+        <span class="ex-crosshair" aria-hidden="true">+</span>
+        <div class="ex-scene-label"><span id="ex-scene-index">01 / 03</span><strong id="ex-scene-title">DNA · Çift sarmal</strong><small id="ex-scene-fact">Baz çiftleri genetik bilginin yapı taşlarıdır.</small></div>
+      </div>
+      <div class="ex-scene-tabs" aria-label="Görselleştirme katmanı">
+        <button type="button" data-universe="dna" aria-pressed="true"><span>01</span> DNA</button>
+        <button type="button" data-universe="cell" aria-pressed="false"><span>02</span> HÜCRE</button>
+        <button type="button" data-universe="protein" aria-pressed="false"><span>03</span> PROTEİN</button>
+      </div>
+      <div class="ex-scene-controls"><button type="button" id="ex-turn-left" aria-label="Modeli sola döndür">↶</button><span>Sürükleyerek döndürün</span><button type="button" id="ex-turn-right" aria-label="Modeli sağa döndür">↷</button><span class="ex-scene-caption">Temsili model</span></div>
+      <noscript><p>Bilimsel modelleri etkileşimli keşfetmek için JavaScript'i etkinleştirin.</p></noscript>
+    </div>
   </header>
   <section class="ex-intro" id="ex-stations">
-    <div><p class="ex-kicker">01 / KEŞİF ALANI</p><h2>Bir araştırmacının masasındaki dört soru</h2><p>İstasyonları istediğiniz sırayla deneyin. Bunlar gerçek araştırma yöntemlerinin basitleştirilmiş, temsili örnekleridir.</p></div>
-    <div class="ex-pass"><strong id="ex-count" aria-live="polite">0 / 4 istasyon keşfedildi</strong><progress id="ex-progress" value="0" max="4" aria-label="Keşif ilerlemesi"></progress><small>Bu bir sınav değil; merakınıza göre ilerleyin.</small></div>
+    <div><p class="ex-kicker">01 / KEŞİF ALANI</p><h2>Keşif laboratuvarı</h2><p>Dört küçük bilimsel deney. Her biri bir araştırma sorusunu görünür kılıyor. İstediğiniz yerden başlayın.</p></div>
+    <div class="ex-pass"><strong id="ex-count" aria-live="polite">0 / 4 istasyon keşfedildi</strong><progress id="ex-progress" value="0" max="4" aria-label="Keşif ilerlemesi"></progress><small>Her keşif koleksiyonunuza yeni bir bilimsel kavram ekler.</small></div>
   </section>
+  <div class="ex-collection" aria-label="Keşif koleksiyonunuz">
+    <span data-token="dna"><b>◎</b> Dizi karşılaştırma</span>
+    <span data-token="r"><b>▥</b> Veri keşfi</span>
+    <span data-token="protein"><b>∿</b> Yapı &amp; güven</span>
+    <span data-token="ai"><b>✳</b> Bilimsel muhakeme</span>
+  </div>
+  <div id="ex-finished" class="ex-finished" hidden role="status"><strong>Dört bilimsel keşif tamamlandı.</strong> Şimdi en çok merak ettiğiniz alanı kendi araştırmanıza taşıyın. <a href="#ex-route">Öğrenme rotamı seç →</a></div>
   <noscript><p>İnteraktif istasyonlar için JavaScript gereklidir. Aşağıdaki eğitim bağlantıları ve yıllık değerlendirme yazıları JavaScript olmadan da kullanılabilir.</p></noscript>
   <div class="ex-grid">
     <article class="ex-station" id="ex-dna">
@@ -110,13 +129,70 @@
 .ex-route{margin:40px 0;padding:clamp(18px,4vw,36px);background:var(--pale);border:1px solid var(--line);border-radius:20px}.ex-choices{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}.ex-choices button{border-radius:24px;min-height:42px}.ex-result{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;margin:14px 0 20px;min-height:90px}.ex-result p:last-child{margin-bottom:0}.ex-course{display:grid;grid-template-columns:minmax(110px,220px) 1fr;gap:20px;align-items:center}.ex-course img{width:100%;max-height:180px;object-fit:contain;border-radius:8px}.ex-course h3{font-size:1.45rem}.ex-read-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:20px 0}.ex-read-grid a{display:flex;flex-direction:column;justify-content:space-between;gap:12px;border:1px solid var(--line);padding:16px;border-radius:12px;color:var(--ink);text-decoration:none}.ex-read-grid a span{font-size:.83rem;color:var(--teal);font-weight:700}.ex-read-grid a:hover{border-color:var(--teal)}
 @media(max-width:740px){.ex-hero,.ex-intro,.ex-grid,.ex-read-grid{grid-template-columns:1fr}.ex-hero svg{max-height:210px}.ex-intro{gap:10px}.ex-course{grid-template-columns:1fr}.ex-course img{max-width:240px}.ex-hero{border-radius:18px}.ex26 .ex-primary{max-width:100%;overflow-wrap:anywhere}}
 @media(prefers-reduced-motion:reduce){.ex-bar{transition:none}}
+
+/* Explore 2026 immersive edition. */
+.ex26{--ink:#182c39;--muted:#506575;--teal:#006d65;--line:#dce5e8;--pale:#f2f6f6;max-width:1240px}
+.ex26 .ex-immersive{position:relative;isolation:isolate;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:clamp(16px,3vw,42px);padding:clamp(22px,4.5vw,54px);background:radial-gradient(ellipse at 78% 47%,#173e49 0%,#101c35 42%,#0a1426 86%);border:1px solid #263b50;box-shadow:0 22px 55px #101b3024;border-radius:24px;overflow:hidden}
+.ex-hero-copy{position:relative;z-index:1}
+.ex26 .ex-immersive h1{font-size:clamp(2.65rem,5.1vw,5rem);line-height:.99;letter-spacing:-.065em;margin:24px 0 25px}
+.ex26 .ex-immersive h1 em{font-style:normal;color:#b1f4db;display:inline-block}
+.ex26 .ex-immersive .ex-kicker{display:flex;align-items:center;gap:7px;flex-wrap:wrap;font-size:.7rem;letter-spacing:.12em;color:#d3f6ef}
+.ex-live-dot{width:8px;height:8px;border-radius:50%;background:#a9f8c9;box-shadow:0 0 14px #a9f8c9;display:inline-block}
+.ex-edition{color:#95a8be}
+.ex26 .ex-immersive p:not(.ex-kicker){color:#d9e6ee;font-size:1rem;line-height:1.65}
+.ex26 .ex-immersive .ex-hero-sub{color:#9db7c6;font-size:.89rem;max-width:360px}
+.ex26 .ex-immersive .ex-primary{background:#b5f5d9;color:#0a302f;box-shadow:0 5px 24px #8af0ca29;border:1px solid #d6ffec;padding:14px 18px;border-radius:10px;margin-top:5px;transition:transform .18s,box-shadow .18s}
+.ex26 .ex-immersive .ex-primary:hover{transform:translateY(-2px);box-shadow:0 9px 26px #8af0ca45}
+.ex26 .ex-immersive small{font-size:.76rem;color:#a1b7c6}
+.ex-scene{position:relative;min-width:0;border:1px solid #a6c9eb29;border-radius:18px;background:radial-gradient(ellipse at 48% 45%,#163d4d80,transparent 68%),#090f20a0;overflow:hidden;box-shadow:inset 0 0 55px #00000026}
+.ex-scene-head{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid #91b9d621;color:#a1b7cb;font:600 .68rem ui-monospace,SFMono-Regular,monospace;letter-spacing:.1em}
+.ex-scene-head button,.ex-scene-controls button{color:#c6eadf;background:#163146;border:1px solid #a6c9eb44;border-radius:8px;min-width:40px;min-height:40px;font-size:1rem;text-align:center}
+.ex-canvas-wrap{position:relative;overflow:hidden;aspect-ratio:1.24}
+#ex-universe{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y}
+#ex-universe:active{cursor:grabbing}
+.ex-crosshair{position:absolute;right:12px;top:10px;color:#a6c9eb70;font:1.2rem monospace;pointer-events:none}
+.ex-scene-label{position:absolute;left:12px;bottom:10px;pointer-events:none;background:linear-gradient(90deg,#0a1426dd,#0a142699);padding:8px 12px;border:1px solid #b4d2ea25;border-radius:8px;max-width:90%}
+.ex-scene-label span{display:block;color:#b3efdc;font:600 .66rem monospace;letter-spacing:.1em}.ex-scene-label strong{display:block;color:#fff;font-size:.98rem;letter-spacing:-.02em}.ex26 .ex-scene-label small{display:block;font-size:.72rem;margin:2px 0;color:#c4d6e4}
+.ex-scene-tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;padding:9px;background:#0b1626}
+.ex-scene-tabs button{border:1px solid #ffffff26;background:#14263a;color:#b5c9da;border-radius:8px;padding:11px 5px;font-size:.74rem;font-weight:700;letter-spacing:.04em;min-width:0}
+.ex-scene-tabs button span{display:inline-block;font: .64rem monospace;opacity:.65;margin-right:5px}
+.ex-scene-tabs button[aria-pressed=true]{background:#b5f5d9;color:#123a3b;border-color:#e4fff4}
+.ex-scene-tabs button:hover:not([aria-pressed=true]){background:#254055}
+.ex-scene-controls{display:flex;align-items:center;gap:8px;padding:7px 10px 10px;color:#a6b9cc;font-size:.72rem;flex-wrap:wrap}
+.ex-scene-caption{margin-left:auto;color:#a4b9c7}
+.ex-intro{margin-top:45px}
+.ex-collection{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+.ex-collection span{display:flex;align-items:center;gap:7px;font-size:.78rem;padding:7px 12px;border:1px solid var(--line);border-radius:999px;color:#657885;background:#fff;transition:background .25s,transform .25s}
+.ex-collection b{font-size:1.1rem;color:#8596ac}.ex-collection .is-earned{background:#e0f7e9;color:#18583c;border-color:#96d5ae;transform:translateY(-2px)}.ex-collection .is-earned b{color:#167451}
+.ex-finished{padding:17px 20px;border-radius:14px;border:1px solid #a2dcbf;background:#e4f8ec;margin-bottom:16px;color:#194c37}.ex-finished strong{display:block}.ex-finished a{font-weight:700}
+.ex-station{position:relative;border-radius:19px;box-shadow:0 5px 20px #1b304a08;transition:box-shadow .25s,border-color .25s;overflow:hidden}.ex-station:before{content:"";height:4px;position:absolute;inset:0 0 auto;background:linear-gradient(90deg,#1eaa9a,#9cd9cb)}
+#ex-r:before{background:linear-gradient(90deg,#6e79c7,#b8c4fb)}#ex-protein:before{background:linear-gradient(90deg,#a06cc2,#e5b6ec)}#ex-ai:before{background:linear-gradient(90deg,#c88b39,#f0d29b)}
+.ex-station.is-complete{border-color:#8bc9ac;box-shadow:0 6px 24px #10845a14}
+.ex26 .ex-lab{background:#0d1b2e;color:#c9e0e9;border:1px solid #20384b;padding:18px;min-height:210px}
+.ex26 .ex-lab label,.ex26 .ex-lab .ex-seq>span{color:#b9cdda}
+.ex26 .ex-seq b,.ex26 .ex-seq button{background:#1a3449;color:#d6e9ef;border-color:#3c586d;min-height:42px}
+.ex26 .ex-seq button:hover{background:#284b60}
+.ex26 .ex-seq button.ex-correct{background:#b5f5d9;color:#143b34;border-color:#bcf8da;box-shadow:0 0 18px #b5f5d950}
+.ex26 .ex-seq button.ex-retry{border-color:#e9b363}
+.ex26 .ex-bar{background:linear-gradient(0deg,#6b79bc,#b3e5f4);box-shadow:0 0 10px #b0c9ff25}.ex26 .ex-bar-col.ex-filtered .ex-bar{box-shadow:none}
+.ex26 .ex-lab input[type=range]{accent-color:#b5f5d9}
+.ex26 .ex-ai-lab blockquote{border-color:#b5f5d9;color:#e0e9f2;background:#162b41;border-radius:6px;padding:12px}
+.ex26 .ex-ai-lab blockquote small{color:#a8bfce}
+.ex26 .ex-lab .ex-answers button,.ex26 .ex-lab .ex-toggle{background:#1a3449;border-color:#3c586d;color:#e1ecf4}
+.ex26 .ex-lab .ex-answers button.ex-selected,.ex26 .ex-lab .ex-toggle[aria-pressed=true]{background:#b5f5d9;color:#143b34;border-color:#b5f5d9}
+.ex26 .ex-lab .ex-answers button:hover,.ex26 .ex-lab .ex-toggle:hover{border-color:#a0ead0}
+.ex26 .ex-protein-lab .ex-confidence-on .ex-p-high{stroke:#719dff}.ex26 .ex-protein-lab .ex-confidence-on .ex-p-med{stroke:#7ee5dc}.ex26 .ex-protein-lab .ex-confidence-on .ex-p-low{stroke:#ffd18a}
+@media(max-width:850px){.ex26 .ex-immersive{grid-template-columns:1fr;padding:clamp(18px,4vw,30px)}.ex-canvas-wrap{aspect-ratio:1.35}.ex26 .ex-immersive h1{font-size:clamp(2.7rem,8vw,4.4rem);margin:16px 0 20px}.ex-hero-copy>p:not(.ex-kicker){max-width:570px}.ex-scene{max-width:100%}}
+@media(max-width:400px){.ex-scene-tabs button span{display:none}.ex-scene-controls{gap:5px}.ex-scene-caption{margin-left:0}.ex26 .ex-lab{padding:12px}.ex-seq>div{gap:2px}.ex26 .ex-seq button,.ex26 .ex-seq b{min-height:37px}}
+@media(prefers-reduced-motion:reduce){.ex26 *{transition:none!important;scroll-behavior:auto!important}}
+
 </style>
 <script>
 (function(){
 "use strict";
 const root=document.getElementById("ex26"); if(!root)return;
 const by=id=>document.getElementById(id);const done=new Set();
-function complete(key){if(done.has(key))return;done.add(key);const label=root.querySelector('[data-done="'+key+'"]');label.textContent="Keşfedildi ✓";label.classList.add("ex-done");by("ex-count").textContent=done.size+" / 4 istasyon keşfedildi";by("ex-progress").value=done.size;}
+function complete(key){if(done.has(key))return;done.add(key);const label=root.querySelector('[data-done="'+key+'"]');label.textContent="Keşfedildi ✓";label.classList.add("ex-done");label.closest(".ex-station").classList.add("is-complete");const token=root.querySelector('[data-token="'+key+'"]');if(token){token.classList.add("is-earned");token.querySelector("b").textContent="✓";}by("ex-count").textContent=done.size+" / 4 istasyon keşfedildi";by("ex-progress").value=done.size;if(done.size===4)by("ex-finished").hidden=false;}
 root.querySelectorAll("[data-base]").forEach(b=>b.addEventListener("click",()=>{root.querySelectorAll("[data-base]").forEach(x=>x.classList.remove("ex-retry","ex-correct"));if(Number(b.dataset.base)===4){b.classList.add("ex-correct");by("ex-dna-msg").textContent="Tam burada! 5. pozisyonda A → G farkı var. Şimdi bu farkın hangi genomik bağlamda olduğunu araştırabilirsiniz.";complete("dna");}else{b.classList.add("ex-retry");by("ex-dna-msg").textContent="Bu pozisyonda bazlar aynı. Dizileri yan yana karşılaştırıp başka bir baz seçin.";}}));
 by("ex-threshold").addEventListener("input",e=>{const v=Number(e.target.value);by("ex-thresh-value").textContent=v;let count=0;root.querySelectorAll("[data-val]").forEach(x=>{const keep=Number(x.dataset.val)>=v;x.classList.toggle("ex-filtered",!keep);if(keep)count++;});by("ex-r-msg").textContent=count+" gen seçilen gösterim eşiğini karşılıyor. Filtreleme, hangi verileri görünür kıldığınızı değiştirir.";complete("r");});
 by("ex-confidence").addEventListener("click",e=>{const on=e.target.getAttribute("aria-pressed")!=="true";e.target.setAttribute("aria-pressed",String(on));e.target.textContent=on?"Güven katmanını gizle":"Güven katmanını göster";by("ex-protein-shape").classList.toggle("ex-confidence-on",on);by("ex-protein-msg").textContent=on?"Mavi: yüksek, turkuaz: orta, kesikli turuncu: düşük temsili güven. Düşük güvenli bölgeleri yorumlarken dikkatli olun.":"Güven bilgisi gizlendi. Bir modelin görünüşü tek başına güvenilirliğini göstermez.";if(on)complete("protein");});
@@ -125,4 +201,5 @@ root.querySelectorAll("[data-ai]").forEach(b=>b.addEventListener("click",()=>{ro
 root.querySelectorAll("[data-route]").forEach(b=>b.addEventListener("click",()=>{const key=b.dataset.route;root.querySelectorAll("[data-route]").forEach(x=>x.setAttribute("aria-pressed",String(x===b)));let found=false;root.querySelectorAll("[data-course]").forEach(x=>{const match=x.dataset.course===key;x.hidden=!match;if(match)found=true;});by("ex-route-hint").hidden=found;if(!found)by("ex-route-hint").textContent="Bu programı tüm eğitimler sayfasından keşfedebilirsiniz."; }));
 })();
 </script>
+<script src="{{ "js/eres-explore-universe.js" | relURL }}" defer></script>
 {{ end }}
