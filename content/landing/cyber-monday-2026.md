@@ -9,7 +9,7 @@ draft: false
 type: "landing"
 layout: "cyber-monday"
 url: "/cyber-monday-2026/"
-checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=2VGJlwYNzD"
+checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=nKGvQ8KaBb"
 campaign_image: ""
 price: "12.500 TL"
 programs:
