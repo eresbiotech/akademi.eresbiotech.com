@@ -115,9 +115,11 @@ function annotate(key){
   if(p)p.innerHTML='<span>Şerit gösterimi · N-ucundan C-ucuna spektrum</span><small>Deneysel yapı · <a href="https://www.rcsb.org/structure/1CRN" target="_blank" rel="noopener noreferrer">RCSB PDB: 1CRN ↗</a></small>';
  }
 }
-function fallback(){
+function fallback(error){
  ready=false;old.dataset.scientific="false";old.style.visibility="visible";host.style.visibility="hidden";cancelAnimationFrame(raf);raf=0;
- if(startBtn){startBtn.disabled=false;if(initialStatus)initialStatus.textContent="Hazır. WebGL yüklenemedi; yerel temsili modeller etkin.";}
+ const reason=error instanceof Error?error.message:String(error||"WebGL başlatılamadı");
+ const badge=by("renderer-status");if(badge){badge.textContent="Eski motor · "+reason;badge.dataset.state="error";}
+ if(startBtn){startBtn.disabled=true;if(initialStatus)initialStatus.textContent="Yeni modeller yüklenemedi. Reklam kaydını başlatmayın; sayfayı yenileyin. "+reason;}
 }
 function drawMode(key){
  if(!ready)return;
@@ -128,26 +130,27 @@ function drawMode(key){
   if(studio)viewer.zoom(1.10);
   viewer.render();
   old.dataset.scientific="true";old.style.visibility="hidden";host.style.visibility="visible";annotate(key);
- }catch(e){console.warn("ERES WebGL fallback",e);fallback();}
+ }catch(e){console.warn("ERES WebGL fallback",e);fallback(e);}
 }
 function tick(now){
  raf=0;
  if(!ready||document.hidden)return;
- if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{viewer.rotate(dt*(studio ? .012 : .010),"y",0);}catch(e){fallback();return;}}
+ if(visible&&!paused()&&now-last>=32){const dt=last?Math.min(now-last,80):33;last=now;try{viewer.rotate(dt*(studio ? .012 : .010),"y",0);}catch(e){fallback(e);return;}}
  if(ready)raf=requestAnimationFrame(tick);
 }
 function schedule(){if(ready&&!raf&&!document.hidden){last=0;raf=requestAnimationFrame(tick);}}
 function update(){if(!ready)return;const key=selection();if(key!==activeKey||mode!==key){activeKey=key;drawMode(key);}schedule();}
 function loadScript(){return new Promise((resolve,reject)=>{
  if(window.$3Dmol){resolve();return;}
- const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js";s.async=true;s.onload=resolve;s.onerror=reject;document.head.appendChild(s);
+ const urls=["/js/vendor/3Dmol-min.js","https://cdnjs.cloudflare.com/ajax/libs/3Dmol/2.5.5/3Dmol-min.js","https://cdn.jsdelivr.net/npm/3dmol@2.5.5/build/3Dmol-min.js","https://3dmol.org/build/3Dmol-min.js"];let i=0;
+ function next(){if(window.$3Dmol?.createViewer){resolve();return;}if(i>=urls.length){reject(Error("3Dmol kütüphanesi yüklenemedi"));return;}const s=document.createElement("script");s.src=urls[i++];s.async=true;let done=false;const timer=setTimeout(()=>finish(false),7000);function finish(ok){if(done)return;done=true;clearTimeout(timer);if(ok&&window.$3Dmol?.createViewer)resolve();else{s.remove();next();}}s.onload=()=>finish(true);s.onerror=()=>finish(false);document.head.appendChild(s);}next();
  });}
-function fetchPDB(id){return fetch("https://files.rcsb.org/download/"+id+".pdb",{credentials:"omit"}).then(r=>{if(!r.ok)throw Error(id);return r.text();}).then(s=>{if(!/^ATOM  /m.test(s))throw Error("Invalid PDB "+id);return s;});}
+async function fetchPDB(id){for(const url of ["/models/"+id+".pdb","https://files.rcsb.org/download/"+id+".pdb","https://www.ebi.ac.uk/pdbe/entry-files/download/pdb"+id.toLowerCase()+".ent"]){try{const controller=new AbortController();const timeout=setTimeout(()=>controller.abort(),7000);try{const r=await fetch(url,{credentials:"omit",signal:controller.signal});if(!r.ok)continue;const s=await r.text();if(/^ATOM  /m.test(s))return s;}finally{clearTimeout(timeout);}}catch(e){}}throw Error(id+" yapı dosyası yüklenemedi");}
 if(startBtn){startBtn.disabled=true;if(initialStatus)initialStatus.textContent="Bilimsel üç boyutlu modeller hazırlanıyor…";}
-const timeout=new Promise((_,reject)=>setTimeout(()=>reject(Error("Scientific viewer load timeout")),12000));
+const timeout=new Promise((_,reject)=>setTimeout(()=>reject(Error("Scientific viewer load timeout")),35000));
 Promise.race([Promise.all([loadScript(),fetchPDB(sources.dna),fetchPDB(sources.protein)]),timeout]).then(([,dna,protein])=>{
  pdb.dna=dna;pdb.protein=protein;
- viewer=window.$3Dmol.createViewer(host,{backgroundColor:0xeaf2f4,backgroundAlpha:0,antialias:true,cartoonQuality:8,disableFog:true});
+ viewer=window.$3Dmol.createViewer(host.id,{backgroundColor:0xeaf2f4,backgroundAlpha:0,antialias:true,cartoonQuality:8,disableFog:true});
  if(!viewer)throw Error("WebGL unavailable");
  ready=true;drawMode(selection());if(!ready)return;
  document.querySelectorAll("[data-universe]").forEach(b=>b.addEventListener("click",()=>{if(ready){drawMode(b.dataset.universe);queueMicrotask(()=>annotate(b.dataset.universe));schedule();}}));
@@ -157,7 +160,7 @@ Promise.race([Promise.all([loadScript(),fetchPDB(sources.dna),fetchPDB(sources.p
  if("ResizeObserver" in window)new ResizeObserver(()=>{if(ready&&host.clientWidth&&host.clientHeight){viewer.resize();viewer.render();}}).observe(host);
  if("IntersectionObserver" in window)new IntersectionObserver(entries=>{visible=entries[0].isIntersecting;schedule();}).observe(host);
  document.addEventListener("visibilitychange",schedule);
- if(startBtn){startBtn.disabled=false;if(initialStatus)initialStatus.textContent="Hazır. Deneysel PDB modelleri ve 3B hücre yüklendi.";}
+ if(startBtn){startBtn.disabled=false;if(initialStatus)initialStatus.textContent="Hazır. Deneysel PDB modelleri ve 3B hücre yüklendi.";}const badge=by("renderer-status");if(badge){badge.textContent="WebGL · PDB 1BNA / 1CRN";badge.dataset.state="ready";}
  schedule();
-}).catch(e=>{console.warn("ERES scientific renderer unavailable",e);fallback();});
+}).catch(e=>{console.warn("ERES scientific renderer unavailable",e);fallback(e);});
 })();
