@@ -1,5 +1,5 @@
 +++
-title = "ERES 2026 Recap: Bu Yıl Bilimsel Yolculuğunuz Nasıl Değişebilirdi?"
+title = "ERES 2026 Recap: Bu Yıl Neleri Kaçırmış Olabilirsiniz?"
 slug = "eres-2026-recap"
 date = "2026-12-12T04:28:00+03:00"
 lastmod = "2026-12-12"
@@ -16,189 +16,59 @@ categories = ["Güncel", "Biyoinformatik"]
 tags = ["biyoinformatik", "eğitim", "mentörlük", "ERES Akademi", "2026"]
 primary_keyword = "ERES 2026 recap"
 content_type = "news"
-answer_first = "Yeni analiz yöntemleri, biyolojik veri tabanları, protein yapıları, bilimsel mentörlük, açık bilim ve keşiflerle dolu bir yıl… ERES'te 2026'nın öne çıkan bilimsel deneyimlerini birlikte hatırlayalım."
+answer_first = "İlk biyoinformatik analiziniz, kendi verinizle çalışmak, bir proteinin yapısını keşfetmek… Bilimsel yolculuğunuzda bu yıl hangi fırsatlar vardı?"
 capability_bridge = "Kendi araştırma alanınıza uygun biyoinformatik öğrenme rotasını keşfetmek için ERES Akademi'nin eğitim portföyünü inceleyebilirsiniz."
 related_references = ["/reference/yasam-bilimlerinde-2026/", "/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi/"]
 +++
 
-*ERES Annual Review 2026 · ERES Recap*
+2026'da ilk biyoinformatik analizinizi gerçekleştirmiş, R ile kendi verinizi incelemiş veya bir bilimsel uzmanla araştırma sorunuzu tartışmış olabilirdiniz.
 
-2026'da ilk biyoinformatik analizinizi gerçekleştirmiş olabilirdiniz.
+ERES'te bu yıl derslerin ötesine geçerek bilimsel merakı uygulamayla buluşturmak üzerine çalıştık. **Peki siz neleri keşfedebilirdiniz?**
 
-R ile kendi bilimsel verilerinizi analiz etmeye başlayabilir, proteinlerin üç boyutlu yapılarını inceleyebilir veya bir araştırma sorusunun peşinden biyolojik veri tabanlarının derinliklerine doğru ilerleyebilirdiniz.
+{{< annual-review-2026 mode="recap" >}}
 
-Belki bir bilimsel uzmanla kendi araştırma projenizi tartışabilir, belki de daha önce hiç kullanmadığınız bir hesaplamalı yöntemi keşfedebilirdiniz.
+## Yılın favorileri
 
-ERES'te bu yıl bütün bunlar üzerinde çalıştık.
+İncelediğimiz dönemsel eğitim kayıtlarında üç program öne çıktı. Her biri farklı bir araştırma ihtiyacına cevap veriyor.
 
-Bazı bilimsel yolculuklara birlikte başladık, yeni öğrenme deneyimleri geliştirdik, araştırma problemlerini tartıştık ve yaşam bilimlerinin hesaplamalı dünyasını farklı perspektiflerden keşfettik.
+- **Biyoinformatiğe Giriş ve Büyük Veri:** Omik veri dünyasını keşfetmek, doğru kaynak ve yöntemleri tanımak.
+- **Biyoinformatik için R Programlama:** Kendi verinizle çalışmaya başlamak, analizleri anlamak ve görselleştirmek.
+- **Yapısal Biyoinformatik ve Protein Modelleme:** PDB ve AlphaFold çıktılarını incelemek, moleküler yapıların anlamını değerlendirmek.
 
-Peki ERES'te 2026 nasıl geçti?
+## Bir eğitimden çok daha fazlası
 
-## Yılın favorileri: Araştırmacıların en çok yöneldiği eğitimler
+Belki sizin ihtiyacınız yeni bir programlama dili değil, tezinizdeki bir gen listesini yorumlamak. Belki bir protein yapısını incelemek veya türler arasındaki evrimsel ilişkileri araştırmak.
 
-2026'da ERES Akademi'nin elimizdeki dönemsel kayıtlarında en çok tercih edilen tekil eğitimler arasında Biyoinformatiğe Giriş ve Büyük Veri, R Programlama ve Yapısal Biyoinformatik & Protein Modelleme yer aldı.
+Bu yıl genomik veri tabanları, temel biyoinformatik araçları, single-cell RNA-seq, moleküler filogenetik, Python ve Bash gibi farklı öğrenme alanları üzerinde çalıştık.
 
-Her biri yaşam bilimleri araştırmacısının bilimsel çalışma biçimine farklı bir yetkinlik kazandırıyor.
+Bire bir mentörlük görüşmelerinde ise standart bir müfredattan önce araştırmacının kendi sorularını ve bilimsel hedeflerini konuştuk.
 
-### Biyoinformatiğe Giriş ve Büyük Veri
+**Siz de kendi araştırma probleminizden yola çıkarak bir başlangıç noktası seçebilirsiniz.**
 
-**Biyolojik verilerin dünyasına ilk adım.**
+{{< annual-review-2026 mode="routes" >}}
 
-Biyoinformatiğin hangi bilimsel problemlere cevap verdiğini, biyolojik verilerin nasıl üretildiğini, veri kaynaklarını ve hesaplamalı araştırmaların temel mantığını keşfetmek isteyenlerin öne çıkan tercihlerinden biri oldu.
+## Derslerin dışında neler vardı?
 
-Bu eğitim, biyoinformatiğin farklı çalışma alanları arasında kendi araştırma yönünü belirlemek isteyenler için bir başlangıç noktası sundu.
+**Bilimsel workshop'lar:** Channelrhodopsin ve optogenetik gibi konularda bilimsel vakaları keşfettik; öğrenci topluluklarıyla buluştuk.
 
-### Biyoinformatik için R Programlama
+**Mira'nın Debug Defteri:** Çalışmayan kodlar, beklenmedik sonuçlar ve araştırmacı olmanın eğlenceli, zorlayıcı tarafları.
 
-**Kendi verinizle çalışmaya başlamak.**
+**Reference Hub:** Bilimsel kaynaklar, yöntemler ve araştırma kararları üzerine değerlendirmeler.
 
-Veri setlerini düzenlemek, bilimsel analizler gerçekleştirmek, sonuçları görselleştirmek ve hesaplamalı araştırma süreçlerini daha yakından anlamak isteyen araştırmacılar için R, yılın dikkat çeken eğitim alanlarından biri oldu.
+**NaturaLogic ve OpenLab Quest:** Biyoçeşitlilik verileri, açık bilim ve laboratuvar sürdürülebilirliğini deneyimsel öğrenmeyle buluşturan çalışmalar.
 
-Hazır analizlerin ötesine geçerek kendi bilimsel veriniz üzerinde çalışabilmek, araştırmacı olarak kazanabileceğiniz önemli yetkinliklerden biri.
+## Bu yıl kaçırdıklarınızı düşünün
 
-### Yapısal Biyoinformatik ve Protein Modelleme
+Bir veri tabanında doğru kaydı bulabilmek. Bir analiz sonucunu bağımsız değerlendirebilmek. Kendi araştırma sorunuz için uygun yöntemi seçebilmek.
 
-**Moleküler dünyaya üç boyutlu bir bakış.**
+Bunlar yalnızca bir eğitim kataloğundaki başlıklar değil; bilimsel çalışmanızda kullanabileceğiniz yetkinlikler.
 
-Proteinlerin dizileri ile yapıları arasındaki ilişkiyi keşfetmek, moleküler etkileşimleri incelemek ve hesaplamalı protein araştırmalarının dünyasına adım atmak…
+Henüz başlamadıysanız, bugün araştırma alanınıza uygun bir adım atabilirsiniz.
 
-Yapay zekâ destekli protein araştırmalarının bilimsel gündemde önemli yer tuttuğu 2026'da, yapısal biyoinformatik de araştırmacılarımızın ilgi gösterdiği eğitim alanları arasında yer aldı.
+**[Kendi bilimsel öğrenme rotanızı seçin →](/post/)**
 
-## Bu yıl hangi bilimsel yetkinlikleri kazanabilirdiniz?
+Bilimsel merakımıza ortak olan, eğitimlerimize katılan ve bizimle araştırma sorularını paylaşan herkese teşekkür ederiz.
 
-ERES Akademi'de biyoinformatik öğrenmek, yalnızca tek bir programlama dilini veya analiz aracını öğrenmek anlamına gelmiyor.
+**Serinin diğer yazıları:** [Yaşam Bilimlerinde 2026](/reference/yasam-bilimlerinde-2026/) · [Yapay Zekâ Çağında Yaşam Bilimleri Araştırmacısı Olmak](/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi/)
 
-Her araştırmacının bilimsel soruları, çalışma alanları ve ihtiyaçları farklı.
-
-Bu yıl eğitimlerimizde şu bilimsel dünyaları keşfetme fırsatı bulabilirdiniz:
-
-- NCBI, Ensembl ve UCSC üzerinden genomik verilerin dünyasını keşfetmek.
-- Biyolojik diziler üzerinde temel biyoinformatik araçlarıyla çalışmak.
-- R ile biyolojik verileri analiz etmek ve görselleştirmek.
-- Single-cell RNA-seq ile hücresel farklılıkların hesaplamalı analizini öğrenmek.
-- Protein yapılarını ve moleküler özellikleri incelemek.
-- Moleküler filogenetik yöntemlerle evrimsel ilişkileri araştırmak.
-- Python ve Bash ile hesaplamalı araştırma süreçlerine adım atmak.
-
-Belki bu alanlardan yalnızca biri sizin araştırma probleminizle doğrudan ilişkiliydi. Belki de birkaçını bir araya getirerek kendi bilimsel öğrenme rotanızı oluşturabilirdiniz.
-
-Çünkü biyoinformatik öğrenmenin herkes için aynı yolu olmak zorunda değil.
-
-## Yılın farklı öğrenme deneyimi: Bire bir bilimsel mentörlük
-
-2026'da ERES Akademi'nin üzerinde özellikle çalıştığı konulardan biri, öğrenme sürecinin araştırmacının kendi bilimsel ihtiyaçlarıyla ilişkilendirilmesiydi.
-
-Bir hekimin araştırma soruları ile bir evrimsel biyoloğun araştırma soruları aynı olmayabilir.
-
-Bir doktora öğrencisinin ihtiyaç duyduğu analiz yöntemleri ile biyoteknoloji alanında çalışan bir uzmanın ihtiyaçları farklı olabilir.
-
-Bire bir mentörlük görüşmelerimizde araştırmacıların mevcut bilgi düzeyleri, akademik hedefleri, bilimsel problemleri ve öğrenme ihtiyaçları üzerinden kişiselleştirilmiş rotalar oluşturmaya odaklandık.
-
-Bazen bir biyolojik veri tabanında doğru kaydı bulmak, bazen uygun analiz yöntemini belirlemek, bazen de bilimsel bir araştırma sorusunun nasıl hesaplamalı bir probleme dönüştürülebileceğini tartışmak…
-
-Bilimsel öğrenmenin en değerli anlarından bazıları, araştırmacının kendi sorularıyla çalışmaya başladığı anlar.
-
-## Bir bilimsel vakayı birlikte keşfetmek
-
-Bir proteinin biyolojik işlevini anlamak için hangi kaynakları kullanırdınız?
-
-Bir molekülün yapısını incelemek için nereden başlardınız?
-
-Bilimsel bir araştırma problemini hangi hesaplamalı yöntemlerle ele alırdınız?
-
-2026 yılında ücretsiz bilimsel etkinliklerimiz, uygulamalı workshop'larımız ve öğrenci topluluklarıyla gerçekleştirdiğimiz çalışmalar kapsamında bu tür sorular üzerinde durduk.
-
-Channelrhodopsin ve optogenetik, biyolojik veri kaynakları, hesaplamalı araştırmalar ve bilimsel kariyer deneyimleri, farklı biçimlerde ele aldığımız konular arasındaydı.
-
-Bu deneyimlerde amacımız yalnızca bilimsel bilgi paylaşmak değil, araştırmacıların yeni bilimsel alanlara yönelik meraklarını da desteklemekti.
-
-## Mira'nın Debug Defteri: Çünkü bilimsel araştırmalar her zaman sorunsuz ilerlemez
-
-Bir kod yazarsınız, çalışmaz.
-
-Bir veri dosyasını açarsınız, beklemediğiniz bir formatla karşılaşırsınız.
-
-Bir analiz gerçekleştirirsiniz, sonuçlarınız beklediğinizden farklı çıkar.
-
-Hesaplamalı bilimsel araştırmaların gerçek dünyasında bunların hepsi mümkün.
-
-2026 yılında geliştirdiğimiz Mira'nın Debug Defteri ile biyoinformatik öğrenmenin bu insani tarafını görünür hâle getirmeye çalıştık.
-
-Mira ile birlikte hata mesajlarının, bilimsel merakın, öğrenme süreçlerinin ve araştırmacı olmanın bazen oldukça eğlenceli, bazen de zorlayıcı deneyimlerinin peşinden gittik.
-
-Çünkü bilimsel öğrenme yalnızca doğru cevaba ulaşmakla ilgili değil.
-
-Bazen yanlış giden bir şeyin neden yanlış gittiğini anlamak da başlı başına önemli bir bilimsel kazanım.
-
-## Derslerin ötesinde: Bilimsel kaynakları keşfetmek
-
-2026'da bilimsel öğrenme deneyimlerimizi yalnızca eğitim programlarıyla sınırlandırmadık.
-
-Reference Hub, bilimsel değerlendirmelerimiz, Research & Foresight içeriklerimiz ve Türkiye'deki biyoinformatik gündemine ilişkin çalışmalarımızla araştırmacıların farklı bilimsel kaynakları keşfedebilecekleri içerikler üzerinde çalıştık.
-
-Yeni araştırma yöntemlerini, biyolojik veri tabanlarını, bilimsel literatürü ve yaşam bilimlerinin değişen teknolojik dünyasını birlikte anlamaya çalıştık.
-
-Çünkü araştırmacı olmanın önemli bileşenlerinden biri de kendi alanınızda neler olduğunu takip edebilmek ve yeni bilimsel gelişmelerle bağlantı kurabilmek.
-
-## Biyoinformatik yalnızca laboratuvarın içinde değil
-
-2026 yılında hesaplamalı bilimsel yöntemlerin ekoloji, evrimsel biyoloji ve biyoçeşitlilik araştırmalarındaki olanaklarını da keşfetmeye devam ettik.
-
-NaturaLogic kapsamında Anadolu Doğa Atlası, Doğa Kimlikleri ve bilimsel veri koleksiyonları üzerinde çalıştık.
-
-Yırtıcı kuşların ekolojik özelliklerini filogenetik verilerle ilişkilendiren analizler gerçekleştirdik ve açık bilim yaklaşımı kapsamında analiz kodlarımızı paylaştık.
-
-Bu çalışmalar bizim için önemli bir hatırlatma niteliğinde.
-
-Biyoinformatik yalnızca insan genomunu, hastalıkları veya moleküler sistemleri anlamak için kullanılan bir alan değil.
-
-Canlılığın evrimsel geçmişini, türler arasındaki ilişkileri, ekolojik çeşitliliği ve doğanın karmaşık sistemlerini anlamak için de güçlü bir araştırma yaklaşımı.
-
-## Bilimi deneyimlemek: OpenLab Quest
-
-Bir bilimsel laboratuvarın yalnızca deneysel süreçlerden oluşmadığını düşündünüz mü?
-
-Kullanılan kaynaklar, enerji tüketimi, laboratuvar malzemeleri, satın alma kararları ve atık yönetimi de bilimsel araştırma süreçlerinin bir parçası.
-
-2026 yılında geliştirdiğimiz OpenLab Quest ile laboratuvarların bilimsel ve çevresel boyutlarını etkileşimli deneyimler üzerinden ele alan yeni bir yaklaşım üzerinde çalıştık.
-
-Bilimsel öğrenmeyi keşif, uygulama ve problem çözme deneyimleriyle bir araya getirmeyi amaçladık.
-
-DNA izolasyonundan PCR süreçlerine, soğuk zincirden laboratuvar sürdürülebilirliğine kadar farklı bilimsel konuların deneyimsel öğrenme formatlarına nasıl dönüştürülebileceğini araştırdık.
-
-## Peki siz 2026'da bilimsel olarak neler kazandınız?
-
-Belki ilk kodunuzu yazdınız.
-
-Belki kendi biyolojik verinizi analiz ettiniz.
-
-Belki daha önce anlamakta zorlandığınız bir bilimsel yöntemi öğrendiniz.
-
-Belki bir veri tabanını ilk kez bağımsız olarak kullandınız.
-
-Belki de yeni bir araştırma sorusu keşfettiniz.
-
-Bunların her biri bilimsel yolculuğunuzun değerli bir parçası.
-
-Eğer 2026'da ERES'in eğitimlerini, bilimsel etkinliklerini veya araştırma içeriklerini kaçırdıysanız, yılın öne çıkan bilimsel öğrenme alanlarını keşfetmek için eğitim portföyümüzü inceleyebilirsiniz.
-
-**[ERES Akademi'nin biyoinformatik eğitimlerini keşfedin.](https://akademi.eresbiotech.com/)**
-
-## Bilimsel merakımıza ortak olduğunuz için teşekkür ederiz.
-
-Eğitimlerimize katılan, bizimle araştırma sorularını paylaşan, bilimsel etkinliklerimize ilgi gösteren, öğrenci topluluklarında bizlerle iş birliği yapan ve bilimsel içeriklerimizi takip eden herkese teşekkür ederiz.
-
-2026'da birlikte öğrendik, araştırdık, yeni sorular sorduk ve yaşam bilimlerinin farklı dünyalarını keşfettik.
-
-Çünkü bilimsel yolculuk yalnızca öğrendiğimiz yöntemlerden değil, merak etmeye devam ettiğimiz sorulardan da oluşuyor.
-
----
-
-Serinin diğer yazıları: [Yaşam Bilimlerinde 2026](/reference/yasam-bilimlerinde-2026/) · [Yapay Zekâ Çağında Yaşam Bilimleri Araştırmacısı Olmak](/reference/yapay-zeka-caginda-yasam-bilimleri-arastirmacisi/)
-
-**ERES Biyoteknoloji**
-
-*Bilimi birlikte keşfediyoruz.*
-
-**Annual Review 2026**
+**ERES Biyoteknoloji | Annual Review 2026**
