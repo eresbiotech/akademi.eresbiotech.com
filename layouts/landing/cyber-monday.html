@@ -1,8 +1,8 @@
 {{ define "main" }}
 {{- $checkout := .Params.checkout_url -}}
 {{- $support := partial "support/whatsapp-url.html" (dict "message" "Merhaba, 7 program + 5 saat bire bir mentörlük Full Access paketi hakkında bilgi almak istiyorum.") -}}
-{{- $visual := resources.Get "images/homepage/hero-protein-bioinformatics.png" -}}
-<link rel="stylesheet" href="{{ "css/cyber-monday-2026.css" | relURL }}?v=20261212-2">
+{{- $visual := resources.Get "images/course-proof/intro-course-geo2r-r.jpg" -}}
+<link rel="stylesheet" href="{{ "css/cyber-monday-2026.css" | relURL }}?v=20261212-3">
 <div class="cm-sale">
   <div class="container cm-topline">
     <a href="{{ "/" | relURL }}">ERES Akademi</a><span aria-hidden="true">/</span>
@@ -20,16 +20,15 @@
           <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
           <a class="cm-hero-question" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Önce soru sorayım · WhatsApp</a>
         </div>
-        <p class="cm-hero-start" style="margin-top:12px">Ödeme ekranında toplam 12.500 TL görünmüyorsa işlemi tamamlamadan bize yazın.</p>
+        <p class="cm-hero-start" style="margin-top:12px">Ödemeniz tamamlandığında ERES Kampüs hesabınızdan derslere erişebilir, ilk görüşmenizi WhatsApp üzerinden planlayabilirsiniz.</p>
       </div>
       {{ with $visual }}
         {{- $heroVisual := .Fit "640x380 webp q80" -}}
-        <div class="cm-hero-visual"><img src="{{ $heroVisual.RelPermalink }}" alt="Biyoinformatik ve protein yapısı temalı bilimsel görsel" width="{{ $heroVisual.Width }}" height="{{ $heroVisual.Height }}" fetchpriority="high"></div>
+        <div class="cm-hero-visual"><img src="{{ $heroVisual.RelPermalink }}" alt="GEO2R çıktısından R ile filtreleme ve biyolojik yoruma geçişi anlatan ders ekranı" width="{{ $heroVisual.Width }}" height="{{ $heroVisual.Height }}" fetchpriority="high"><p>ERES ders içeriğinden: GEO2R çıktısını R ile inceleme</p></div>
       {{ end }}
     </div>
   </section>
 
-  <div class="container" style="padding-top:18px;padding-bottom:12px"><details><summary><strong>Ödeme ekranında nasıl ilerleyeceğim?</strong></summary><p>Ödeme ekranı İngilizce açılabilir. Hesabınız varsa Log in ile giriş yapın; yoksa Sign up to purchase adımından hesap oluşturun. Ülke alanı gösteriliyorsa Türkiye’yi seçin. Ödemeyi onaylamadan önce ürün adını ve toplam 12.500 TL tutarını kontrol edin. Farklı bir tutar görürseniz ödemeyi tamamlamayın. Sorunuz olursa <a href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden bize yazın.</a></p></details></div>
 
   {{ with .Params.campaign_image }}
   <section class="cm-feature-showcase" aria-label="Mentörlü program görseli">
@@ -58,7 +57,7 @@
         </article>
         <article class="cm-mentor-phase cm-mentor-phase-live">
           <span class="cm-phase-time">02 · EĞİTİMLER BOYUNCA</span>
-          <strong class="cm-phase-large cm-phase-live-label">CANLI</strong>
+          <strong class="cm-phase-large cm-phase-live-label">Canlı destek</strong>
           <h3>Derslerde canlı destek</h3>
           <p>Asenkron programlarda ilerlerken takıldığınız kavram ve uygulamaları planlanan çevrim içi canlı soru-cevap görüşmelerinde ele alalım.</p>
           <span class="cm-phase-extra">5 saatlik bire bir mentörlüğe ek destek</span>
@@ -76,7 +75,7 @@
         <p class="cm-kicker">MENTÖRÜNÜZLE TANIŞIN</p>
         <h3 class="cm-mentor-subheading">Eğitimi kendi hedeflerinizle ilişkilendirin.</h3>
         <p>Bir araç neden bu sonucu verdi? Hangi konuya önce odaklanmalısınız? Öğrendiğiniz beceriyi araştırmanızda veya kariyerinizde nasıl kullanabilirsiniz? Bu soruları programın yalnızca sonunda değil, başlangıcında ve öğrenme sürecinde de ele alıyoruz.</p>
-        <div class="cm-mentor-profile"><img src="https://elcineksi.com/images/elcin-arazi.jpg" alt="Elçin Ekşi, arazi çalışmasında" width="124" height="150" loading="lazy" decoding="async" style="width:124px;height:150px;object-fit:cover;object-position:88% 72%;border-radius:14px;flex-shrink:0"><div><strong>Elçin Ekşi</strong><small>ERES Biyoteknoloji · Bire Bir Mentör</small><p class="cm-mentor-bio">Hacettepe Üniversitesi Biyoloji lisans mezunu. ODTÜ Arkeometri yüksek lisans mezunu. Ege Üniversitesi Biyoloji doktora öğrencisi.</p><a href="https://elcineksi.com/hakkimda/" target="_blank" rel="noopener noreferrer">Elçin Ekşi hakkında</a></div></div>
+        <div class="cm-mentor-profile"><img src="https://elcineksi.com/images/elcin-arazi.jpg" alt="Elçin Ekşi, arazi çalışmasında" width="280" height="280" loading="lazy" decoding="async" class="cm-mentor-photo"><div><strong>Elçin Ekşi</strong><small>ERES Biyoteknoloji · Bire Bir Mentör</small><p class="cm-mentor-bio">Hacettepe Üniversitesi Biyoloji lisans mezunu. ODTÜ Arkeometri yüksek lisans mezunu. Ege Üniversitesi Biyoloji doktora öğrencisi.</p><a href="https://elcineksi.com/hakkimda/" target="_blank" rel="noopener noreferrer">Elçin Ekşi hakkında</a></div></div>
         <p class="cm-mentor-note"><strong>İki ayrı bire bir aşama:</strong> Eğitimlere başlamadan önce 2 saat, eğitim yolculuğunu tamamladıktan sonra 3 saat. Bunlar toplam 5 saattir. Eğitimler boyunca canlı soru-cevap desteği ayrıca sunulur.</p>
       </div>
       <div class="cm-mentor-panel">
@@ -127,13 +126,11 @@
         {{ range .Params.programs }}
           {{- $programUrl := "#programlar" -}}
           {{- with site.GetPage (printf "/post/%s" .slug) -}}{{- $programUrl = .RelPermalink -}}{{- end -}}
-          <article class="cm-course">
-            <p class="cm-course-label">{{ .label }}</p>
-            <h3>{{ .title }}</h3>
+          <details class="cm-course" open><summary><span class="cm-course-label">{{ .label }}</span><span class="cm-course-title">{{ .title }}</span></summary><div class="cm-course-body">
             <p class="cm-course-outcome">{{ .outcome }}</p>
             <ul>{{ range .topics }}<li>{{ . }}</li>{{ end }}</ul>
             <a href="{{ $programUrl }}" aria-label="{{ .title }} programının detaylarını inceleyin">Program detayları <span aria-hidden="true">↗</span></a>
-          </article>
+          </div></details>
         {{ end }}
       </div>
       <p class="cm-program-footnote">Bu liste programların konu kapsamını özetler; kesin modül, video veya uygulama sayısı taahhüdü değildir. Ayrıntılar için eğitim sayfalarını inceleyebilirsiniz.</p>
@@ -144,20 +141,31 @@
     </div>
   </section>
 
+  <section class="cm-section cm-evidence" aria-labelledby="cm-evidence-title">
+    <div class="container">
+      <div class="cm-section-head"><p class="cm-kicker">Derslerden örnekler</p><h2 id="cm-evidence-title">Çalışacağınız içerikleri önceden görün.</h2><p>ERES eğitim materyallerinden örnekler. Bunlar öğrenci başarı sonuçları veya klinik doğrulama değildir.</p></div>
+      <div class="cm-evidence-grid">
+        {{ with resources.Get "images/course-proof/intro-course-roadmap.jpg" }}{{ $img := .Fit "720x520 webp q85" }}<figure><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="Biyoinformatik ders çalışma rotası"><figcaption>Çalışma rotası ve temel kavramlar</figcaption></figure>{{ end }}
+        {{ with resources.Get "images/course-proof/intro-course-blast-guide.jpg" }}{{ $img := .Fit "720x520 webp q85" }}<figure><img src="{{ $img.RelPermalink }}" width="{{ $img.Width }}" height="{{ $img.Height }}" loading="lazy" alt="BLAST sonuçlarını inceleme ders materyali"><figcaption>BLAST sonuçlarını okuma ve yorumlama</figcaption></figure>{{ end }}
+      </div>
+      <div class="cm-clinical-example"><p class="cm-kicker">Hekimler ve araştırmacılar için örnek çalışma</p><h3>Bir vaka-kontrol araştırmasında gen ekspresyonu nasıl karşılaştırılır?</h3><p>Kamuya açık GEO veri setinde grupları tanımlama, GEO2R sonuçlarını inceleme ve R ile filtreleme ve görselleştirme yaklaşımını öğrenin. Bu senaryo araştırma amaçlıdır; klinik tanı veya tedavi önerisi değildir.</p></div>
+    </div>
+  </section>
+
   <section class="cm-section cm-section-tinted" aria-labelledby="cm-fit-title">
     <div class="container cm-fit-grid">
       <article class="cm-fit-card cm-fit-yes">
         <p class="cm-kicker">SİZİN İÇİN OLABİLİR</p>
         <h2 id="cm-fit-title">Mevcut alanınıza veri becerisi eklemek istiyorsanız</h2>
         <ul>
-          <li>Biyoloji, moleküler biyoloji ve genetik, biyoteknoloji, tıp, veterinerlik ve ilişkili yaşam bilimlerinde çalışıyor veya okuyorsanız,</li>
+          <li>Hekim, veteriner hekim, araştırmacı veya yaşam bilimleri öğrencisi olarak veri analizi becerilerinizi geliştirmek istiyorsanız,</li>
           <li>Hazır veri ve araçları yalnızca kullanmak değil, nasıl çalıştıklarını anlamak istiyorsanız,</li>
           <li>Birden fazla biyoinformatik alanını kendi hızınızda keşfetmek istiyorsanız.</li>
         </ul>
       </article>
       <article class="cm-fit-card cm-fit-no">
         <p class="cm-kicker">KAPSAMI NETLEŞTİRELİM</p>
-        <h2>Bu paket neyi vaat etmez?</h2>
+        <h2>Mentörlüğün kapsamı</h2>
         <ul>
           <li>Yedi programın tamamını kısa sürede bitirme veya profesyonel unvan kazanma garantisi vermez.</li>
           <li>İleri düzey her analizi tek başınıza yapabilecek duruma gelmenizi garanti etmez.</li>
@@ -183,7 +191,8 @@
     <div class="container cm-faq-grid">
       <div><p class="cm-kicker">SIK SORULAN SORULAR</p><h2 id="cm-faq-title">Karar vermeden önce bilmeniz gerekenler.</h2><p>Başka sorunuz varsa WhatsApp üzerinden yazabilirsiniz.</p><a class="cm-text-link" href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">Yazılı destek alın <span aria-hidden="true">↗</span></a></div>
       <div class="cm-faq-list">
-        {{ range .Params.faqs }}<details><summary>{{ .question }}</summary><div class="cm-faq-answer">{{ .answer }}</div></details>{{ end }}
+        {{ range $i, $faq := .Params.faqs }}<details{{ if lt $i 3 }} open{{ end }}><summary>{{ $faq.question }}</summary><div class="cm-faq-answer">{{ $faq.answer }}</div></details>{{ end }}
+        <details><summary>Ödeme ekranında nasıl ilerleyeceğim?</summary><div class="cm-faq-answer">Ödeme ekranı İngilizce açılabilir. Hesabınız varsa Log in ile giriş yapın; yoksa Sign up to purchase adımından hesap oluşturun. Ülke alanı gösteriliyorsa Türkiye’yi seçin. Ödemeyi onaylamadan önce ürün adını ve toplam 12.500 TL tutarını kontrol edin. Farklı bir tutar görürseniz ödemeyi tamamlamayın. Sorunuz olursa <a href="{{ $support | safeURL }}" target="_blank" rel="noopener noreferrer">WhatsApp üzerinden bize yazın.</a></div></details>
       </div>
     </div>
   </section>
@@ -198,6 +207,17 @@
       <div class="cm-final-action"><span>MENTÖRLÜ FULL ACCESS FİYATI</span><strong>{{ .Params.price }}</strong><a class="cm-button cm-button-gold cm-button-full" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a><small>Güvenli ödeme: ERES Kampüs / Payhip</small></div>
     </div>
   </section>
-  <div class="cm-mobile-cta" aria-label="Mentörlü paket kayıt bağlantısı"><span><small>7 program + 2 saat + canlı destek + 3 saat</small><strong>{{ .Params.price }}</strong></span><a href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-payment-provider="eres-kampus">Yerimi ayır</a></div>
+  <div class="cm-mobile-cta" aria-label="Mentörlü paket kayıt bağlantısı"><span><small>7 program + 5 saat bire bir</small><strong>{{ .Params.price }}</strong></span><a href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-payment-provider="eres-kampus">Yerimi ayır</a></div>
 </div>
+<script>
+(function(){
+  var root=document.querySelector('.cm-sale');if(!root)return;
+  var hero=root.querySelector('.cm-hero'),bar=root.querySelector('.cm-mobile-cta'),mq=window.matchMedia('(max-width:700px)');
+  function courses(){root.querySelectorAll('details.cm-course').forEach(function(d){d.open=!mq.matches;});}
+  function update(){if(hero&&bar)root.classList.toggle('cm-mobile-cta-visible',mq.matches&&hero.getBoundingClientRect().bottom<=0);}
+  courses();update();
+  if(mq.addEventListener)mq.addEventListener('change',function(){courses();update();});
+  window.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update);
+})();
+</script>
 {{ end }}
