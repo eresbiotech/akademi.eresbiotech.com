@@ -1,6 +1,8 @@
 ---
 title: "Tümörün Bağışıklık Haritası"
-description: "Tuğçe Ünlü ile uygulamalı kanser immünogenomiği: TCGA meme ve akciğer kanseri verilerini Google Colab'da karşılaştırın."
+description: "Kodlama deneyimi gerekmeden gerçek TCGA meme ve akciğer kanseri verilerini Tuğçe Ünlü ile Google Colab’da adım adım analiz edin."
+hero_headline: "Gerçek tümör verilerini birlikte analiz ediyoruz."
+hero_reassurance: "Kodlama bilmene gerek yok. Adım adım beraber yapacağız."
 date: "2026-12-15"
 draft: false
 type: "landing"
@@ -18,6 +20,10 @@ hero_image: "/images/events/tumor-immunogenomigi-20261217.svg"
 
 Tümör, yalnızca kanser hücrelerinden oluşmaz. Onu çevreleyen bağışıklık hücrelerinin dağılımı da biyolojik özellikleri hakkında önemli ipuçları verir. Bu canlı atölyede iki farklı kanser türüne ait gerçek araştırma verilerini kullanarak tümörün bağışıklık mikroçevresini birlikte inceleyeceğiz.
 
+## Kodlama bilmeden nasıl katılabilirsin?
+
+Önceden kodlama deneyimi gerekmiyor. Tuğçe Ünlü ile Google Colab üzerinde hazırlanan çalışma defterini açacak, kod hücrelerini birlikte adım adım çalıştıracak ve elde ettiğimiz grafiklerin ne anlattığını konuşacağız. Her adımın neden yapıldığını anlamaya odaklanacağız. Atölye sonrasında aynı analiz akışını paylaşılan defterle yeniden çalıştırabileceksin.
+
 ## Üç oturumda birlikte ne yapacağız?
 
 - **Veriyi tanıyacağız:** The Cancer Genome Atlas (TCGA) meme kanseri (BRCA) ve akciğer adenokarsinomu (LUAD) kohortlarını inceleyeceğiz.
@@ -26,8 +32,9 @@ Tümör, yalnızca kanser hücrelerinden oluşmaz. Onu çevreleyen bağışıkl�
 - **Yorumlayacağız:** Skorların biyolojik anlamını, karşılaştırmaların sınırlarını ve tümör mikroçevresiyle ilişkisini tartışacağız.
 - **Bonus uygulama:** Kaplan–Meier eğrileriyle sağkalım verilerinin araştırma bağlamında nasıl incelenebileceğine bakacağız.
 
-## Katılım ücretine dahil bilimsel materyaller
+## 450 TL öğrenci katılım ücretine neler dahil?
 
+- Tuğçe Ünlü ile üç canlı, uygulamalı çevrim içi oturum.
 - Atölyede kullanılan veri seti ve ilgili veri kaynakları.
 - Çalışmaya temel oluşturan bilimsel makalenin künyesi, bağlantısı ve ilgili kaynakçası.
 - ERES tarafından hazırlanan uygulamalı Google Colab defteri; analiz adımlarını daha sonra yeniden çalıştırabilmeniz için.
