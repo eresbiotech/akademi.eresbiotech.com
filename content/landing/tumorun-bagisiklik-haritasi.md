@@ -2,7 +2,7 @@
 title: "Tümörün Bağışıklık Haritası"
 description: "Tuğçe Ünlü ile uygulamalı kanser immünogenomiği: TCGA meme ve akciğer kanseri verilerini Google Colab'da karşılaştırın."
 date: "2026-12-15"
-draft: true
+draft: false
 type: "landing"
 layout: "tumor-immunogenomigi"
 url: "/canli/tumorun-bagisiklik-haritasi/"
