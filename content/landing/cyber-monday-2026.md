@@ -94,6 +94,8 @@ faqs:
     answer: "Evet. Ders örnekleri hazır veri setleriyle ilerler; mentörlük görüşmelerine kendi verinizi getirebilirsiniz. Hasta verisi kullanılacaksa kimliği belirlenebilir veya hassas kişisel verileri paylaşmayın; anonimleştirilmiş veri kullanın. Mentörlük sizin adınıza veri analizi veya tez teslimi hizmeti değildir."
   - question: "Sertifika veriyor musunuz?"
     answer: "Programı tamamladığınızda katılım belgesi ve yetkinlik dokümanı veriyoruz. Bu belgeler diploma, resmî mesleki yeterlilik veya kamu kurumu onayı niteliğinde değildir."
+  - question: "Kredi kartına taksit seçenekleri nasıl belirlenir?"
+    answer: "Taksit seçenekleri kartınıza, bankanıza ve ödeme sağlayıcısının koşullarına göre değişebilir. Ödeme işlemini onaylamadan önce uygun seçenekleri, varsa vade farkını ve toplam tutarı kontrol edin. Belirli bir taksit sayısı taahhüt edilmez."
   - question: "Ödeme ekranında ne yapacağım?"
     answer: "Ödeme Payhip üzerinden alınır. Hesabınız varsa Log in ile giriş yapın; yoksa e-posta ve şifreyle hesap oluşturun. Ad-soyad, ülke olarak Türkiye, adres ve istenirse TCKN bilgilerini ödeme ekranında girin. Toplam 12.500 TL tutarını kontrol edip Complete order ile işlemi tamamlayın. Kart bilgilerinizi ERES Akademi satış sitesine veya WhatsApp üzerinden göndermeyin."
 ---

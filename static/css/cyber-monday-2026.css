@@ -165,3 +165,41 @@
 .cm-sale .cm-exit-link{display:block;text-align:center;margin-top:16px;font-size:14px;color:#e7eff2!important;text-decoration:underline;text-underline-offset:3px}
 @media(min-width:901px){.cm-faq-aside{position:sticky;top:110px}}
 @media(max-width:700px){.cm-hero-value{font-size:15px}.cm-intro-note{padding-block:18px}.cm-package-summary{padding:20px}.cm-faq-price{display:none}.cm-sale .cm-fit-card{height:auto}}
+
+/* 2026-12-15 — cream / petrol green landing palette, aligned with campaign artwork.
+   Scoped to this landing page; existing layout, media and checkout tracking remain intact. */
+.cm-sale{--cm-navy:#192e2a;--cm-ink:#192e2a;--cm-teal:#17665d;--cm-green:#e8eee7;--cm-cream:#f3f1e8;--cm-gold:#17665d;--cm-muted:#4b5e56;--cm-line:#d6dcd2;background:#fff;color:var(--cm-ink)}
+.cm-sale .cm-hero,.cm-sale .cm-final,.cm-sale .cm-mid-urgency{background:var(--cm-cream);color:var(--cm-ink)}
+.cm-sale .cm-hero h1,.cm-sale .cm-final h2,.cm-sale .cm-mid-urgency h2,.cm-sale .cm-section h2,.cm-sale .cm-section h3,.cm-sale .cm-mentor-subheading,.cm-sale .cm-course-title{color:var(--cm-ink)}
+.cm-sale .cm-hero h1 em,.cm-sale .cm-hero-price,.cm-sale .cm-summary-price,.cm-sale .cm-final-action>strong{color:var(--cm-teal)}
+.cm-sale .cm-hero-lead,.cm-sale .cm-hero-start,.cm-sale .cm-hero-value,.cm-sale .cm-final p:not(.cm-eyebrow),.cm-sale .cm-mid-urgency p,.cm-sale .cm-section-head>p:not(.cm-kicker),.cm-sale .cm-intro-note p{color:var(--cm-muted)}
+.cm-sale .cm-hero-lead strong,.cm-sale .cm-hero-value strong{color:var(--cm-ink)}
+.cm-sale .cm-eyebrow,.cm-sale .cm-mid-eyebrow,.cm-sale .cm-kicker,.cm-sale .cm-course-label,.cm-sale .cm-outcome-index,.cm-sale .cm-phase-time,.cm-sale .cm-steps article>span{color:var(--cm-teal)!important}
+.cm-sale .cm-signal{background:var(--cm-teal);box-shadow:0 0 0 6px #17665d15}
+.cm-sale .cm-button,.cm-sale .cm-mobile-cta a,.cm-sale .cm-package-summary>a.cm-button{background:var(--cm-teal);color:#fff!important;box-shadow:0 5px 15px #17665d16}
+.cm-sale .cm-button:hover,.cm-sale .cm-mobile-cta a:hover{background:#104d46;filter:none}
+.cm-sale .cm-hero-question,.cm-sale .cm-exit-link{color:var(--cm-teal)!important}
+.cm-sale .cm-hero-visual,.cm-sale .cm-final-action,.cm-sale .cm-package-summary,.cm-sale .cm-faq-price{background:#fff;border:1px solid var(--cm-line);color:var(--cm-ink)}
+.cm-sale .cm-final-action>span,.cm-sale .cm-final-action>small,.cm-sale .cm-faq-price>span,.cm-sale .cm-faq-price p{color:var(--cm-muted)}
+.cm-sale .cm-package-summary{background:var(--cm-cream);border-color:var(--cm-line)}
+.cm-sale .cm-package-summary .cm-course-label,.cm-sale .cm-package-summary h3,.cm-sale .cm-package-summary p{color:var(--cm-ink)!important}
+.cm-sale .cm-section-tinted,.cm-sale .cm-mentor-feature{background:#faf9f5}
+.cm-sale .cm-mentor-phase,.cm-sale .cm-mentor-panel,.cm-sale .cm-outcomes article,.cm-sale .cm-course,.cm-sale .cm-fit-card,.cm-sale .cm-evidence-grid figure,.cm-sale .cm-clinical-example{border-color:var(--cm-line)}
+.cm-sale .cm-package-summary{border-color:var(--cm-line)}
+.cm-sale .cm-mentor-phase-primary,.cm-sale .cm-fit-yes{border-top-color:var(--cm-teal)}
+.cm-sale .cm-mentor-phase-live{background:var(--cm-green);border-top-color:#8ca89c}
+.cm-sale .cm-mentor-phase-primary .cm-phase-large{background:var(--cm-green);color:var(--cm-teal)}
+.cm-sale .cm-mentor-phase-live .cm-phase-large,.cm-sale .cm-mentor-phase-live h3,.cm-sale .cm-panel-title,.cm-sale .cm-faq-list summary{color:var(--cm-ink)}
+.cm-sale .cm-mentor-phase-live .cm-phase-extra,.cm-sale .cm-mentor-phase-live .cm-phase-time{color:var(--cm-teal)}
+.cm-sale .cm-mentor-phase p,.cm-sale .cm-mentor-topics p,.cm-sale .cm-outcomes p,.cm-sale .cm-course-body p,.cm-sale .cm-course-body li,.cm-sale .cm-steps p,.cm-sale .cm-fit-card li,.cm-sale .cm-faq-answer,.cm-sale .cm-mentor-bio,.cm-sale .cm-mentor-profile small,.cm-sale .cm-hero-visual p{color:var(--cm-muted)}
+.cm-sale .cm-mentor-journey-note,.cm-sale .cm-program-footnote,.cm-sale .cm-scope-note,.cm-sale .cm-mentor-note{color:var(--cm-muted)!important}
+.cm-sale .cm-faq-list details,.cm-sale .cm-intro-note,.cm-sale .cm-steps article,.cm-sale .cm-mentor-feature .cm-mentor-grid,.cm-sale .cm-section-faq{border-color:var(--cm-line)}
+.cm-sale .cm-mobile-cta{background:var(--cm-cream);border-color:var(--cm-line)}
+.cm-sale .cm-mobile-cta span,.cm-sale .cm-mobile-cta small{color:var(--cm-ink)}
+.cm-sale .cm-capacity,.cm-sale .cm-payment-note{display:flex;align-items:flex-start;gap:10px;margin:9px 0 13px!important;color:var(--cm-ink)!important;font-size:15px;line-height:1.45!important}
+.cm-sale .cm-capacity svg,.cm-sale .cm-payment-note svg{flex:0 0 20px;color:var(--cm-teal);margin-top:1px}
+.cm-sale .cm-payment-note strong,.cm-sale .cm-payment-note small{display:block;letter-spacing:normal;font-weight:700;font-size:15px;line-height:1.4;color:var(--cm-ink)}
+.cm-sale .cm-payment-note small{font-weight:400;font-size:13px;color:var(--cm-muted);margin-top:3px}
+.cm-sale .cm-hero-actions .cm-button{min-width:min(100%,260px)}
+.cm-sale .cm-final-action .cm-payment-note{margin-bottom:18px!important}
+.cm-sale .cm-package-summary .cm-payment-note{margin:0!important}
