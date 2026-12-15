@@ -6204,7 +6204,7 @@ summary:focus-visible {
   margin-top: auto;
 }
 
-@media (max-width: 1100px) {
+@media (max-width: 1340px) {
   .header-inner {
     align-items: center;
     flex-direction: row;
@@ -7116,3 +7116,7 @@ summary:focus-visible {
   .editorial-human-visual-copy h2 { max-width: 20ch; }
   .editorial-human-visual-media { aspect-ratio: 1.18 / 1; min-height: 0; }
 }
+
+/* Header overflow guard — retain all menu destinations at intermediate widths. */
+@media(min-width:1341px){.site-header .site-nav{flex-wrap:wrap;min-width:0}.site-header .header-inner{gap:16px}.site-header .site-nav a{font-size:.85rem}}
+@media(max-width:1340px){.site-header .mobile-menu nav{max-width:calc(100vw - 24px)}}
