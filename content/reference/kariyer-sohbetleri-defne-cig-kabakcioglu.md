@@ -21,6 +21,8 @@
 
 **[Ücretsiz kayıt olmak için tıklayın →](https://forms.gle/LfjWh65Yqppc64Sj8)**
 
+[![ERES Kariyer Sohbetleri: Defne Çığ Kabakcıoğlu — 16 Aralık 2026, 20.00–21.00, ücretsiz çevrim içi etkinlik](/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg)](https://forms.gle/LfjWh65Yqppc64Sj8)
+
 Bir bilimsel kariyer nasıl inşa edilir? Üniversite yıllarında başlayan bir merak, nasıl uluslararası bir araştırma laboratuvarına uzanan yolculuğa dönüşür?
 
 ERES Kariyer Sohbetleri’nde bu kez biyomühendislikten hesaplamalı biyolojiye uzanan bir araştırma yolculuğuna konuk oluyoruz.
@@ -34,6 +36,8 @@ ERES Kariyer Sohbetleri’nde bu kez biyomühendislikten hesaplamalı biyolojiye
 Beş yıl sonra kendisiyle yeniden bir araya geliyor, bilimsel yolculuğunu kendi deneyimleri üzerinden dinliyoruz.
 
 ## Konuğumuz kim?
+
+![Defne Çığ Kabakcıoğlu — konuğumuzun gönderdiği orijinal portre](/images/events/defne-cig-kabakcioglu-portre.svg)
 
 Defne Çığ Kabakcıoğlu, lisans ve yüksek lisans eğitimini Marmara Üniversitesi Biyomühendislik Bölümü’nde tamamladı.
 
