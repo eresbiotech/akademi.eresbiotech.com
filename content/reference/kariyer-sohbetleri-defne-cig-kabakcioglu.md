@@ -1,13 +1,13 @@
 {
   "title": "Biyomühendislikten Hesaplamalı Biyolojiye: Türkiye’den Prag’a Bir Kariyer Yolculuğu",
   "seo_title": "Defne Çığ Kabakcıoğlu | Ücretsiz Kariyer Sohbeti | 16 Aralık 2026 | ERES",
-  "description": "Defne Çığ Kabakcıoğlu ile yurt dışında doktora, tek hücre ve uzamsal transkriptomik üzerine ücretsiz çevrim içi kariyer sohbeti. 16 Aralık 2026, 20.00.",
+  "description": "Defne Çığ Kabakcıoğlu ile yurt dışında doktora, tek hücre ve uzamsal transkriptomik üzerine ücretsiz çevrim içi kariyer sohbeti. 16 Aralık 2026, 20.00. Canlı katılımcılara katılım belgesi verilecektir.",
   "date": "2026-12-15T00:00:00+03:00",
   "draft": false,
   "url": "/reference/kariyer-sohbetleri-defne-cig-kabakcioglu/",
   "article_id": "KS-2026-12-16",
   "category_label": "Kariyer Sohbetleri · Ücretsiz Etkinlik",
-  "answer_first": "16 Aralık Çarşamba, 20.00–21.00 (TSİ) | Ücretsiz, çevrim içi. Prag’da doktora çalışmalarını sürdüren Defne Çığ Kabakcıoğlu ile bilimsel kariyer, biyoinformatik ve uluslararası araştırma deneyimini konuşuyoruz.",
+  "answer_first": "16 Aralık Çarşamba, 20.00–21.00 (TSİ) | Ücretsiz, çevrim içi. Prag’da doktora çalışmalarını sürdüren Defne Çığ Kabakcıoğlu ile bilimsel kariyer, biyoinformatik ve uluslararası araştırma deneyimini konuşuyoruz. Canlı katılımcılara katılım belgesi verilecektir.",
   "tags": [
     "Kariyer Sohbetleri",
     "Biyoinformatik",
@@ -20,6 +20,8 @@
 }
 
 **[Ücretsiz kayıt olmak için tıklayın →](https://forms.gle/LfjWh65Yqppc64Sj8)**
+
+**Canlı katılımcılara katılım belgesi verilecektir.**
 
 [![ERES Kariyer Sohbetleri: Defne Çığ Kabakcıoğlu — 16 Aralık 2026, 20.00–21.00, ücretsiz çevrim içi etkinlik](/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg)](https://forms.gle/LfjWh65Yqppc64Sj8)
 
@@ -64,6 +66,7 @@ Kendi akademik yolculuğunuzu şekillendiriyorsanız, yurt dışında araştırm
 - **Moderatör:** Elçin Ekşi
 - **Format:** Çevrim içi, interaktif sohbet
 - **Katılım:** Ücretsiz
+- **Katılım belgesi:** Etkinliğe canlı olarak katılanlara ERES Biyoinformatik Akademi tarafından katılım belgesi verilecektir.
 
 Biyoinformatik bilgisine sahip olmanız gerekmiyor. Yaşam bilimlerine ve bilimsel kariyer yolculuklarına ilgi duymanız yeterli.
 
