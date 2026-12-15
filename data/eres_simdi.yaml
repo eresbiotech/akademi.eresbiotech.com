@@ -1,4 +1,12 @@
 slides:
+  - id: tumor-immunogenomigi-20261217
+    image: "/images/events/tumor-immunogenomigi-20261217.svg"
+    eyebrow: '17 ARALIK · 19.30 · 3 CANLI OTURUM'
+    title: 'Tümörün Bağışıklık Haritası'
+    desc: 'Tuğçe Ünlü ile gerçek TCGA verileri üzerinden meme ve akciğer kanserlerinin bağışıklık profillerini Google Colab’da karşılaştırın. Öğrenci katılım ücreti: 450 TL. Kontenjan: 25 kişi. Veri seti, bilimsel kaynaklar ve Colab defteri dahil.'
+    cta: 'Atölyeyi incele'
+    href: '/canli/tumorun-bagisiklik-haritasi/'
+    status: archived
   - id: kariyer-defne-20261216
     image: "/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg"
     eyebrow: '16 ARALIK · 20.00 · ÜCRETSİZ CANLI SOHBET'
@@ -32,7 +40,7 @@ slides:
     desc: '28–29 Kasım 2026 · Genom analizi ortamlarını yönetin ve iş akışlarınızı tekrarlanabilir hâle getirin. 10 saat canlı uygulama.'
     cta: 'Docker programını incele'
     href: '/canli/docker-genom-analizi-21-22-kasim/'
-    status: published
+    status: archived
   - id: uc-program-nov26
     image: "/images/biyoinformatik-uygulama-serisi-20261109.webp"
     eyebrow: '14–29 KASIM · 30 SAAT · CANLI SERİ'
