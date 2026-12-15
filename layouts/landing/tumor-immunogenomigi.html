@@ -1,0 +1,51 @@
+{{ define "main" }}
+<main class="ti-page">
+  <article>
+    <header class="ti-hero">
+      <div class="ti-intro">
+        <p class="ti-kicker">ERES AKADEMİ / CANLI UYGULAMA</p>
+        <p class="ti-date">{{ .Params.eyebrow }}</p>
+        <h1>{{ .Title }}</h1>
+        <p class="ti-sub">Uygulamalı Kanser İmmünogenomiği</p>
+        <p class="ti-lead">İki kanser türü. Gerçek TCGA verileri. Tümör mikroçevresini Google Colab'da birlikte keşfedelim.</p>
+        <div class="ti-tags"><span>BRCA + LUAD</span><span>T hücreleri</span><span>Makrofajlar</span></div>
+        <div class="ti-price"><small>ÖĞRENCİ KATILIM ÜCRETİ</small><strong>{{ .Params.price }}</strong><span>Tuğçe Ünlü ile canlı, çevrim içi atölye</span></div>
+        {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}
+        <a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>
+        {{ else }}
+        <p class="ti-wait" role="status">Kayıt bağlantısı hazırlanıyor.</p>
+        {{ end }}
+      </div>
+      <figure class="ti-figure"><img src="{{ .Params.hero_image | relURL }}" alt="Tümör hücreleri ve bağışıklık hücrelerinin etkileşimini betimleyen şematik illüstrasyon" width="1200" height="850" loading="eager"><figcaption>Şematik görsel · deneysel veri değildir.</figcaption></figure>
+    </header>
+    <section class="ti-three" aria-label="Atölyenin temel bileşenleri">
+      <div><small>01 / VERİ</small><strong>Gerçek TCGA kohortları</strong><p>Meme kanseri ve akciğer adenokarsinomu</p></div>
+      <div><small>02 / ANALİZ</small><strong>Google Colab</strong><p>Bağışıklık hücresi profilleri ve grafikler</p></div>
+      <div><small>03 / YORUM</small><strong>Bilimsel çıkarım</strong><p>Karşılaştırma ve bonus sağkalım analizi</p></div>
+    </section>
+    <div class="ti-body">{{ .Content }}</div>
+    <section class="ti-instructor" aria-label="Eğitmen">
+      <img src="{{ "/images/tugce-unlu-atolyeler.webp" | relURL }}" alt="Tuğçe Ünlü" width="480" height="640" loading="lazy">
+      <div><p class="ti-kicker">EĞİTMEN</p><h2>Tuğçe Ünlü</h2><p>Hacettepe Üniversitesi Biyoloji mezunu. Koç Üniversitesi Moleküler Biyoloji ve Genetik yüksek lisansı. Deneysel biyoloji, istatistiksel analiz, modelleme ve veri görselleştirme deneyimini uygulamalı biyoinformatik eğitimlerine taşıyor.</p></div>
+    </section>
+    <section class="ti-bottom"><div><p class="ti-kicker">17 ARALIK · 19.30</p><h2>Verinin arkasındaki biyolojiyi keşfedin.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong></p></div>
+    {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}<a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>{{ else }}<p class="ti-wait">Kayıt bağlantısı hazırlanıyor.</p>{{ end }}
+    </section>
+  </article>
+</main>
+<style>
+.ti-page{--ink:#16332d;--muted:#426057;--accent:#23674f;--cream:#faf7ee;max-width:1120px;margin:2rem auto 4rem;padding:0 1rem;color:var(--ink);line-height:1.65;box-sizing:border-box}
+.ti-page *{box-sizing:border-box}.ti-hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(1.4rem,3vw,2.7rem);background:var(--cream);border:1px solid #dedfd3;border-radius:22px;padding:clamp(1.3rem,4vw,3rem)}
+.ti-kicker,.ti-date{font-size:.78rem;font-weight:800;letter-spacing:.075em;color:#376856;margin:.25rem 0 .8rem}.ti-date{color:#59665a;letter-spacing:.045em}
+.ti-page h1{font-size:clamp(2.3rem,5vw,4.1rem);line-height:1.07;letter-spacing:-.045em;color:var(--ink);margin:.45rem 0}.ti-sub{font-size:clamp(1.1rem,2vw,1.45rem);font-weight:700;color:var(--ink);margin:.6rem 0}.ti-lead{font-size:1.06rem;color:var(--muted);max-width:50ch}
+.ti-tags{display:flex;flex-wrap:wrap;gap:.4rem;margin:1rem 0}.ti-tags span{border:1px solid #bdcec0;border-radius:30px;padding:.3rem .7rem;font-size:.83rem;font-weight:650;color:#275643}
+.ti-price{display:flex;flex-direction:column;border-top:1px solid #d7ded0;padding-top:1.15rem;margin:1.2rem 0 .7rem}.ti-price small{font-size:.75rem;font-weight:800;letter-spacing:.045em}.ti-price strong{font-size:2.8rem;line-height:1.15;color:var(--ink)}.ti-price span{font-size:.9rem;color:var(--muted)}
+.ti-button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;background:var(--accent);color:#fff!important;font-weight:800;text-decoration:none!important;border-radius:9px;padding:.75rem 1.4rem;margin:.55rem 0}.ti-button:hover,.ti-button:focus-visible{background:#174a39;outline-offset:4px}
+.ti-wait{font-size:.9rem;color:#526257;font-weight:650;margin:.75rem 0}.ti-figure{margin:0;min-width:0}.ti-figure img{display:block;width:100%;height:auto;border-radius:15px}.ti-figure figcaption{font-size:.73rem;color:#566d61;text-align:right;margin-top:.35rem}
+.ti-three{display:grid;grid-template-columns:repeat(3,1fr);gap:.85rem;margin:1rem 0 2rem}.ti-three>div{padding:1.15rem;background:#fff;border:1px solid #dce4da;border-radius:13px}.ti-three small{display:block;font-weight:800;font-size:.73rem;color:#427360;letter-spacing:.055em}.ti-three strong{display:block;color:var(--ink);font-size:1.13rem;margin:.3rem 0}.ti-three p{font-size:.92rem;color:var(--muted);margin:.2rem 0}
+.ti-body{max-width:77ch;margin:0 auto 2.5rem;color:var(--ink);font-size:1.04rem}.ti-page h2{color:var(--ink);font-size:clamp(1.4rem,2.5vw,1.9rem);line-height:1.25;margin:1.5rem 0 .6rem}.ti-body li{margin:.6rem 0}.ti-body ul{padding-left:1.4rem}.ti-body em{color:var(--muted)}
+.ti-instructor{display:grid;grid-template-columns:155px 1fr;align-items:center;gap:1.35rem;border:1px solid #dce4da;border-radius:16px;background:#f7f9f5;padding:1.2rem}.ti-instructor img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px}.ti-instructor h2,.ti-bottom h2{margin:.25rem 0 .5rem}.ti-instructor p{margin:.5rem 0}
+.ti-bottom{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;margin:1.2rem 0;padding:1.4rem;border:1px solid #dce4da;background:var(--cream);border-radius:16px}
+@media(max-width:720px){.ti-hero,.ti-three{grid-template-columns:1fr}.ti-bottom{align-items:stretch;flex-direction:column}.ti-instructor{grid-template-columns:90px 1fr}.ti-instructor img{align-self:start}.ti-button{width:100%}.ti-page{margin-top:1rem}}
+</style>
+{{ end }}
