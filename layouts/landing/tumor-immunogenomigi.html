@@ -9,7 +9,7 @@
         <p class="ti-sub">Uygulamalı Kanser İmmünogenomiği</p>
         <p class="ti-lead">İki kanser türü. Gerçek TCGA verileri. Tümör mikroçevresini Google Colab'da birlikte keşfedelim.</p>
         <div class="ti-tags"><span>BRCA + LUAD</span><span>T hücreleri</span><span>Makrofajlar</span></div>
-        <div class="ti-price"><small>ÖĞRENCİ KATILIM ÜCRETİ</small><strong>{{ .Params.price }}</strong><span>Tuğçe Ünlü ile canlı, çevrim içi atölye</span></div>
+        <div class="ti-price"><small>ÖĞRENCİ KATILIM ÜCRETİ</small><strong>{{ .Params.price }}</strong><span>Tuğçe Ünlü ile {{ .Params.sessions }} canlı oturum · {{ .Params.capacity }} kişilik kontenjan</span></div>
         {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}
         <a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>
         {{ else }}
@@ -28,7 +28,7 @@
       <img src="{{ "/images/tugce-unlu-atolyeler.webp" | relURL }}" alt="Tuğçe Ünlü" width="480" height="640" loading="lazy">
       <div><p class="ti-kicker">EĞİTMEN</p><h2>Tuğçe Ünlü</h2><p>Hacettepe Üniversitesi Biyoloji mezunu. Koç Üniversitesi Moleküler Biyoloji ve Genetik yüksek lisansı. Deneysel biyoloji, istatistiksel analiz, modelleme ve veri görselleştirme deneyimini uygulamalı biyoinformatik eğitimlerine taşıyor.</p></div>
     </section>
-    <section class="ti-bottom"><div><p class="ti-kicker">17 ARALIK · 19.30</p><h2>Verinin arkasındaki biyolojiyi keşfedin.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong></p></div>
+    <section class="ti-bottom"><div><p class="ti-kicker">BAŞLANGIÇ: 17 ARALIK · 19.30</p><h2>Verinin arkasındaki biyolojiyi keşfedin.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong> · {{ .Params.sessions }} oturum · {{ .Params.capacity }} kişilik kontenjan</p></div>
     {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}<a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>{{ else }}<p class="ti-wait">Kayıt bağlantısı hazırlanıyor.</p>{{ end }}
     </section>
   </article>
