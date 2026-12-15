@@ -2,7 +2,7 @@ home:
   enabled: true
   context: "home"
   eyebrow: "ERES AKADEMİ E-POSTA LİSTESİ"
-  title: "ERES’te yeni olanı kaçırmayın."
+  title: "Bilimsel içerikler ve yeni eğitimler e-postanızda."
   body: "Yeni programları, bilimsel içerikleri ve seçili Akademi duyurularını e-postanızda takip edin."
   cta: "Haberdar olun"
   success_message: "Kaydınız alındı. Yeni ERES içeriklerinde görüşmek üzere."
