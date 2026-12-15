@@ -60,7 +60,7 @@
   <section class="eres-spotlight" aria-labelledby="eres-live-title">
     <div><p class="eyebrow">YAKLAŞAN CANLI ATÖLYE · 17 ARALIK · 19.30</p>
       <h2 id="eres-live-title">{{ .Title }}</h2>
-      <p>Tuğçe Ünlü ile gerçek TCGA meme ve akciğer kanseri verilerini Google Colab'da karşılaştırın. T hücresi ve makrofaj profillerini inceleyin.</p>
+      <p><strong>Gerçek tümör verilerini birlikte analiz ediyoruz.</strong> Kodlama bilmene gerek yok. Tuğçe Ünlü ile Google Colab’da adım adım ilerleyeceğiz.</p>
       <p class="eres-spotlight-meta">{{ .Params.sessions }} canlı oturum · {{ .Params.capacity }} kişilik kontenjan · Veri seti, bilimsel kaynaklar ve Colab defteri dahil</p>
       <strong class="eres-spotlight-price">{{ .Params.price }}</strong><p>Öğrenci katılım ücreti</p>
       {{ if and .Params.sales_open .Params.cta_href }}<a class="eres-spotlight-cta" href="{{ .RelPermalink }}" data-event="homepage_immunogenomics_click">Atölyeyi incele ve kaydol →</a>{{ else }}<a class="eres-spotlight-cta" href="{{ .RelPermalink }}" data-event="homepage_immunogenomics_click">Atölyenin ayrıntıları →</a>{{ end }}

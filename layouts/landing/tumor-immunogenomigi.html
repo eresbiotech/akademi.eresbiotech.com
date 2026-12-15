@@ -5,11 +5,13 @@
       <div class="ti-intro">
         <p class="ti-kicker">ERES AKADEMİ / CANLI UYGULAMA</p>
         <p class="ti-date">{{ .Params.eyebrow }}</p>
-        <h1>{{ .Title }}</h1>
-        <p class="ti-sub">Uygulamalı Kanser İmmünogenomiği</p>
-        <p class="ti-lead">İki kanser türü. Gerçek TCGA verileri. Tümör mikroçevresini Google Colab'da birlikte keşfedelim.</p>
+        <p class="ti-workshop-name">{{ .Title }} · Uygulamalı Kanser İmmünogenomiği</p>
+        <h1>{{ .Params.hero_headline | default .Title }}</h1>
+        <p class="ti-reassurance">{{ .Params.hero_reassurance }}</p>
+        <p class="ti-lead">Meme ve akciğer kanserine ait gerçek TCGA verilerini Google Colab’da karşılaştıracağız. Bağışıklık hücresi profillerini inceleyip birlikte bilimsel grafikler oluşturacağız.</p>
         <div class="ti-tags"><span>BRCA + LUAD</span><span>T hücreleri</span><span>Makrofajlar</span></div>
         <div class="ti-price"><small>ÖĞRENCİ KATILIM ÜCRETİ</small><strong>{{ .Params.price }}</strong><span>Tuğçe Ünlü ile {{ .Params.sessions }} canlı oturum · {{ .Params.capacity }} kişilik kontenjan</span></div>
+        <p class="ti-included">Veri seti, bilimsel kaynakça ve tekrar çalıştırabileceğin Colab defteri dahil.</p>
         {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}
         <a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>
         {{ else }}
@@ -28,12 +30,13 @@
       <img src="{{ "/images/tugce-unlu-atolyeler.webp" | relURL }}" alt="Tuğçe Ünlü" width="480" height="640" loading="lazy">
       <div><p class="ti-kicker">EĞİTMEN</p><h2>Tuğçe Ünlü</h2><p>Hacettepe Üniversitesi Biyoloji mezunu. Koç Üniversitesi Moleküler Biyoloji ve Genetik yüksek lisansı. Deneysel biyoloji, istatistiksel analiz, modelleme ve veri görselleştirme deneyimini uygulamalı biyoinformatik eğitimlerine taşıyor.</p></div>
     </section>
-    <section class="ti-bottom"><div><p class="ti-kicker">BAŞLANGIÇ: 17 ARALIK · 19.30</p><h2>Verinin arkasındaki biyolojiyi keşfedin.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong> · {{ .Params.sessions }} oturum · {{ .Params.capacity }} kişilik kontenjan</p></div>
+    <section class="ti-bottom"><div><p class="ti-kicker">BAŞLANGIÇ: 17 ARALIK · 19.30</p><h2>İlk tümör verisi analizini birlikte yapalım.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong> · {{ .Params.sessions }} oturum · {{ .Params.capacity }} kişilik kontenjan</p></div>
     {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}<a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>{{ else }}<p class="ti-wait">Kayıt bağlantısı hazırlanıyor.</p>{{ end }}
     </section>
   </article>
 </main>
 <style>
+.ti-workshop-name{font-size:.9rem;font-weight:750;color:#376856;margin:.35rem 0}.ti-reassurance{font-size:clamp(1.12rem,2.1vw,1.4rem);line-height:1.4;font-weight:750;color:#235b46;background:#e6efe3;padding:.8rem 1rem;border-left:3px solid #39745b;border-radius:0 10px 10px 0;margin:.85rem 0}.ti-included{font-size:.88rem;line-height:1.5;color:#426057;margin:.4rem 0}.ti-page .ti-intro h1{font-size:clamp(2rem,3.8vw,3.3rem);line-height:1.12;letter-spacing:-.04em}.ti-intro .ti-tags{margin:.65rem 0}.ti-intro .ti-price{margin:.85rem 0 .5rem;padding-top:.8rem}
 .ti-page{--ink:#16332d;--muted:#426057;--accent:#23674f;--cream:#faf7ee;max-width:1120px;margin:2rem auto 4rem;padding:0 1rem;color:var(--ink);line-height:1.65;box-sizing:border-box}
 .ti-page *{box-sizing:border-box}.ti-hero{display:grid;grid-template-columns:1.05fr 1fr;align-items:center;gap:clamp(1.4rem,3vw,2.7rem);background:var(--cream);border:1px solid #dedfd3;border-radius:22px;padding:clamp(1.3rem,4vw,3rem)}
 .ti-kicker,.ti-date{font-size:.78rem;font-weight:800;letter-spacing:.075em;color:#376856;margin:.25rem 0 .8rem}.ti-date{color:#59665a;letter-spacing:.045em}
