@@ -40,7 +40,7 @@ slides:
     desc: '28–29 Kasım 2026 · Genom analizi ortamlarını yönetin ve iş akışlarınızı tekrarlanabilir hâle getirin. 10 saat canlı uygulama.'
     cta: 'Docker programını incele'
     href: '/canli/docker-genom-analizi-21-22-kasim/'
-    status: published
+    status: archived
   - id: uc-program-nov26
     image: "/images/biyoinformatik-uygulama-serisi-20261109.webp"
     eyebrow: '14–29 KASIM · 30 SAAT · CANLI SERİ'
