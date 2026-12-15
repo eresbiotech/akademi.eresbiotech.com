@@ -10,8 +10,8 @@ eyebrow: "BAŞLANGIÇ: 17 ARALIK 2026 · 19.30 TSİ"
 sessions: 3
 capacity: 25
 price: "450 TL"
-sales_open: false
-cta_href: ""
+sales_open: true
+cta_href: "https://iyzi.link/AK9YSA"
 hero_image: "/images/events/tumor-immunogenomigi-20261217.svg"
 ---
 ## Bir tümörün içinde hangi bağışıklık hücreleri var?
