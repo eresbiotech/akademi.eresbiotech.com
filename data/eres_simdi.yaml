@@ -1,9 +1,9 @@
 slides:
   - id: tumor-immunogenomigi-20261217
     image: "/images/events/tumor-immunogenomigi-20261217.svg"
-    eyebrow: '17 ARALIK · 19.30 · CANLI UYGULAMA'
+    eyebrow: '17 ARALIK · 19.30 · 3 CANLI OTURUM'
     title: 'Tümörün Bağışıklık Haritası'
-    desc: 'Tuğçe Ünlü ile gerçek TCGA verileri üzerinden meme ve akciğer kanserlerinin bağışıklık profillerini Google Colab’da karşılaştırın. Öğrenci katılım ücreti: 450 TL.'
+    desc: 'Tuğçe Ünlü ile gerçek TCGA verileri üzerinden meme ve akciğer kanserlerinin bağışıklık profillerini Google Colab’da karşılaştırın. Öğrenci katılım ücreti: 450 TL. Kontenjan: 25 kişi. Veri seti, bilimsel kaynaklar ve Colab defteri dahil.'
     cta: 'Atölyeyi incele'
     href: '/canli/tumorun-bagisiklik-haritasi/'
     status: archived
