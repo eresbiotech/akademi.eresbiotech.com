@@ -1,4 +1,11 @@
 slides:
+  - id: kariyer-defne-20261216
+    eyebrow: '16 ARALIK · 20.00 · ÜCRETSİZ CANLI SOHBET'
+    title: 'Biyomühendislikten Hesaplamalı Biyolojiye: Türkiye’den Prag’a'
+    desc: 'Defne Çığ Kabakcıoğlu ile yurt dışında doktora, bilimsel kariyer, tek hücre ve uzamsal transkriptomik üzerine ERES Kariyer Sohbetleri. 16 Aralık Çarşamba, 20.00–21.00 (TSİ).'
+    cta: 'Etkinliği incele ve ücretsiz kaydol'
+    href: '/reference/kariyer-sohbetleri-defne-cig-kabakcioglu/'
+    status: published
   - id: bash-nov26
     image: "/images/bash-genom-analizi-20261109.webp"
     eyebrow: '14–15 KASIM · 10 SAAT · CANLI ONLINE'
