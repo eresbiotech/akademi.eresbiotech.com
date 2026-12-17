@@ -17,7 +17,8 @@
         <p class="cm-hero-price">{{ .Params.price }}</p>
         <p class="cm-hero-value"><strong>7 program · 5 saat bire bir mentörlük · 2 yıl erişim</strong></p>
         <p class="cm-hero-start">Kayıt sonrası kişiye özel başlangıç.</p>
-        {{ with .Params.mentorship_capacity }}<p class="cm-capacity"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></svg><strong>Yeni dönem: {{ . }} kişilik kontenjan</strong></p>{{ end }}
+        {{ with .Params.mentorship_capacity }}<p class="cm-capacity"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6m2 3a5 5 0 0 1 3 5v2"/></svg><strong>Kontenjan: 2/{{ . }} doldu · 3 yer kaldı</strong></p>{{ end }}
+        <p class="cm-hero-start"><strong>Son kayıt: <time datetime="2026-12-24">24 Aralık</time></strong></p>
         <p class="cm-payment-note"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3 10h18M7 15h4"/></svg><span><strong>Kredi kartına taksit seçenekleri</strong><small>Uygun seçenekler kartınıza ve bankanıza göre değişebilir.</small></span></p>
         <div class="cm-hero-actions">
           <a class="cm-button cm-button-gold" href="{{ $checkout | safeURL }}" data-cm-checkout data-event="mentored_full_access_checkout_click" data-checkout-event="mentored_full_access" data-payment-provider="eres-kampus">Yerimi ayır <span aria-hidden="true">↗</span></a>
@@ -164,6 +165,10 @@
   <section class="cm-section cm-evidence" aria-labelledby="cm-evidence-title">
     <div class="container">
       <div class="cm-section-head"><p class="cm-kicker">Derslerden örnekler</p><h2 id="cm-evidence-title">Çalışacağınız içerikleri önceden görün.</h2><p>ERES eğitim materyallerinden örnekler. Bunlar öğrenci başarı sonuçları veya klinik doğrulama değildir.</p></div>
+      <figure class="cm-feature-figure" style="max-width:960px;margin:0 auto 24px">
+        <a href="{{ "images/mentorlu-dersler/bir-ders-nasil-akiyor.jpg" | relURL }}" target="_blank" rel="noopener"><img src="{{ "images/mentorlu-dersler/bir-ders-nasil-akiyor.jpg" | relURL }}" alt="Bir ders nasıl akıyor? Tek hücre RNA-seq örneği: araştırma sorusunu kurun, RStudio’da kalite kontrol grafiğini inceleyin ve filtreleme kararınızı gerekçelendirin." width="1200" height="720" loading="lazy" decoding="async" style="display:block;width:100%;height:auto"></a>
+        <figcaption>Bir ders nasıl akıyor? Tek hücre RNA-seq örneği. Görseli büyütmek için üzerine tıklayın.</figcaption>
+      </figure>
       {{ if and (fileExists "static/images/mentorlu-dersler/single-cell-concepts.webp") (fileExists "static/images/mentorlu-dersler/seurat-interpretation.webp") (fileExists "static/images/mentorlu-dersler/pymol-protein.webp") }}
       <div class="cm-evidence-grid">
         <figure style="grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));align-items:center;gap:20px;padding:18px">
