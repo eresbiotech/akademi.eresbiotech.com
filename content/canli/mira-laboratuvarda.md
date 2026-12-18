@@ -17,7 +17,7 @@
 
 Pandemide hepimiz bir test sonucunun neyi değiştirebildiğini gördük. Peki o sonucun arkasında hangi kararlar vardı? Bu atölyede MİRA’yla kurgusal bir araştırma laboratuvarına girip temsili verilerle bir vakayı çözeceksiniz. Ekibinizle yöntemi seçecek, kontrolleri okuyacak ve sonuç beklenmedik çıktığında hangi bilgiyi önce kontrol edeceğinize karar vereceksiniz.
 
-<img src="/images/events/mira-atolyeler-karakter.svg" alt="MİRA’nın ERES için çizilmiş karakter portresi" width="640" height="560" style="display:block;width:min(100%,32rem);height:auto;margin:1.5rem auto;border-radius:16px;" decoding="async">
+<img src="/images/events/mira-atolyeler-karakter.svg" alt="MİRA bilgisayarında bir grafiği inceliyor" width="650" height="690" style="display:block;width:min(100%,32rem);height:auto;margin:1.5rem auto;border-radius:16px;" decoding="async">
 
 **16 Ocak 2027 Cumartesi · 11.00–17.00 (Türkiye saati)**  
 **Öğle molalı 6 kısa uygulama oturumu · Kişi başı 2.850 TL**
