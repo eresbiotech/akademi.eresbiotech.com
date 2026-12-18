@@ -22,7 +22,7 @@ Pandemide hepimiz bir test sonucunun neyi değiştirebildiğini gördük. Peki o
 **16 Ocak 2027 Cumartesi · 11.00–17.00 (Türkiye saati)**  
 **Öğle molalı 6 kısa uygulama oturumu · Kişi başı 2.850 TL**
 
-**Kayıt henüz açılmadı.** Açıldığında bağlantıyı bu sayfada paylaşacağız.
+<p><a class="btn btn-primary" href="https://iyzi.link/AK91XQ">iyzico ile kayıt ol</a></p>
 
 ## Neler çalışacağız?
 
