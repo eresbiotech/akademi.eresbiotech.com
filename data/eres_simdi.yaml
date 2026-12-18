@@ -7,6 +7,24 @@ slides:
     cta: 'Atölyeyi incele'
     href: '/canli/tumorun-bagisiklik-haritasi/'
     status: published
+  - id: mira-laboratuvarda-2027
+    eyebrow: 'MİRA ATÖLYELERİ · 16 OCAK CUMARTESİ · 11.00–17.00 TSİ'
+    title: 'MİRA: Laboratuvarda'
+    desc: 'Nilay Dursun’la kurgusal bir laboratuvar vakasında yöntem seçin, kontrolleri okuyun ve kendi karar notunuzu yazın. Kayıt yakında.'
+    cta: 'Atölyeyi incele'
+    href: '/canli/mira-laboratuvarda/'
+    secondary_cta: 'MİRA: Fabrikada'
+    secondary_href: '/canli/mira-fabrikada/'
+    status: published
+  - id: mira-fabrikada-2027
+    eyebrow: 'MİRA ATÖLYELERİ · 13 ŞUBAT CUMARTESİ · 11.00–17.00 TSİ'
+    title: 'MİRA: Fabrikada'
+    desc: 'Nilay Dursun’la kurgusal bir ilaç tesisinde ölçek büyütme, GMP ve kalite kararlarını vaka üzerinden çalışın. Kayıt yakında.'
+    cta: 'Atölyeyi incele'
+    href: '/canli/mira-fabrikada/'
+    secondary_cta: 'MİRA: Laboratuvarda'
+    secondary_href: '/canli/mira-laboratuvarda/'
+    status: published
   - id: kariyer-defne-20261216
     image: "/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg"
     eyebrow: '16 ARALIK · 20.00 · ÜCRETSİZ CANLI SOHBET'
