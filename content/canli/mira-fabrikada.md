@@ -7,7 +7,7 @@
   "type": "page",
   "url": "/canli/mira-fabrikada/",
   "images": [
-    "/images/events/mira-atolyeler-karakter.svg"
+    "/images/events/mira-fabrikada-kalite-kontrol.webp"
   ]
 }
 
@@ -17,7 +17,7 @@
 
 MİRA, pandemi döneminden esinlenen kurgusal bir biyoteknolojik ilaç tesisine adım atıyor. Talep artmış ve ekipten kapasiteyi büyütmesi isteniyor. Göreviniz, hız baskısı altında hangi kanıtlar olmadan ilerlemeyeceğinize karar vermek. GMP, kalifikasyon ve validasyonun ne işe yaradığını bir kalite vakasında kendi kararlarınız üzerinden göreceksiniz.
 
-<img src="/images/events/mira-atolyeler-karakter.svg" alt="MİRA bilgisayarında bir grafiği inceliyor" width="650" height="690" style="display:block;width:min(100%,32rem);height:auto;margin:1.5rem auto;border-radius:16px;" decoding="async">
+<img src="/images/events/mira-fabrikada-kalite-kontrol.webp" alt="Mira fabrikada kalite kontrol listesini işaretliyor" width="1152" height="768" style="display:block;width:min(100%,32rem);height:auto;margin:1.5rem auto;border-radius:16px;" decoding="async">
 
 **13 Şubat 2027 Cumartesi · 11.00–17.00 (Türkiye saati)**  
 **Öğle molalı 6 kısa uygulama oturumu · Kişi başı 2.850 TL**
