@@ -1,4 +1,14 @@
 slides:
+  - id: nilay-alzheimer-20261223
+    image: "/images/events/nilay-alzheimer-soylesisi.svg"
+    eyebrow: 'ÜCRETSİZ CANLI SÖYLEŞİ · 23 ARALIK ÇARŞAMBA · 20.00 TSİ'
+    title: 'Alzheimer hastalığı: Beyinde neler değişiyor?'
+    desc: 'Bir anıyı hatırlamak neden zorlaşır? Nilay Dursun’la belleğin ardındaki sinir ağlarını ve Alzheimer araştırmalarını konuşuyoruz. Ön bilgi gerekmiyor.'
+    cta: 'Etkinliği incele'
+    href: '/canli/alzheimer-hastaligi-beyinde-neler-degisiyor/'
+    secondary_cta: 'Ücretsiz kayıt ol'
+    secondary_href: 'https://forms.gle/2h8nDsfYJR6nQrSN8'
+    status: published
   - id: tumor-immunogenomigi-20270107
     image: "/images/events/tumor-immunogenomigi-20261217.svg"
     eyebrow: '2. GRUP · 7 OCAK 2027 PERŞEMBE · 19.30 TSİ'

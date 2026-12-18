@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+<defs><pattern id="p" width="27" height="27" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.15" fill="#526e56" opacity=".19"/></pattern><radialGradient id="g"><stop stop-color="#d4a859" stop-opacity=".55"/><stop offset="1" stop-color="#d4a859" stop-opacity="0"/></radialGradient><g id="neuron" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-110-123 Q-58-115-23-74 Q-4-52 0-22 M-132-44 Q-71-48-18-11 M-135 38 Q-30 42-8 10 M-57 119 Q-40 57-12 20 M60-121 Q37-54 13-22 M77-78 Q63-24 25-8 M176 32 Q85 4 24 8 M58 111 Q17 74 6 25 M-89-150l-21 27-29-12 M-74-89l-7-30 M-130-51l-26-11 M-90 39l-28 24 M62-119l28-25 M74-71l29-12 M113 14l21-24 M92 107l-34 4 4 35" stroke="currentColor" stroke-width="3"/><path d="M-24-3C-38-20-14-32 0-25C18-36 32-20 24-5C42 19 21 40 8 28C-10 38-32 21-24-3Z" fill="currentColor" stroke="#f8f4e8" stroke-width="2"/><circle r="9" fill="#d5a04c"/></g></defs>
+<rect width="1200" height="630" fill="#f8f4e8"/><rect x="34" y="34" width="1132" height="562" rx="25" fill="url(#p)" stroke="#426048" stroke-width="1.2"/>
+<ellipse cx="600" cy="325" rx="445" ry="255" fill="url(#g)"/>
+<g fill="none" stroke="#947841" opacity=".8" stroke-width="2" stroke-dasharray="4 10"><path d="M207 310Q480 10 758 284T1082 394"/><path d="M222 405Q519 579 801 392T1068 239"/></g>
+<g style="color:#71826b"><use href="#neuron" transform="translate(267 353) rotate(-17) scale(.79)"/><use href="#neuron" transform="translate(909 285) rotate(170) scale(.85)"/></g>
+<g style="color:#254837"><use href="#neuron" transform="translate(566 279) rotate(21) scale(1.42)"/></g>
+<g fill="#b48236"><circle cx="408" cy="375" r="6"/><circle cx="761" cy="309" r="5"/><circle cx="786" cy="336" r="7"/><circle cx="741" cy="362" r="4"/><circle cx="478" cy="143" r="5"/></g>
+<path d="M86 540h1028M86 91h1028" stroke="#34533f" opacity=".55"/>
+</svg>
