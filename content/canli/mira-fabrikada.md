@@ -22,7 +22,7 @@ MİRA, pandemi döneminden esinlenen kurgusal bir biyoteknolojik ilaç tesisine 
 **13 Şubat 2027 Cumartesi · 11.00–17.00 (Türkiye saati)**  
 **Öğle molalı 6 kısa uygulama oturumu · Kişi başı 2.850 TL**
 
-**Kayıt henüz açılmadı.** Açıldığında bağlantıyı bu sayfada paylaşacağız.
+<p><a class="btn btn-primary" href="https://iyzi.link/AK91Xw">iyzico ile kayıt ol</a></p>
 
 ## Neler çalışacağız?
 
