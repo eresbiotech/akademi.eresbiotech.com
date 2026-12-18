@@ -46,16 +46,31 @@
 .eres-mentor-feature{scroll-margin-top:100px;display:grid;grid-template-columns:minmax(0,1fr) minmax(200px,.36fr);gap:1.4rem;align-items:center;background:#173b32;color:#fff;border-radius:18px;padding:clamp(1.2rem,3vw,2rem);margin:1rem 0 1.6rem}.eres-mentor-feature h2,.eres-mentor-feature p,.eres-mentor-feature .eyebrow{color:#f1f5ee}.eres-mentor-feature .eyebrow{color:#cce4c8}.eres-mentor-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.6rem;margin:1rem 0}.eres-mentor-steps>div{border-top:1px solid #81a495;padding-top:.55rem;display:flex;flex-direction:column}.eres-mentor-steps strong{font-size:1.55rem;line-height:1.2}.eres-mentor-steps span,.eres-mentor-detail{font-size:.83rem}.eres-mentor-buy{border-left:1px solid #81a495;padding-left:1.2rem}.eres-mentor-buy>strong{display:block;font-size:2rem;line-height:1.15;color:#fff}.eres-mentor-buy .eres-spotlight-cta{background:#f2e5b9;color:#173b32!important}.eres-mentor-buy .eres-spotlight-cta:hover{background:#fff1c9}.eres-compact-support{display:flex;align-items:center;justify-content:space-between;gap:1rem;border:1px solid #dce4da;border-radius:12px;padding:1rem;margin:1.4rem auto}.eres-compact-support p{margin:0}.academy-programs,.academy-packages{margin-top:38px!important}.academy-campus{margin-top:36px!important}.academy-program-card .academy-program-media img{height:118px;object-fit:cover}.eres-extra-links{display:flex;flex-wrap:wrap;gap:1rem;margin:1.5rem auto}.eres-extra-links a{font-weight:700}.eres-choice .eres-goals{margin-bottom:.5rem}@media(max-width:720px){.eres-mentor-feature{grid-template-columns:1fr;gap:.8rem}.eres-mentor-buy{border-left:0;border-top:1px solid #81a495;padding:1rem 0 0}.eres-compact-support{flex-direction:column;align-items:stretch}.academy-programs,.academy-packages{margin-top:28px!important}.eres-spotlight img{max-height:210px;object-fit:contain}.eres-mentor-steps strong{font-size:1.25rem}.eres-mentor-steps span{font-size:.75rem}}
 </style>
 <section id="hero" class="eres-choice" aria-labelledby="academy-hero-title">
+  <section class="eres-free-callout" aria-labelledby="eres-alzheimer-home-title">
+<div><p class="eyebrow">23 ARALIK · 20.00 · ÜCRETSİZ CANLI SÖYLEŞİ</p><h2 id="eres-alzheimer-home-title">Bir anıyı hatırlamak neden zorlaşır?</h2><p>Nilay Dursun’la Alzheimer hastalığını ve belleğin ardındaki sinir ağlarını konuşuyoruz.</p><p><a class="academy-button academy-button-primary" href="https://forms.gle/2h8nDsfYJR6nQrSN8">Ücretsiz kayıt ol</a> <a class="academy-text-link" href="/canli/alzheimer-hastaligi-beyinde-neler-degisiyor/">Söyleşiyi incele</a></p></div>
+<img src="/images/events/nilay-alzheimer-kapak.webp" width="1200" height="800" alt="" decoding="async">
+</section>
   <div class="eres-choice-top">
     <p class="eyebrow">ERES BİYOİNFORMATİK AKADEMİ</p>
-    <h1 id="academy-hero-title">Biyolojik veriyi kendi başınıza analiz etmeyi öğrenin.</h1>
-    <p>İlk biyoinformatik analizinizden ileri araştırma yöntemlerine: gerçek veri, uygulamalı eğitim ve ihtiyacınıza uygun öğrenme rotaları.</p>
-    <nav class="eres-choice-grid" aria-label="Öğrenme biçiminizi seçin">
-      <a href="#programlar"><small>KENDİ HIZINIZDA</small><strong>Belirli bir analiz öğrenmek istiyorum</strong><span>7 bağımsız program; ihtiyacınız olan konudan başlayın.</span><b>Programları seçin →</b></a>
-      <a href="/program-paketleri/"><small>BİRLİKTE ÖĞRENME</small><strong>Birden fazla konuda ilerlemek istiyorum</strong><span>Başlangıç, veri analizi ve ileri uygulama paketleri.</span><b>Paketleri karşılaştırın →</b></a>
-      <a href="#mentorlu-program" data-event="mentored_full_access_landing_click"><small>MENTÖRLÜ FULL ACCESS</small><strong>Kendi öğrenme rotamı birlikte oluşturmak istiyorum</strong><span>7 program · 2 yıl erişim · 5 saat bire bir · canlı destek</span><b>Mentörlü programı keşfedin →</b></a>
-    </nav>
+    <h1 id="academy-hero-title">Kendi araştırmanızda biyoinformatiği kullanın.</h1>
+    <p>DNA dizisi, gen ifadesi ve tek hücre verisiyle çalışırken hangi aracın hangi soruya yanıt verdiğini öğrenin. Mentörlü programda 5 saat bire bir destek, 7 uygulamalı eğitim ve 2 yıl erişim var.</p>
+    <p><a class="academy-button academy-button-primary" href="/mentorlu-biyoinformatik/">Mentörlü programı incele</a></p>
+    <p><strong>12.500 TL · 5 kişilik kontenjan · Son kayıt 24 Aralık</strong></p>
   </div>
+  {{ partial "eres-yaklasan-calismalar.html" . }}
+
+  {{ with site.GetPage "/landing/cyber-monday-2026" }}
+  <section id="mentorlu-program" class="eres-mentor-feature" aria-labelledby="eres-mentor-feature-title">
+    <div>
+      <p class="eyebrow">MENTÖRLÜ FULL ACCESS · KİŞİYE ÖZEL ÖĞRENME ROTASI</p>
+      <h2 id="eres-mentor-feature-title">Yedi program. Kendi araştırma hedefiniz. Yanınızda bir mentör.</h2>
+      <p>Elçin Ekşi ile başlangıçta çalışma rotanızı oluşturun; eğitimler boyunca yazılı canlı destek alın ve sonunda öğrendiklerinizi birlikte değerlendirin.</p>
+      <div class="eres-mentor-steps"><div><strong>5 saat</strong><span>Bire bir mentörlük</span></div><div><strong>2 yıl</strong><span>7 programa erişim</span></div><div><strong>5 kişi</strong><span>Toplam kontenjan</span></div></div>
+      <p class="eres-mentor-detail">2 saat başlangıç + 3 saat kapanış mentörlüğü · Eğitimler boyunca WhatsApp üzerinden yazılı canlı destek</p>
+    </div>
+    <div class="eres-mentor-buy"><p class="eyebrow">TÜM PROGRAMLAR + MENTÖRLÜK</p><strong>{{ .Params.price }}</strong><p>Son kayıt: 24 Aralık</p><a class="eres-spotlight-cta" href="/mentorlu-biyoinformatik/" data-event="mentored_full_access_landing_click">Yerimi ayır →</a></div>
+  </section>
+  {{ end }}
   {{ with site.GetPage "/landing/tumorun-bagisiklik-haritasi" }}
   <section class="eres-spotlight" aria-labelledby="eres-live-title">
     <div><p class="eyebrow">{{ .Params.eyebrow }}</p>
@@ -68,18 +83,14 @@
     <img src="{{ .Params.hero_image | relURL }}" alt="Tümör mikroçevresinin şematik bilimsel illüstrasyonu" width="1200" height="850" loading="eager">
   </section>
   {{ end }}
-  {{ with site.GetPage "/landing/cyber-monday-2026" }}
-  <section id="mentorlu-program" class="eres-mentor-feature" aria-labelledby="eres-mentor-feature-title">
-    <div>
-      <p class="eyebrow">MENTÖRLÜ FULL ACCESS · KİŞİYE ÖZEL ÖĞRENME ROTASI</p>
-      <h2 id="eres-mentor-feature-title">Yedi program. Kendi araştırma hedefiniz. Yanınızda bir mentör.</h2>
-      <p>Elçin Ekşi ile başlangıçta çalışma rotanızı oluşturun; eğitimler boyunca yazılı canlı destek alın ve sonunda öğrendiklerinizi birlikte değerlendirin.</p>
-      <div class="eres-mentor-steps"><div><strong>2 yıl</strong><span>7 programa erişim</span></div><div><strong>5 saat</strong><span>Bire bir mentörlük</span></div><div><strong>5 kişi</strong><span>Toplam kontenjan</span></div></div>
-      <p class="eres-mentor-detail">2 saat başlangıç + 3 saat kapanış mentörlüğü · Eğitimler boyunca WhatsApp üzerinden yazılı canlı destek</p>
+  <section aria-labelledby="eres-mira-title" style="margin:1.5rem 0">
+    <h2 id="eres-mira-title">MİRA atölyeleri</h2>
+    <p>Nilay Dursun’la kurgusal bir laboratuvar ve üretim tesisi vakasında karar verin. Atölyeler altı kısa uygulama oturumundan oluşuyor ve öğle molası içeriyor.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem">
+      <article><img src="/images/events/mira-laboratuvarda-pcr.webp" alt="" width="1152" height="768" loading="lazy" style="width:100%;height:auto;border-radius:12px;"><h3>MİRA: Laboratuvarda</h3><p>16 Ocak 2027 · 11.00–17.00 · 2.850 TL</p><a href="/canli/mira-laboratuvarda/">Atölyeyi incele →</a></article>
+<article><img src="/images/events/mira-fabrikada-kalite-kontrol.webp" alt="" width="1152" height="768" loading="lazy" style="width:100%;height:auto;border-radius:12px;"><h3>MİRA: Fabrikada</h3><p>13 Şubat 2027 · 11.00–17.00 · 2.850 TL</p><a href="/canli/mira-fabrikada/">Atölyeyi incele →</a></article>
     </div>
-    <div class="eres-mentor-buy"><p class="eyebrow">TÜM PROGRAMLAR + MENTÖRLÜK</p><strong>{{ .Params.price }}</strong><a class="eres-spotlight-cta" href="{{ .RelPermalink }}" data-event="mentored_full_access_landing_click">Programı incele ve yerini ayır →</a></div>
   </section>
-  {{ end }}
   <section class="eres-goals" aria-labelledby="eres-goals-title">
     <h2 id="eres-goals-title">Hangi beceriye ihtiyacınız var?</h2>
     <p>Amacınıza uygun eğitime doğrudan gidin.</p>
@@ -95,12 +106,41 @@
   </section>
 </section>
 
+{{ with $courseRoadmap }}
+  <section class="academy-campus" aria-labelledby="academy-campus-title">
+    <div class="container academy-campus-inner">
+      <div class="academy-campus-copy">
+        <p class="eyebrow">GERÇEK ERES KAMPÜS</p>
+        <h2 id="academy-campus-title">Ders ortamına göz atın.</h2>
+        <p>Kayıt olduğunuzda karşılaşacağınız gerçek ERES ders ortamından bir örnek.</p>
+        <ul>
+          <li>Ders rotası</li>
+          <li>Uygulamalar ve kaynaklar</li>
+          <li>İlerlemenizi takip edebileceğiniz yapı</li>
+        </ul>
+      </div>
+      <div class="academy-campus-visuals">
+        <figure class="academy-campus-main-image">
+          <img src="{{ .RelPermalink }}" alt="ERES Kampüs içinde biyoinformatiğe giriş programının ders rotası ve çalışma ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
+          <figcaption>Gerçek ERES Kampüs ders ortamı</figcaption>
+        </figure>
+        <div class="academy-campus-thumbnails" aria-label="Ek gerçek ders ekranları">
+          {{ with $courseGeo2r }}<img src="{{ .RelPermalink }}" alt="GEO2R ve R ile inceleme akışını gösteren gerçek ders ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">{{ end }}
+          {{ with $courseBlast }}<img src="{{ .RelPermalink }}" alt="BLAST kavramlarını gösteren gerçek ders ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">{{ end }}
+        </div>
+      </div>
+    </div>
+  </section>
+{{ end }}
+
+{{ partial "testimonial.html" (dict "testimonial" $iremTestimonial "variant" "short" "heading_id" "home-testimonial-title") }}
+
 <section id="programlar" class="container academy-section academy-programs" aria-labelledby="academy-programs-title">
   <div class="academy-section-header academy-programs-header">
     <div>
       <p class="eyebrow">ÇALIŞMA PROGRAMLARI</p>
-      <h2 id="academy-programs-title">İhtiyacınıza uygun programı seçin</h2>
-      <p>İlk kez başlıyorsanız giriş programlarından; belirli bir analiz alanıyla ilgileniyorsanız doğrudan o programdan başlayabilirsiniz.</p>
+      <h2 id="academy-programs-title">Tek bir alan çalışmak isterseniz</h2>
+      <p>Yedi programı ayrı ayrı da alabilirsiniz. Öğrenci ve profesyonel fiyatlarını her programın kartında görebilirsiniz.</p>
     </div>
     <a class="academy-text-link academy-desktop-link" href="{{ "/post/" | relURL }}">Tüm programları gör <span aria-hidden="true">→</span></a>
   </div>
@@ -134,8 +174,6 @@
   </div>
 </section>
 
-{{ partial "eres-simdi-carousel.html" . }}
-
 <section id="paketler" class="container academy-section academy-packages" aria-labelledby="academy-packages-title">
   <div class="academy-section-header">
     <div>
@@ -161,35 +199,9 @@
   </div>
 </section>
 
-{{ with $courseRoadmap }}
-  <section class="academy-campus" aria-labelledby="academy-campus-title">
-    <div class="container academy-campus-inner">
-      <div class="academy-campus-copy">
-        <p class="eyebrow">GERÇEK ERES KAMPÜS</p>
-        <h2 id="academy-campus-title">Ders ortamına göz atın.</h2>
-        <p>Kayıt olduğunuzda karşılaşacağınız gerçek ERES ders ortamından bir örnek.</p>
-        <ul>
-          <li>Ders rotası</li>
-          <li>Uygulamalar ve kaynaklar</li>
-          <li>İlerlemenizi takip edebileceğiniz yapı</li>
-        </ul>
-      </div>
-      <div class="academy-campus-visuals">
-        <figure class="academy-campus-main-image">
-          <img src="{{ .RelPermalink }}" alt="ERES Kampüs içinde biyoinformatiğe giriş programının ders rotası ve çalışma ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">
-          <figcaption>Gerçek ERES Kampüs ders ortamı</figcaption>
-        </figure>
-        <div class="academy-campus-thumbnails" aria-label="Ek gerçek ders ekranları">
-          {{ with $courseGeo2r }}<img src="{{ .RelPermalink }}" alt="GEO2R ve R ile inceleme akışını gösteren gerçek ders ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">{{ end }}
-          {{ with $courseBlast }}<img src="{{ .RelPermalink }}" alt="BLAST kavramlarını gösteren gerçek ders ekranı" width="{{ .Width }}" height="{{ .Height }}" loading="lazy">{{ end }}
-        </div>
-      </div>
-    </div>
-  </section>
-{{ end }}
 
-{{ partial "testimonial.html" (dict "testimonial" $iremTestimonial "variant" "short" "heading_id" "home-testimonial-title") }}
 
+<section class="container eres-compact-support" aria-label="Kurumsal eğitim"><div><h2>Ekip için çalışma sistemi</h2><p>Biyoteknoloji, hastane ve üniversite ekipleri için araştırma hedefinize ve ekip büyüklüğünüze uygun bir eğitim planı oluşturalım.</p></div><a class="academy-button academy-button-primary" href="/work/">Kurumsal plan için yazın</a></section>
 <div class="container email-signup-placement">
   {{ partial "email-signup.html" (dict "page" . "config" $emailSignup.home "instance" "home-primary" "variant" "banner") }}
 </div>
@@ -204,7 +216,7 @@
     <p>Bir program seçin; öğrenin, uygulayın, takıldığınız yerde bize yazın.</p>
   </div>
   <div class="academy-final-actions">
-    <a class="academy-button academy-button-light" href="#programlar" data-event="homepage_final_programs_click">Programları incele</a>
+    <a class="academy-button academy-button-light" href="/mentorlu-biyoinformatik/" data-event="homepage_final_programs_click">Mentörlü programı incele</a>
     <a class="academy-button academy-button-ghost" href="{{ partial "support/whatsapp-url.html" (dict) }}" target="_blank" rel="noopener noreferrer" data-event="whatsapp_click">WhatsApp’tan sor</a>
   </div>
 </section>
