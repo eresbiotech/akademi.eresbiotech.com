@@ -8,6 +8,7 @@ slides:
     href: '/canli/tumorun-bagisiklik-haritasi/'
     status: published
   - id: mira-laboratuvarda-2027
+    image: "/images/events/mira-laboratuvarda-pcr.webp"
     eyebrow: 'MİRA ATÖLYELERİ · 16 OCAK CUMARTESİ · 11.00–17.00 TSİ'
     title: 'MİRA: Laboratuvarda'
     desc: 'Nilay Dursun’la kurgusal bir laboratuvar vakasında yöntem seçin, kontrolleri okuyun ve kendi karar notunuzu yazın. Kayıt yakında.'
@@ -17,6 +18,7 @@ slides:
     secondary_href: '/canli/mira-fabrikada/'
     status: published
   - id: mira-fabrikada-2027
+    image: "/images/events/mira-fabrikada-kalite-kontrol.webp"
     eyebrow: 'MİRA ATÖLYELERİ · 13 ŞUBAT CUMARTESİ · 11.00–17.00 TSİ'
     title: 'MİRA: Fabrikada'
     desc: 'Nilay Dursun’la kurgusal bir ilaç tesisinde ölçek büyütme, GMP ve kalite kararlarını vaka üzerinden çalışın. Kayıt yakında.'
