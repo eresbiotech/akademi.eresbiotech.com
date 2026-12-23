@@ -113,11 +113,13 @@
         <a class="intro-plan-card" href="{{ $studentURL }}" target="_blank" rel="noopener noreferrer">
           <span>Öğrenci</span>
           <strong>{{ .Params.student_price }}</strong>
+          <p style="font-size:.82rem;color:var(--muted);font-weight:400;font-style:normal;line-height:1.5;margin:0;">Kayıt hakkında: Ödeme sırasında kısa bir hesap oluşturmanız isteniyor (e-posta, şifre, adres, TCKN). İki dakika sürüyor, ödeme sonrası ders hemen açılıyor.</p>
           <small>Öğrenci olarak kaydol</small>
         </a>
         <a class="intro-plan-card intro-plan-card-professional" href="{{ $professionalURL }}" target="_blank" rel="noopener noreferrer">
           <span>Profesyonel</span>
           <strong>{{ .Params.employee_price }}</strong>
+          <p style="font-size:.82rem;color:var(--muted);font-weight:400;font-style:normal;line-height:1.5;margin:0;">Kayıt hakkında: Ödeme sırasında kısa bir hesap oluşturmanız isteniyor (e-posta, şifre, adres, TCKN). İki dakika sürüyor, ödeme sonrası ders hemen açılıyor.</p>
           <small>Profesyonel olarak kaydol</small>
         </a>
       </div>
@@ -155,8 +157,8 @@
       <h2 id="intro-final-purchase-title">Biyoinformatiğe bugün başlayın.</h2>
       <p>Biyoinformatiğe Giriş ve Büyük Veri programı için size uygun kayıt seçeneğini belirleyin.</p>
       <div class="intro-final-plan-grid">
-        <article><span>Öğrenci</span><strong>{{ .Params.student_price }}</strong><a class="pricing-button" href="{{ $studentURL }}" target="_blank" rel="noopener noreferrer">Öğrenci olarak kaydol</a></article>
-        <article><span>Profesyonel</span><strong>{{ .Params.employee_price }}</strong><a class="pricing-button pricing-button-secondary" href="{{ $professionalURL }}" target="_blank" rel="noopener noreferrer">Profesyonel olarak kaydol</a></article>
+        <article><span>Öğrenci</span><strong>{{ .Params.student_price }}</strong><p style="font-size:.82rem;color:var(--muted);font-weight:400;font-style:normal;line-height:1.5;margin:0;">Kayıt hakkında: Ödeme sırasında kısa bir hesap oluşturmanız isteniyor (e-posta, şifre, adres, TCKN). İki dakika sürüyor, ödeme sonrası ders hemen açılıyor.</p><a class="pricing-button" href="{{ $studentURL }}" target="_blank" rel="noopener noreferrer">Öğrenci olarak kaydol</a></article>
+        <article><span>Profesyonel</span><strong>{{ .Params.employee_price }}</strong><p style="font-size:.82rem;color:var(--muted);font-weight:400;font-style:normal;line-height:1.5;margin:0;">Kayıt hakkında: Ödeme sırasında kısa bir hesap oluşturmanız isteniyor (e-posta, şifre, adres, TCKN). İki dakika sürüyor, ödeme sonrası ders hemen açılıyor.</p><a class="pricing-button pricing-button-secondary" href="{{ $professionalURL }}" target="_blank" rel="noopener noreferrer">Profesyonel olarak kaydol</a></article>
       </div>
       <p class="intro-final-reassurance"><strong>Kredi kartına taksit imkanı</strong><span>Kartınıza ve bankanıza uygun taksit seçenekleri ödeme adımında görüntülenir. Satın aldığınız programa erişiminiz hesabınızda sürekli açık kalır.</span></p>
     </section>
