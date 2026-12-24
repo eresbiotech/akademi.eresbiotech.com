@@ -10,6 +10,7 @@
         <div class="ti-price"><small>ÖĞRENCİ KATILIM ÜCRETİ</small><strong>{{ .Params.price }}</strong><span>Tuğçe Ünlü ile {{ .Params.sessions }} canlı oturum · {{ .Params.capacity }} kişilik kontenjan</span></div>
         {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}
         <a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>
+        <p class="ti-payment-note">Ödeme sırasında hata alırsanız hemen <a href="https://wa.me/905313780485" target="_blank" rel="noopener noreferrer">0531 378 04 85</a> numaralı WhatsApp hattımızdan bize ulaşabilirsiniz.</p>
         {{ else }}
         <p class="ti-wait" role="status">Kayıt bağlantısı hazırlanıyor.</p>
         {{ end }}
@@ -33,7 +34,7 @@
       <div><p class="ti-kicker">EĞİTMEN</p><h2>Tuğçe Ünlü</h2><p>Hacettepe Üniversitesi Biyoloji mezunu. Koç Üniversitesi Moleküler Biyoloji ve Genetik yüksek lisansı. Deneysel biyoloji, istatistiksel analiz, modelleme ve veri görselleştirme deneyimini uygulamalı biyoinformatik eğitimlerine taşıyor.</p></div>
     </section>
     <section class="ti-bottom"><div><p class="ti-kicker">{{ .Params.eyebrow }}</p><h2>İlk tümör verisi analizini birlikte yapalım.</h2><p>Öğrenci katılım ücreti: <strong>{{ .Params.price }}</strong> · {{ .Params.sessions }} oturum · {{ .Params.capacity }} kişilik kontenjan</p></div>
-    {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}<a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a>{{ else }}<p class="ti-wait">Kayıt bağlantısı hazırlanıyor.</p>{{ end }}
+    {{ if and .Params.sales_open .Params.cta_href (not .Draft) }}<div class="ti-bottom-actions"><a class="ti-button" href="{{ .Params.cta_href | safeURL }}" rel="noopener noreferrer" target="_blank">Atölyeye kaydol →</a><p class="ti-payment-note">Ödeme sırasında hata alırsanız hemen <a href="https://wa.me/905313780485" target="_blank" rel="noopener noreferrer">0531 378 04 85</a> numaralı WhatsApp hattımızdan bize ulaşabilirsiniz.</p></div>{{ else }}<p class="ti-wait">Kayıt bağlantısı hazırlanıyor.</p>{{ end }}
     </section>
   </article>
 </main>
@@ -51,6 +52,8 @@
 .ti-body{max-width:77ch;margin:0 auto 2.5rem;color:var(--ink);font-size:1.04rem}.ti-page h2{color:var(--ink);font-size:clamp(1.4rem,2.5vw,1.9rem);line-height:1.25;margin:1.5rem 0 .6rem}.ti-body li{margin:.6rem 0}.ti-body ul{padding-left:1.4rem}.ti-body em{color:var(--muted)}
 .ti-instructor{display:grid;grid-template-columns:155px 1fr;align-items:center;gap:1.35rem;border:1px solid #dce4da;border-radius:16px;background:#f7f9f5;padding:1.2rem}.ti-instructor img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:10px}.ti-instructor h2,.ti-bottom h2{margin:.25rem 0 .5rem}.ti-instructor p{margin:.5rem 0}
 .ti-bottom{display:flex;justify-content:space-between;align-items:center;gap:1.2rem;margin:1.2rem 0;padding:1.4rem;border:1px solid #dce4da;background:var(--cream);border-radius:16px}
+.ti-colab-demo{margin:1.6rem 0;padding:1.25rem 1.4rem;background:var(--cream);border:1px solid #dedfd3;border-radius:16px}.ti-colab-demo h2{margin:.15rem 0 .6rem}.ti-colab-demo p{margin:.5rem 0}.ti-colab-demo .ti-button{background:transparent;color:var(--accent)!important;border:1px solid var(--accent)}.ti-colab-demo .ti-button:hover,.ti-colab-demo .ti-button:focus-visible{background:#e6efe3}.ti-colab-demo small{color:var(--muted);font-size:.85rem}.ti-payment-note{font-size:.86rem;line-height:1.5;color:var(--muted);margin:.25rem 0 .65rem}.ti-payment-note a{color:var(--accent);font-weight:700;text-decoration:underline;text-underline-offset:2px}.ti-bottom-actions{flex:0 1 315px;min-width:0}.ti-bottom-actions .ti-button{width:100%}
+@media(max-width:720px){.ti-bottom-actions{flex:auto}.ti-colab-demo{padding:1rem}}
 @media(max-width:720px){.ti-hero,.ti-three{grid-template-columns:1fr}.ti-bottom{align-items:stretch;flex-direction:column}.ti-instructor{grid-template-columns:90px 1fr}.ti-instructor img{align-self:start}.ti-button{width:100%}.ti-page{margin-top:.65rem}.ti-hero{padding:1rem;gap:1rem}.ti-page .ti-intro h1{font-size:clamp(1.7rem,6vw,2.25rem)}.ti-kicker,.ti-date{margin:.15rem 0 .45rem}.ti-intro .ti-price{margin:.5rem 0 .25rem;padding-top:.5rem}.ti-price strong{font-size:2.3rem}}
 </style>
 {{ end }}

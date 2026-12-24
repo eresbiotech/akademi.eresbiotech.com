@@ -36,6 +36,8 @@ Tümör, yalnızca kanser hücrelerinden oluşmaz. Onu çevreleyen bağışıkl�
 
 Gerçek araştırma verilerinden ürettiğiniz karşılaştırmalı bağışıklık profili grafikleri ve bunları tekrar çalıştırabileceğiniz Colab defteri.
 
+{{< ti-colab-demo >}}
+
 ## 450 TL öğrenci katılım ücretine neler dahil?
 
 - Tuğçe Ünlü ile üç canlı, uygulamalı çevrim içi oturum.
