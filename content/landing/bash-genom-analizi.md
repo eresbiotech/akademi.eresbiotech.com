@@ -5,14 +5,11 @@ date: "2026-10-20"
 draft: false
 type: "landing"
 layout: "single"
+archive_completed: true
 url: "/canli/bash-genom-analizi-7-8-kasim/"
-eyebrow: "14–15 KASIM · 10 SAAT · CANLI ONLINE"
-cta_text: "3.450 TL · Atölyeye Kaydol"
-cta_href: "https://kampus.eresbiotech.com/order?link=dOCwm&pricing_plan=20zAXPAwWr"
+eyebrow: "TAMAMLANDI · 14–15 KASIM · 10 SAAT · CANLI ONLINE"
 instructor: true
 price: "3.450 TL"
-secondary_cta_text: "Üçlü seri paketinde 2.350 TL avantaj"
-secondary_cta_href: "/canli/biyoinformatik-atolye-serisi-kasim-2026/"
 hero_image: "/images/bash-genom-analizi-20261109.webp"
 ---
 ## Genom verisine artık başka türlü bakacaksınız
@@ -42,11 +39,3 @@ Elinizde bir FASTA dosyası var. İçinde ne var, ne kadar büyük, başka genom
 Biyoloji, moleküler biyoloji, genetik, biyoteknoloji, tıp, veterinerlik ve diğer yaşam bilimlerinde okuyan ya da çalışan; verisiyle daha bağımsız çalışmak isteyen herkes için. Başlangıç seviyesinde Bash bilmek gerekmiyor.
 
 **Dahil olan kaynaklar:** Ders notları, komut rehberi, kontrol listesi ve yapay zekâ prompt şablonu.
-
-### Tek atölye mi, bütün seri mi?
-
-Bash atölyesi **3.450 TL**. Bash + Python + Docker serisini birlikte alırsanız toplam **8.000 TL** ödersiniz; tek tek satın almaya göre **2.350 TL avantaj** sağlarsınız.
-
-**[30 saatlik üçlü seriyi inceleyin →](/canli/biyoinformatik-atolye-serisi-kasim-2026/)**
-
-*Kredi kartına taksitli ödeme imkânı bulunur. Kesin taksit seçenekleri ödeme ekranında görüntülenir. Ücretsiz workshop katılımcılarına özel ek avantajlar, canlı etkinlik sırasında ve katılım doğrulamasının ardından duyurulacaktır.*

@@ -1,0 +1,14 @@
+{{ define "main" }}
+<div class="container live-section live-list-page mentorship-list-page">
+  <header class="mentorship-list-intro"><p class="mentor-eyebrow">ERES BİYOİNFORMATİK AKADEMİ</p><h1>{{ .Title }}</h1><div>{{ .Content }}</div></header>
+  {{ partial "eres-yaklasan-calismalar.html" . }}
+  <section aria-labelledby="gecmis-etkinlikler"><h2 id="gecmis-etkinlikler">Geçmiş etkinlikler</h2><ul>
+    <li><a href="/canli/alzheimer-hastaligi-beyinde-neler-degisiyor/">23 Aralık · Alzheimer hastalığı: Beyinde neler değişiyor?</a> · Tamamlandı</li>
+    <li><a href="/canli/bash-genom-analizi-7-8-kasim/">14–15 Kasım · Bash’le Genom Analizi</a> · Tamamlandı</li>
+    <li><a href="/canli/python-biyoinformatik-14-15-kasim/">21–22 Kasım · Python’la Biyoinformatik Analizler</a> · Tamamlandı</li>
+    <li><a href="/canli/docker-genom-analizi-21-22-kasim/">28–29 Kasım · Docker ile Tekrarlanabilir Genom Analizi</a> · Tamamlandı</li>
+    <li><a href="/canli/biyoinformatik-atolye-serisi-kasim-2026/">Kasım · Biyoinformatik Uygulama Serisi</a> · Tamamlandı</li>
+  </ul></section>
+  <p>Bire bir destek arıyorsanız <a href="/mentorlu-biyoinformatik/">Mentörlü Biyoinformatik Programı’nı inceleyin.</a></p>
+</div>
+{{ end }}

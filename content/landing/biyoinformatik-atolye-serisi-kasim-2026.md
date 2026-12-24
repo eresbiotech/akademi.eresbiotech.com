@@ -5,14 +5,11 @@ date: "2026-10-20"
 draft: false
 type: "landing"
 layout: "single"
+archive_completed: true
 url: "/canli/biyoinformatik-atolye-serisi-kasim-2026/"
-eyebrow: "14–29 KASIM · ÜÇ HAFTA SONU · 30 SAAT"
-cta_text: "8.000 TL · Üçlü Seriye Kaydol"
-cta_href: "https://kampus.eresbiotech.com/order?link=oLUXE&pricing_plan=QyBbw629GD"
+eyebrow: "TAMAMLANDI · 14–29 KASIM · ÜÇ HAFTA SONU · 30 SAAT"
 instructor: true
 price: "8.000 TL"
-price_before: "10.350 TL"
-price_saving: "2.350 TL avantaj · Üç eğitim için tek checkout"
 hero_image: "/images/biyoinformatik-uygulama-serisi-20261109.webp"
 ---
 ## Üç farklı araç. Birbirini tamamlayan 30 saatlik araştırma pratiği.
@@ -30,15 +27,3 @@ Biopython, dizi verileri, motif gibi araştırma soruları ve küçük analiz ak
 ### 28–29 Kasım: Docker ile Tekrarlanabilir Genom Analizi — 10 saat
 
 Biyoinformatik araçlarını tanımlı analiz ortamlarında çalıştırmak ve sonuçların yeniden üretilebilirliğini güçlendirmek. **[Docker içeriği](/canli/docker-genom-analizi-21-22-kasim/)**
-
-## Birlikte almanın avantajı
-
-Üç atölyenin tek tek fiyatları toplamı **10.350 TL**. Üçlü paket **8.000 TL**: **2.350 TL avantaj** ve üç atölye için tek satın alma işlemi.
-
-Bunun ötesinde tek program gibi düşünmek de değerli: **Bash ile veriyi düzenle, Python ile işle ve incele, Docker ile çalıştığın ortamı yeniden kur.** Araçlar arasındaki bağlantıyı haftalar boyunca görebilirsin.
-
-**Kredi kartına taksitli ödeme imkânı vardır.** Taksit seçenekleri ve koşulları checkout sırasında belirlenir.
-
-### Workshop katılımcılarına özel
-
-28 Ekim ve 3 Kasım ücretsiz workshop'larında katılımını doğrulayanlara özel avantajlar, etkinlik sırasında ve sonrasında ayrıca paylaşılacak. **Genel satış fiyatı 8.000 TL'dir.**

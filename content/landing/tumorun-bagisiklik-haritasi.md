@@ -32,6 +32,10 @@ Tümör, yalnızca kanser hücrelerinden oluşmaz. Onu çevreleyen bağışıkl�
 - **Yorumlayacağız:** Skorların biyolojik anlamını, karşılaştırmaların sınırlarını ve tümör mikroçevresiyle ilişkisini tartışacağız.
 - **Bonus uygulama:** Kaplan–Meier eğrileriyle sağkalım verilerinin araştırma bağlamında nasıl incelenebileceğine bakacağız.
 
+## Bu atölyeden neyle çıkacaksınız?
+
+Gerçek araştırma verilerinden ürettiğiniz karşılaştırmalı bağışıklık profili grafikleri ve bunları tekrar çalıştırabileceğiniz Colab defteri.
+
 ## 450 TL öğrenci katılım ücretine neler dahil?
 
 - Tuğçe Ünlü ile üç canlı, uygulamalı çevrim içi oturum.

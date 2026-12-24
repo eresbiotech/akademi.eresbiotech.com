@@ -6,6 +6,7 @@
       {{ with .Params.eyebrow }}<p class="eres-landing__eyebrow">{{ . }}</p>{{ end }}
       <h1>{{ .Title }}</h1>
       <p class="eres-landing__description">{{ .Description }}</p>
+      {{ if .Params.archive_completed }}<p role="status"><strong>Bu atölye tamamlandı. Kayıt kapalı.</strong> <a href="/canli/">Güncel canlı etkinlikleri incele</a></p>{{ else }}
       {{ with .Params.price }}
       <div class="eres-landing__price">
         {{ with $.Params.price_before }}<p class="eres-landing__old">Tek tek toplam <s>{{ . }}</s></p>{{ end }}
@@ -34,6 +35,7 @@
       {{ with .Params.cta_href }}<a class="eres-landing__button" href="{{ . | safeURL }}" {{ if hasPrefix . "https://" }}target="_blank" rel="noopener noreferrer"{{ end }}>{{ $.Params.cta_text }} →</a>{{ end }}
       {{ end }}
       {{ with .Params.secondary_cta_href }}<p class="eres-landing__secondary"><a href="{{ . | safeURL }}">{{ $.Params.secondary_cta_text }}</a></p>{{ end }}
+      {{ end }}
     </header>
     {{ if .Params.instructor }}
     <section class="eres-landing__instructor" aria-label="Eğitmenimiz">
@@ -48,7 +50,7 @@
     </section>
     {{ end }}
     <div class="eres-landing__body">{{ .Content }}</div>
-    {{ if .Params.price }}
+    {{ if and .Params.price (not .Params.archive_completed) }}
     <section class="eres-landing__bottom">
       <h2>Katılmaya hazır mısınız?</h2>
       <p>{{ .Params.price }} · Canlı uygulamalı atölye{{ if .Params.instructor }} · Eğitmen Tuğçe Ünlü{{ end }}</p>

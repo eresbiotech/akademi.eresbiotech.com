@@ -1,21 +1,13 @@
 slides:
-  - id: nilay-alzheimer-20261223
-    image: "/images/events/nilay-alzheimer-kapak.webp"
-    eyebrow: 'ÜCRETSİZ CANLI SÖYLEŞİ · 23 ARALIK ÇARŞAMBA · 20.00 TSİ'
-    title: 'Alzheimer hastalığı: Beyinde neler değişiyor?'
-    desc: 'Bir anıyı hatırlamak neden zorlaşır? Nilay Dursun’la belleğin ardındaki sinir ağlarını ve Alzheimer araştırmalarını konuşuyoruz. Ön bilgi gerekmiyor.'
-    cta: 'Etkinliği incele'
-    href: '/canli/alzheimer-hastaligi-beyinde-neler-degisiyor/'
-    secondary_cta: 'Ücretsiz kayıt ol'
-    secondary_href: 'https://forms.gle/2h8nDsfYJR6nQrSN8'
-    status: published
   - id: tumor-immunogenomigi-20270107
     image: "/images/events/tumor-immunogenomigi-20261217.svg"
     eyebrow: '2. GRUP · 7 OCAK 2027 PERŞEMBE · 19.30 TSİ'
     title: 'Tümörün Bağışıklık Haritası'
     desc: 'Tuğçe Ünlü ile gerçek TCGA verileri üzerinden meme ve akciğer kanserlerinin bağışıklık profillerini Google Colab’da karşılaştırın. Öğrenci katılım ücreti: 450 TL. Kontenjan: 25 kişi. Veri seti, bilimsel kaynaklar ve Colab defteri dahil.'
-    cta: 'Atölyeyi incele'
-    href: '/canli/tumorun-bagisiklik-haritasi/'
+    cta: 'Atölyeye kaydol'
+    href: 'https://iyzi.link/AK9YSA'
+    secondary_cta: 'Atölyeyi incele'
+    secondary_href: '/canli/tumorun-bagisiklik-haritasi/'
     status: published
   - id: mira-laboratuvarda-2027
     image: "/images/events/mira-laboratuvarda-pcr.webp"
@@ -36,14 +28,6 @@ slides:
     href: '/canli/mira-fabrikada/'
     secondary_cta: 'MİRA: Laboratuvarda'
     secondary_href: '/canli/mira-laboratuvarda/'
-    status: published
-  - id: kariyer-defne-20261216
-    image: "/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg"
-    eyebrow: '16 ARALIK · 20.00 · ÜCRETSİZ CANLI SOHBET'
-    title: 'Biyomühendislikten Hesaplamalı Biyolojiye: Türkiye’den Prag’a'
-    desc: 'Defne Çığ Kabakcıoğlu ile yurt dışında doktora, bilimsel kariyer, tek hücre ve uzamsal transkriptomik üzerine ERES Kariyer Sohbetleri. 16 Aralık Çarşamba, 20.00–21.00 (TSİ). Canlı katılımcılara katılım belgesi verilecektir.'
-    cta: 'Etkinliği incele ve ücretsiz kaydol'
-    href: '/reference/kariyer-sohbetleri-defne-cig-kabakcioglu/'
     status: published
   - id: bash-nov26
     image: "/images/bash-genom-analizi-20261109.webp"

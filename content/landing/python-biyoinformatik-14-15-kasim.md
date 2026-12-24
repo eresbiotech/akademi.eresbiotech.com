@@ -5,14 +5,11 @@ date: "2026-10-20"
 draft: false
 type: "landing"
 layout: "single"
+archive_completed: true
 url: "/canli/python-biyoinformatik-14-15-kasim/"
-eyebrow: "21–22 KASIM · 10 SAAT · CANLI ONLINE"
-cta_text: "3.450 TL · Atölyeye Kaydol"
-cta_href: "https://kampus.eresbiotech.com/order?link=sN7ht&pricing_plan=nLWRakAvGa"
+eyebrow: "TAMAMLANDI · 21–22 KASIM · 10 SAAT · CANLI ONLINE"
 instructor: true
 price: "3.450 TL"
-secondary_cta_text: "Üçlü seri paketinde 2.350 TL avantaj"
-secondary_cta_href: "/canli/biyoinformatik-atolye-serisi-kasim-2026/"
 hero_image: "/images/python-biyoinformatik-20261109.webp"
 ---
 ## Biyolojik soruyu Python ile analiz edilebilir hale getirin
@@ -33,7 +30,3 @@ Python'ı sırf sözdizimi öğrenmek için değil, **gerçek biyolojik verilerd
 ### Kimler için?
 
 Yaşam bilimlerinden gelen, Python'ı araştırma amaçlı kullanmak isteyen başlangıç veya temel seviyedeki katılımcılar için. Önceden ileri düzey programlama bilmek gerekmiyor.
-
-**Tek atölye:** 3.450 TL. **[Bash + Python + Docker üçlü seri: 8.000 TL](/canli/biyoinformatik-atolye-serisi-kasim-2026/)** — birlikte alımda 2.350 TL avantaj.
-
-*Kredi kartına taksitli ödeme seçenekleri ödeme adımında görüntülenir.*

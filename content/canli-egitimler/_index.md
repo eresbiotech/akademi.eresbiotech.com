@@ -1,6 +1,6 @@
 ---
-title: "Canlı Çalışmalar"
-seo_title: "Canlı Çalışmalar ve Bire Bir Mentörlük | ERES Biyoinformatik"
+title: "Canlı Etkinlikler"
+seo_title: "Canlı Etkinlikler ve Bire Bir Mentörlük | ERES Biyoinformatik"
 description: "ERES Biyoinformatik bire bir mentörlü dönemlerini ve canlı vaka çalışmalarını inceleyin."
 ---
 
