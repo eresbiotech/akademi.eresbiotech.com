@@ -1,0 +1,112 @@
+[
+  {
+    "day": "23",
+    "month": "ARA",
+    "year": "2026",
+    "category": "Bilimsel söyleşi",
+    "title": "Alzheimer hastalığı: Beyinde neler değişiyor?",
+    "speaker": "Nilay Dursun",
+    "summary": "Bellek, sinir ağları ve Alzheimer araştırmalarında gelecek projeksiyonları.",
+    "href": "/canli/alzheimer-hastaligi-beyinde-neler-degisiyor/",
+    "image": "/images/events/nilay-alzheimer-kapak.webp"
+  },
+  {
+    "day": "17",
+    "month": "ARA",
+    "year": "2026",
+    "category": "Uygulamalı atölye",
+    "title": "Tümörün Bağışıklık Haritası · 1. grup",
+    "speaker": "Tuğçe Ünlü",
+    "summary": "Gerçek TCGA verileriyle tümör mikroçevresinin bağışıklık profillerini karşılaştırdık.",
+    "href": "",
+    "image": "/images/events/tumor-immunogenomigi-20261217.svg"
+  },
+  {
+    "day": "16",
+    "month": "ARA",
+    "year": "2026",
+    "category": "Kariyer Sohbetleri",
+    "title": "Biyomühendislikten Hesaplamalı Biyolojiye: Türkiye’den Prag’a",
+    "speaker": "Defne Çığ Kabakcıoğlu",
+    "summary": "Yurt dışında doktora, tek hücre ve uzamsal transkriptomik araştırmaları.",
+    "href": "/reference/kariyer-sohbetleri-defne-cig-kabakcioglu/",
+    "image": "/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg"
+  },
+  {
+    "day": "12",
+    "month": "ARA",
+    "year": "2026",
+    "category": "Uygulamalı atölye",
+    "title": "Docker ile Tekrarlanabilir Genom Analizi",
+    "speaker": "Tuğçe Ünlü",
+    "summary": "Analiz ortamları, konteynerler ve tekrarlanabilir iş akışları.",
+    "href": "/canli/docker-genom-analizi-21-22-kasim/",
+    "image": ""
+  },
+  {
+    "day": "28–29",
+    "month": "KAS",
+    "year": "2026",
+    "category": "Uygulamalı atölye",
+    "title": "Python’la Biyoinformatik Analizler",
+    "speaker": "Tuğçe Ünlü",
+    "summary": "Biyolojik dizileri Python ile okuma ve analiz akışları kurma.",
+    "href": "/canli/python-biyoinformatik-14-15-kasim/",
+    "image": ""
+  },
+  {
+    "day": "28",
+    "month": "KAS",
+    "year": "2026",
+    "category": "İş birliği · MEDLink",
+    "title": "Yaşam Bilimlerinin Yeni Mikroskobu",
+    "speaker": "ERES × MEDLink",
+    "summary": "MİRA ile biyoinformatiğin yaşam bilimlerindeki rolünü keşfettik.",
+    "href": "",
+    "image": ""
+  },
+  {
+    "day": "14–15",
+    "month": "KAS",
+    "year": "2026",
+    "category": "Uygulamalı atölye",
+    "title": "Bash’le Genom Analizi",
+    "speaker": "Tuğçe Ünlü",
+    "summary": "Terminalden genom verisini tanıma, karşılaştırma ve küçük iş akışları.",
+    "href": "/canli/bash-genom-analizi-7-8-kasim/",
+    "image": "/images/bash-genom-analizi-20261109.webp"
+  },
+  {
+    "day": "09",
+    "month": "KAS",
+    "year": "2026",
+    "category": "Kariyer Sohbetleri",
+    "title": "Moleküler Biyolojiden Biyoinformatiğe: Bir Kariyer Nasıl İnşa Edilir?",
+    "speaker": "Sevim Kuçak",
+    "summary": "Genomik veri analizi, akademiden sektöre geçiş ve kariyer becerileri.",
+    "href": "/reference/molekuler-biyolojiden-biyoinformatige-kariyer/",
+    "image": ""
+  },
+  {
+    "day": "03",
+    "month": "KAS",
+    "year": "2026",
+    "category": "Öğrenci topluluğu buluşması",
+    "title": "MİRA’yla bir proteinin izinde: Biyoinformatiğe İlk Adım",
+    "speaker": "ERES × Bursa Teknik Üniversitesi Biyoteknoloji ve İnovasyon Topluluğu",
+    "summary": "Açık veri kaynakları, proteinler ve biyolojik diziler.",
+    "href": "/canli/3-kasim-ogrenci-protein-workshop/",
+    "image": "/images/03-kasim-nobel-protein.webp"
+  },
+  {
+    "day": "28",
+    "month": "EKİ",
+    "year": "2026",
+    "category": "Bilimsel keşif",
+    "title": "MİRA’yla Channelrhodopsin’in Peşinde",
+    "speaker": "Tuğçe Ünlü",
+    "summary": "Biyolojik bir soruya Bash, Python ve Docker ile üç farklı açıdan bakış.",
+    "href": "/canli/28-ekim-mira-channelrhodopsin/",
+    "image": "/images/28-ekim-mira-channelrhodopsin.webp"
+  }
+]

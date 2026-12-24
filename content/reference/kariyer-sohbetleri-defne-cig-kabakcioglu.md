@@ -15,15 +15,14 @@
     "Tek Hücre Transkriptomiği",
     "Uzamsal Transkriptomik"
   ],
-  "author": "ERES Biyoinformatik Akademi",
-  "event_registration_url": "https://forms.gle/LfjWh65Yqppc64Sj8"
+  "author": "ERES Biyoinformatik Akademi"
 }
 
-**[Ücretsiz kayıt olmak için tıklayın →](https://forms.gle/LfjWh65Yqppc64Sj8)**
+**Bu söyleşi 16 Aralık 2026’da tamamlandı. Kayıt kapalı.**
 
 **Canlı katılımcılara katılım belgesi verilecektir.**
 
-[![ERES Kariyer Sohbetleri: Defne Çığ Kabakcıoğlu — 16 Aralık 2026, 20.00–21.00, ücretsiz çevrim içi etkinlik](/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg)](https://forms.gle/LfjWh65Yqppc64Sj8)
+![ERES Kariyer Sohbetleri: Defne Çığ Kabakcıoğlu — 16 Aralık 2026, 20.00–21.00, ücretsiz çevrim içi etkinlik](/images/events/defne-kariyer-sohbetleri-20261216-yatay.svg)
 
 Bir bilimsel kariyer nasıl inşa edilir? Üniversite yıllarında başlayan bir merak, nasıl uluslararası bir araştırma laboratuvarına uzanan yolculuğa dönüşür?
 
@@ -70,10 +69,8 @@ Kendi akademik yolculuğunuzu şekillendiriyorsanız, yurt dışında araştırm
 
 Biyoinformatik bilgisine sahip olmanız gerekmiyor. Yaşam bilimlerine ve bilimsel kariyer yolculuklarına ilgi duymanız yeterli.
 
-## ERES Kariyer Sohbetleri’nde yerinizi alın!
+## Bir sonraki buluşmayı kaçırmayın
 
-Etkinliğe ücretsiz katılmak ve konuğumuza sorularınızı iletmek için kayıt formunu doldurabilirsiniz. Katılım bağlantısı kayıt yaptıranlara e-posta yoluyla iletilecektir.
-
-**[Ücretsiz kayıt formu →](https://forms.gle/LfjWh65Yqppc64Sj8)**
+[Güncel canlı etkinlikleri ve Kariyer Sohbetleri’ni takip edin.](/canli/)
 
 ERES Biyoinformatik Akademi

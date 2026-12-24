@@ -5,10 +5,9 @@ date: "2026-10-20"
 draft: false
 type: "landing"
 layout: "single"
+archive_completed: true
 url: "/canli/28-ekim-mira-channelrhodopsin/"
-eyebrow: "28 EKİM · 20.00 · ÜCRETSİZ CANLI WORKSHOP"
-cta_text: "Ücretsiz Kayıt Ol"
-cta_href: "https://forms.gle/JVDoreyJKq2nkD1x9"
+eyebrow: "TAMAMLANDI · 28 EKİM · 20.00 · ÜCRETSİZ CANLI WORKSHOP"
 instructor: true
 hero_image: "/images/28-ekim-mira-channelrhodopsin.webp"
 ---
@@ -26,6 +25,6 @@ hero_image: "/images/28-ekim-mira-channelrhodopsin.webp"
 
 Bash, Python ve Docker'ı önceden bilmeniz gerekmiyor. Bu etkinlik uzun bir kodlama dersi değil; üç aracın aynı biyolojik soruda nasıl bir araya geldiğine bakacağız.
 
-**[28 Ekim Ücretsiz Workshop Kayıt Formu](https://forms.gle/JVDoreyJKq2nkD1x9)**
+**Bu etkinlik tamamlandı. Kayıt kapalı.**
 
-*Bu bağlantı etkinlik **ön kaydı** içindir. Katılım sertifikası için canlı yayın sırasında ayrıca paylaşacağımız yoklama formu ve katılım doğrulaması gerekecek. Katılımı doğrulananlara yönelik özel avantajlar etkinlik sonrasında uygun ileti tercihleri doğrultusunda paylaşılacaktır.*
+[Güncel canlı etkinlikleri inceleyin.](/canli/)

@@ -5,10 +5,9 @@ date: "2026-10-20"
 draft: false
 type: "landing"
 layout: "single"
+archive_completed: true
 url: "/canli/3-kasim-ogrenci-protein-workshop/"
-eyebrow: "3 KASIM · 20.00 · ÜCRETSİZ ÖĞRENCİ TOPLULUKLARI BULUŞMASI"
-cta_text: "Ücretsiz Kayıt Ol"
-cta_href: "https://forms.gle/cwJ7bCkdB139vKtw6"
+eyebrow: "TAMAMLANDI · 3 KASIM · 20.00 · ÜCRETSİZ ÖĞRENCİ TOPLULUKLARI BULUŞMASI"
 instructor: true
 hero_image: "/images/03-kasim-nobel-protein.webp"
 ---
@@ -27,6 +26,6 @@ hero_image: "/images/03-kasim-nobel-protein.webp"
 
 **Kimler katılabilir?** Başta yaşam bilimleri öğrenci toplulukları olmak üzere araştırmaya meraklı öğrenciler, mezunlar ve araştırmacılar. Önceden kodlama deneyimi gerekmiyor.
 
-**[3 Kasım Ücretsiz Workshop Kayıt Formu](https://forms.gle/cwJ7bCkdB139vKtw6)**
+**Bu etkinlik tamamlandı. Kayıt kapalı.**
 
-*Bu form **ön kayıt** içindir; sertifika ve katılımcı indirimini almak için etkinlik sırasında açılacak ayrı yoklamayla katılımın doğrulanması gerekir. Katılımcı indirimine ilişkin kampanya iletisi, uygun ileti izni bulunanlara gönderilecektir.*
+[Güncel canlı etkinlikleri inceleyin.](/canli/)

@@ -14,7 +14,7 @@ seo_title = "Moleküler Biyolojiden Biyoinformatiğe | ERES Kariyer Sohbetleri"
 event_date_label = "9 Kasım 2026, Pazartesi"
 event_time_label = "20.00 (Türkiye saati)"
 event_place_label = "Çevrim içi · Ücretsiz"
-registration_url = "https://forms.gle/fyv3xTphQzjD5bmi6"
+archive_completed = true
 categories = ["kariyer-sohbetleri"]
 tags = ["biyoinformatik", "kariyer", "genomik", "ngs"]
 +++
@@ -60,21 +60,15 @@ Bu buluşmada akademik geçmişi, tamamladığı uygulamalı programlar ve sekt�
 
 [Sevim Kuçak'ın LinkedIn profili](https://tr.linkedin.com/in/sevim-ku%C3%A7ak-a56951112)
 
-## Katılımcılara özel: 750 TL indirim
-
-Canlı etkinliğe katılan ve etkinlik sonunda paylaşacağımız **katılım doğrulama formunu dolduran katılımcılar**, ERES Akademi'nin **Bash ile Genom Analizi** programında kullanabilecekleri **750 TL indirim kuponu** kazanacak.
-
-İndirim kodu, katılım doğrulamasının ardından e-posta yoluyla iletilecek.
-
-**Önemli:** Yalnızca ön kayıt yaptırmak indirim hakkı kazandırmaz. Etkinlik sonunda paylaşılacak ayrı katılım formunun tamamlanması gerekmektedir.
-
 ## Kimler katılabilir?
 
 Etkinlik, moleküler biyoloji ve genetik, biyoloji, biyoteknoloji, tıp ve diğer yaşam bilimleri alanlarındaki öğrencilere, araştırmacılara ve çalışanlara açıktır.
 
 Katılım ücretsizdir. Kayıt formunu tamamlayanlara buluşma bilgileri e-posta yoluyla paylaşılacaktır.
 
-**[Ücretsiz kayıt formunu aç](https://forms.gle/fyv3xTphQzjD5bmi6)**
+**Bu söyleşi tamamlandı. Kayıt kapalı.**
+
+[Güncel canlı etkinlikleri inceleyin.](/canli/)
 
 ---
 

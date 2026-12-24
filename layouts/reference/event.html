@@ -21,31 +21,26 @@
         </div>
         <p><strong>{{ .Params.event_place_label }}</strong></p>
 
-        <p>
-          <a class="hero-action"
-             href="{{ .Params.registration_url }}"
-             target="_blank"
-             rel="noopener noreferrer">
-            Ücretsiz kayıt ol
-          </a>
-        </p>
+        {{ if .Params.archive_completed }}<p><strong>Bu söyleşi tamamlandı. Kayıt kapalı.</strong></p>{{ else }}
+        <p><a class="hero-action" href="{{ .Params.registration_url }}" target="_blank" rel="noopener noreferrer">Ücretsiz kayıt ol</a></p>
+        {{ end }}
       </header>
 
       <div class="reference-body prose">
         {{ .Content }}
       </div>
 
-      <section class="reference-capability">
+      {{ if .Params.archive_completed }}<section class="reference-capability"><p class="eyebrow">Yeni buluşmalar</p><h2>Bir sonraki söyleşiyi kaçırmayın.</h2><a class="hero-action" href="/canli/">Canlı etkinlikleri incele</a></section>{{ else }}      <section class="reference-capability">
         <p class="eyebrow">ETKİNLİĞE KATILIN</p>
         <h2>Kariyer yolculuğuna yakından bakın.</h2>
         <p>Katılım ücretsizdir. Kayıt bağlantısı üzerinden yerinizi ayırabilirsiniz.</p>
-        <a class="hero-action"
+        {{ if .Params.archive_completed }}<p>Etkinlik tamamlandı.</p>{{ else }}        <a class="hero-action"
            href="{{ .Params.registration_url }}"
            target="_blank"
            rel="noopener noreferrer">
           Ücretsiz kayıt formu
-        </a>
-      </section>
+        </a>{{ end }}
+      </section>{{ end }}
     </div>
 
     <aside class="reference-rail" aria-label="Etkinlik bilgileri">
@@ -57,20 +52,20 @@
         <p><strong>Tarih:</strong> {{ .Params.event_date_label }}</p>
         <p><strong>Saat:</strong> {{ .Params.event_time_label }}</p>
         <p><strong>Katılım:</strong> Ücretsiz, çevrim içi</p>
-        <a class="hero-action"
+        {{ if .Params.archive_completed }}<p>Etkinlik tamamlandı.</p>{{ else }}        <a class="hero-action"
            href="{{ .Params.registration_url }}"
            target="_blank"
            rel="noopener noreferrer">
           Kayıt ol
-        </a>
+        </a>{{ end }}
       </section>
 
-      <section class="reference-product-card">
+      {{ if not .Params.archive_completed }}      <section class="reference-product-card">
         <p class="eyebrow">KATILIMCI AVANTAJI</p>
         <h2>750 TL indirim</h2>
         <p>Bash ile Genom Analizi programına özel.</p>
         <p>Kupon, canlı etkinlik sonunda katılımını doğrulayanlara iletilir.</p>
-      </section>
+      </section>{{ end }}
     </aside>
   </div>
 </article>
