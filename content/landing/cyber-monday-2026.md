@@ -1,9 +1,9 @@
 ---
 title: "Mentörlü Biyoinformatik Full Access | 7 Program + 5 Saat"
 seo_title: "7 Biyoinformatik Programı + 5 Saat Mentörlük ve Canlı Destek | ERES"
-description: "Yedi asenkron biyoinformatik programı, 5 saat bire bir mentörlük ve planlanan canlı ders desteği. Full Access: 12.500 TL."
+description: "Yedi asenkron biyoinformatik programı, 5 saat bire bir mentörlük ve canlı ders desteği. Bu dönem kontenjan doldu. Yeni dönem 15.000 TL; kayıt 5 Ocak'ta açılıyor."
 og_title: "Biyoinformatikte kendi yolunu çiz. Tek başına değil. | ERES"
-og_description: "7 asenkron program, 5 saat bire bir mentörlük ve canlı ders desteği. 12.500 TL; kayıt sonrası kişiye özel başlangıç."
+og_description: "7 asenkron program, 5 saat bire bir mentörlük ve canlı ders desteği. Bu dönem kontenjan doldu. Yeni dönem 15.000 TL; kayıt 5 Ocak'ta açılıyor."
 date: 2026-11-26
 draft: false
 type: "landing"
@@ -12,9 +12,8 @@ url: "/mentorlu-biyoinformatik/"
 aliases:
   - "/cyber-monday-2026/"
   - "/mentorlu-biyoinformatik-cyber-monday-2026/"
-checkout_url: "https://kampus.eresbiotech.com/order?link=7niLo&pricing_plan=nKGvQ8KaBb"
 campaign_image: ""
-price: "12.500 TL"
+price: "15.000 TL"
 mentorship_capacity: 5
 programs:
   - title: "Biyoinformatiğe Giriş ve Büyük Veri"
@@ -96,6 +95,6 @@ faqs:
     answer: "Programı tamamladığınızda katılım belgesi ve yetkinlik dokümanı veriyoruz. Bu belgeler diploma, resmî mesleki yeterlilik veya kamu kurumu onayı niteliğinde değildir."
   - question: "Kredi kartına taksit seçenekleri nasıl belirlenir?"
     answer: "Taksit seçenekleri kartınıza, bankanıza ve ödeme sağlayıcısının koşullarına göre değişebilir. Ödeme işlemini onaylamadan önce uygun seçenekleri, varsa vade farkını ve toplam tutarı kontrol edin. Belirli bir taksit sayısı taahhüt edilmez."
-  - question: "Ödeme ekranında ne yapacağım?"
-    answer: "Ödeme Payhip üzerinden alınır. Hesabınız varsa Log in ile giriş yapın; yoksa e-posta ve şifreyle hesap oluşturun. Ad-soyad, ülke olarak Türkiye, adres ve istenirse TCKN bilgilerini ödeme ekranında girin. Toplam 12.500 TL tutarını kontrol edip Complete order ile işlemi tamamlayın. Kart bilgilerinizi ERES Akademi satış sitesine veya WhatsApp üzerinden göndermeyin."
+  - question: "Yeni dönem kaydı nasıl yapılacak?"
+    answer: "Kayıt 5 Ocak Salı saat 10:00'da açılacak. Şimdilik WhatsApp üzerinden haber listesine katılabilirsiniz. Listeye yazılanlara kayıt açılmadan bir gün önce bilgi veriyoruz; listeye katılmak kesin kayıt veya kontenjan garantisi değildir."
 ---

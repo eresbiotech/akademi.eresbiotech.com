@@ -49,10 +49,8 @@ packages:
 all_programs:
   title: "7 Programa Birlikte Erişim"
   eyebrow: "EN KAPSAMLI SEÇENEK"
-  discount_label: "%50 İNDİRİM"
-  price: "12.500 TL"
+  price: "15.000 TL"
   scope: "7 asenkron biyoinformatik çalışma programının tamamı"
-  checkout_url: "https://kampus.eresbiotech.com/order?link=nxKgr&pricing_plan=yZGjlw1qzN"
   programs:
     - "Biyoinformatiğe Giriş ve Büyük Veri"
     - "Temel Biyoinformatik Araçlar ve Veritabanları"
