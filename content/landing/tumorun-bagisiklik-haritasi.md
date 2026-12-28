@@ -1,6 +1,6 @@
 ---
 title: "Tümörün Bağışıklık Haritası"
-description: "İkinci grup 7 Ocak 2027 Perşembe saat 19.30’da başlıyor. Kodlama deneyimi gerekmeden gerçek TCGA meme ve akciğer kanseri verilerini Tuğçe Ünlü ile Google Colab’da adım adım analiz edin."
+description: "İkinci grup 7 Ocak 2027 Perşembe saat 19.30’da başlıyor; üç canlı oturum aynı akşam peş peşe gerçekleşiyor. Kodlama deneyimi gerekmeden gerçek TCGA meme ve akciğer kanseri verilerini Tuğçe Ünlü ile Google Colab’da adım adım analiz edin."
 hero_headline: "Gerçek tümör verilerini birlikte analiz ediyoruz."
 hero_reassurance: "Kodlama bilmene gerek yok. Adım adım beraber yapacağız."
 date: "2026-12-15"
@@ -8,7 +8,7 @@ draft: false
 type: "landing"
 layout: "tumor-immunogenomigi"
 url: "/canli/tumorun-bagisiklik-haritasi/"
-eyebrow: "2. GRUP · 7 OCAK 2027 PERŞEMBE · 19.30 TSİ"
+eyebrow: "2. GRUP · 7 OCAK 2027 PERŞEMBE · 19.30 TSİ · AYNI AKŞAM 3 OTURUM"
 sessions: 3
 capacity: 25
 price: "450 TL"
@@ -51,6 +51,6 @@ Biyoloji, moleküler biyoloji ve genetik, biyomühendislik, tıp, eczacılık ve
 
 ## Nasıl katılacağım?
 
-İkinci grup 7 Ocak 2027 Perşembe, saat 19.30’da (Türkiye saati) başlıyor. Atölye üç canlı, çevrim içi oturumdan oluşur. Katılımcı kontenjanı 25 kişi ile sınırlıdır. Google Colab üzerinden çalışacağımız için bir bilgisayar, internet bağlantısı ve Google hesabı kullanmanızı öneririz. Etkinlik bağlantısı ve uygulama materyallerine ilişkin bilgiler kayıt sonrasında iletilecektir.
+İkinci grup 7 Ocak 2027 Perşembe, saat 19.30’da (Türkiye saati) başlıyor. Üç canlı, çevrim içi oturumun tamamı 7 Ocak akşamı peş peşe gerçekleşecektir. Katılımcı kontenjanı 25 kişi ile sınırlıdır. Google Colab üzerinden çalışacağımız için bir bilgisayar, internet bağlantısı ve Google hesabı kullanmanızı öneririz. Etkinlik bağlantısı ve uygulama materyallerine ilişkin bilgiler kayıt sonrasında iletilecektir.
 
 *Bu eğitim araştırma ve öğrenme amaçlıdır. Analizler bireysel hastalar için tanı, prognoz veya tedavi önerisi oluşturmaz.*
