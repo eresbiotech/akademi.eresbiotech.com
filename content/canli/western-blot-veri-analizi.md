@@ -18,10 +18,9 @@ Bir proteinin düzeyinde gerçekten değişiklik var mı? Genin silindiğini gö
 
 **Normal kayıt ücreti: 2.100 TL (iki oturum için).**
 
-<div id="western-yilbasi" hidden style="background:#fff2e9;border:1px solid #b62a3c;padding:1rem;border-radius:12px;margin:1rem 0"><strong style="color:#a3192e">🎁 Yılbaşı hediyesi · 1.500 TL</strong><p>31 Aralık 2026 saat 23.59’a kadar 600 TL avantaj. <a href="/yilbasi/" style="font-weight:800;color:#a3192e">Yılbaşı hediyesini aç →</a></p></div>
-<script>(function(){var e=document.getElementById("western-yilbasi");function update(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()),v={};p.forEach(function(x){v[x.type]=x.value});var d=v.year+"-"+v.month+"-"+v.day;e.hidden=d<"2026-12-29"||d>"2026-12-31"}update();setInterval(update,60000)})();</script>
+<div data-ny-banner hidden style="background:#fff2e9;border:1px solid #b62a3c;padding:1rem;border-radius:12px;margin:1rem 0"><strong style="color:#a3192e">🎄 Yılbaşına özel kayıt · 1.500 TL</strong><p>31 Aralık 2026 saat 23.59’a kadar 600 TL avantaj. <a href="/yilbasi/" style="font-weight:800;color:#a3192e">Yeni yıl takvimini incele →</a></p></div>
 
-<a class="btn btn-primary" href="https://iyzi.link/AK-shA" style="display:inline-flex;min-height:44px;align-items:center">Normal kayıt · 2.100 TL</a>
+<a class="btn btn-primary" href="/yilbasi/" data-ny-payment data-ny-normal-url="https://iyzi.link/AK-shA" data-ny-promo-url="https://iyzi.link/AK-sTw" data-ny-normal="Normal kayıt · 2.100 TL" data-ny-promo="Yılbaşına özel kaydol · 1.500 TL" style="display:inline-flex;min-height:44px;align-items:center">Güncel kayıt seçenekleri</a>
 
 ## 1. Oturum: Western Blot deneyini planlayın
 
@@ -65,4 +64,6 @@ Merve Koçoğlu ile protein verisini laboratuvar deneyinden başlayarak bilimsel
 
 ## Kayıt ve duyurular
 
-İki oturum için normal kayıt ücreti **2.100 TL**. [Normal kayıt bağlantısı](https://iyzi.link/AK-shA). Ödeme veya kayıt sorularınız için [WhatsApp’tan bize ulaşabilirsiniz](https://wa.me/905313780485).
+İki oturum için <strong data-ny-price data-ny-normal="2.100 TL" data-ny-promo="1.500 TL · Normal fiyat 2.100 TL">güncel kayıt ücreti</strong>. <a href="/yilbasi/" data-ny-payment data-ny-normal-url="https://iyzi.link/AK-shA" data-ny-promo-url="https://iyzi.link/AK-sTw" data-ny-normal="Normal kayıt bağlantısı" data-ny-promo="Yılbaşına özel kayıt bağlantısı">Güncel kayıt seçenekleri</a>. Ödeme veya kayıt sorularınız için [WhatsApp’tan bize ulaşabilirsiniz](https://wa.me/905313780485).
+
+<script src="/js/eres-yilbasi-fiyat.js" defer></script>

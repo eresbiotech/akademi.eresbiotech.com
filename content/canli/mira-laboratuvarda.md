@@ -15,8 +15,9 @@
 
 **16 Ocak 2027 Cumartesi · 11.00–17.00 (Türkiye saati) · Öğle molalı 6 kısa uygulama oturumu**
 
-<p style="margin:.65rem 0;"><strong>Kişi başı 2.850 TL</strong></p>
-<p style="margin:.4rem 0;"><a class="btn btn-primary" style="display:inline-flex;min-height:48px;align-items:center;background:#24634c;color:#fff;padding:.7rem 1.2rem;border-radius:9px;text-decoration:none;font-weight:700;" href="https://iyzi.link/AK91XQ">Atölyeye kaydol</a></p>
+<p style="margin:.65rem 0;"><strong data-ny-price data-ny-normal="Kişi başı 2.850 TL" data-ny-promo="Kişi başı 1.850 TL · Normal fiyat 2.850 TL">Güncel kayıt fiyatı</strong></p>
+<div data-ny-banner hidden style="background:#fff2e9;border:1px solid #b62a3c;padding:1rem;border-radius:12px;margin:1rem 0"><strong style="color:#a3192e">🎄 Yılbaşına özel kayıt · 1.850 TL</strong><p>31 Aralık 2026 saat 23.59’a kadar 1.000 TL avantaj. <a href="/yilbasi/" style="font-weight:800;color:#a3192e">Yeni yıl takvimini incele →</a></p></div>
+<p style="margin:.4rem 0;"><a class="btn btn-primary" style="display:inline-flex;min-height:48px;align-items:center;background:#24634c;color:#fff;padding:.7rem 1.2rem;border-radius:9px;text-decoration:none;font-weight:700;" href="/yilbasi/" data-ny-payment data-ny-normal-url="https://iyzi.link/AK91XQ" data-ny-promo-url="https://iyzi.link/AK-rzA" data-ny-normal="Atölyeye kaydol · 2.850 TL" data-ny-promo="Yılbaşına özel kaydol · 1.850 TL">Güncel kayıt seçenekleri</a></p>
 <p style="font-size:.85rem;color:#52645b;">Kredi kartına taksit imkânı; seçenekler kartınıza ve bankanıza göre değişebilir.</p>
 
 ## Bir sonuç çıktı. Peki ona güvenmek için neye bakardınız?
@@ -53,5 +54,7 @@ Yaşam bilimleri öğrencileri, yeni mezunlar ve laboratuvar çalışmalarına y
 
 Etkinlik bilgileri ve uygulamaya ilişkin hazırlıklar e-posta ile paylaşılacaktır.
 
-<p><strong>2.850 TL · 16 Ocak 2027 Cumartesi</strong></p>
-<p><a class="btn btn-primary" style="display:inline-flex;min-height:48px;align-items:center;background:#24634c;color:#fff;padding:.7rem 1.2rem;border-radius:9px;text-decoration:none;font-weight:700;" href="https://iyzi.link/AK91XQ">Atölyeye kaydol</a></p>
+<p><strong data-ny-price data-ny-normal="2.850 TL · 16 Ocak 2027 Cumartesi" data-ny-promo="1.850 TL · 16 Ocak 2027 Cumartesi">Kayıt · 16 Ocak 2027 Cumartesi</strong></p>
+<p><a class="btn btn-primary" style="display:inline-flex;min-height:48px;align-items:center;background:#24634c;color:#fff;padding:.7rem 1.2rem;border-radius:9px;text-decoration:none;font-weight:700;" href="/yilbasi/" data-ny-payment data-ny-normal-url="https://iyzi.link/AK91XQ" data-ny-promo-url="https://iyzi.link/AK-rzA" data-ny-normal="Atölyeye kaydol · 2.850 TL" data-ny-promo="Yılbaşına özel kaydol · 1.850 TL">Güncel kayıt seçenekleri</a></p>
+
+<script src="/js/eres-yilbasi-fiyat.js" defer></script>

@@ -24,8 +24,8 @@ dialog{border:1px solid #e1c89e;border-radius:22px;max-width:min(560px,calc(100%
 @media(max-width:850px){.locked-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.art{right:0;max-width:32%}.hero-content{max-width:78%}.title{font-size:21px}}
 @media(max-width:650px){main{padding:12px 12px 30px}.hero{padding:25px 20px 22px;min-height:275px;border-radius:22px}.hero-content{max-width:100%}.hero .desc{max-width:90%;font-size:15px}.art{max-width:25%;opacity:.28;bottom:5px}.f1,.f3{display:none}.hero .deal{font-size:12px;padding:9px 12px}.ho{margin-top:15px;font-size:18px}h1{max-width:84%;font-size:44px}.open-grid{grid-template-columns:1fr;gap:13px}.gift .title{min-height:0;font-size:24px}.cardbody{gap:7px;padding:14px}.locked-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.section-head{align-items:start}.section-head p{text-align:right;font-size:11px}.door{min-height:130px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-.preview select{background:#fff;border:1px solid #c5ab7a;border-radius:7px;padding:5px 8px;color:#17473a;font-size:12px}.tier-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tier{border:1px solid #e1d2b6;padding:11px;border-radius:12px;background:#fff9ea;min-width:0}.tier .price{font-size:26px}.tier .old{display:block;font-size:12px}.tier .meta{font-size:12px}.tier .adv{color:#a3192e;font-size:11px;font-weight:700}.gift-label{font-size:13px;color:#a3192e;font-weight:900;line-height:1.25;letter-spacing:.02em}.open-grid:has(> :only-child){grid-template-columns:minmax(0,620px);justify-content:center}.open-grid:has(> :only-child) .gift{width:100%}.open-grid:has(> :only-child) .title{min-height:0}</style></head><body>
-<main><noscript><p>Hediyenin güncel durumunu görmek için JavaScript’i etkinleştirin. <a href="/">ERES Akademi ana sayfası</a></p></noscript><nav aria-label="ERES Akademi navigasyon" style="margin:0 0 12px"><a href="/" style="color:#16473a;font-weight:750;text-decoration:none">← ERES Akademi ana sayfası</a></nav>
+.preview select{background:#fff;border:1px solid #c5ab7a;border-radius:7px;padding:5px 8px;color:#17473a;font-size:12px}.tier-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.tier{border:1px solid #e1d2b6;padding:11px;border-radius:12px;background:#fff9ea;min-width:0}.tier .price{font-size:26px}.tier .old{display:block;font-size:12px}.tier .meta{font-size:12px}.tier .adv{color:#a3192e;font-size:11px;font-weight:700}.gift-label{font-size:13px;color:#a3192e;font-weight:900;line-height:1.25;letter-spacing:.02em}.open-grid:has(> :only-child){grid-template-columns:minmax(0,620px);justify-content:center}.open-grid:has(> :only-child) .gift{width:100%}.open-grid:has(> :only-child) .title{min-height:0}.wait-box{grid-column:1/-1;background:#fff9ea;border:1px solid #e4c990;border-radius:18px;padding:24px;text-align:center;color:var(--green);width:100%}.wait-box strong{font:700 26px Georgia,serif}.countdown{font-size:clamp(19px,4vw,29px);font-weight:850;color:#a3192e;margin:12px 0;font-variant-numeric:tabular-nums}.door[type=button]:hover{box-shadow:0 5px 16px #87522633;border-color:#a3192e}.detail-link{color:#16473a;font-weight:800;text-underline-offset:3px;display:block;margin:12px 0}.facts{display:grid;grid-template-columns:minmax(95px,.4fr) minmax(0,1fr);gap:7px 12px;background:#f4ecd9;padding:12px;border-radius:10px;font-size:14px}.facts dt{font-weight:750}.facts dd{margin:0}dialog{max-height:90vh;overflow:auto}.modal-link+ .modal-link{margin-top:8px}</style></head><body>
+<main><noscript><p>Fırsatların güncel durumunu görmek için JavaScript’i etkinleştirin. <a href="/">ERES Akademi ana sayfası</a></p></noscript><nav aria-label="ERES Akademi navigasyon" style="margin:0 0 12px"><a href="/" style="color:#16473a;font-weight:750;text-decoration:none">← ERES Akademi ana sayfası</a></nav>
 <header class="hero"><div class="hero-content"><span class="brand">ERES Akademi</span><p class="ho">Ho ho ho! 🎅</p><h1>Yeni yılın<br>bilim hediyeleri</h1><p class="date">29 ARALIK – 7 OCAK · 10 SÜRPRİZ</p><p class="desc" id="hero-desc">Yeni yıla yeni araştırma becerileriyle girin. İlk üç hediyemiz şimdi açık; 31 Aralık gecesine kadar sizi bekliyor.</p><div class="deal" id="hero-deal">🎁 1.000 TL’ye varan avantaj · İlk 3 hediye</div></div>
 <span class="flake f1">❄</span><span class="flake f2">✳</span><span class="flake f3">❄</span>
 <svg class="art" viewBox="0 0 330 300" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -36,281 +36,198 @@ dialog{border:1px solid #e1c89e;border-radius:22px;max-width:min(560px,calc(100%
 <path d="M137 224Q165 237 196 219L197 237Q168 248 137 240Z" fill="#16473a"/><path d="M185 240L209 272L192 281L170 243" fill="#16473a"/><circle cx="164" cy="242" r="7" fill="#efc76b"/>
 <g transform="translate(20 222)"><rect x="0" y="8" rx="4" width="85" height="58" fill="#fff0cc"/><rect x="-4" y="0" rx="4" width="93" height="17" fill="#fff9e9"/><path d="M40 0H51V66H40" fill="#a3192e"/><path d="M46 0Q12 -24 14 -10Q16 4 46 0Q77 -24 76 -10Q74 4 46 0" stroke="#efcd8d" fill="none" stroke-width="5"/></g>
 <g transform="translate(245 236)"><rect width="61" height="42" rx="4" fill="#174b3a"/><rect y="-4" width="61" height="13" rx="3" fill="#2f7056"/><rect x="25" y="-4" width="10" height="46" fill="#e8c67b"/></g></svg></header>
-<section><div class="section-head"><h2>🎄 Açık hediyeler</h2><p id="open-count"></p></div><div class="open-grid" id="open-grid"></div></section>
+<section><div class="section-head"><h2>🎄 Açık fırsatlar</h2><p id="open-count"></p></div><div class="open-grid" id="open-grid"></div></section>
 <section id="upcoming"><div class="section-head"><h2>🎁 Takvimin diğer kapıları</h2><p>Her gün 10.00’da yeni sürpriz<br>Türkiye saati</p></div><div class="locked-grid" id="locked-grid"></div></section>
 <footer class="foot"><strong>ERES Akademi · Yeni yıl, yeni keşifler.</strong><br>Kayıtlar kontenjan durumuna bağlıdır. Sorularınız veya ödeme desteği için <a href="https://wa.me/905313780485" style="color:#16473a;font-weight:700">WhatsApp’tan bize yazabilirsiniz.</a></footer>
 </main>
 <dialog id="detail" aria-labelledby="detail-title"><button class="close" id="close" aria-label="Kapat">×</button><div id="detail-body"></div></dialog>
 <script>
-const SÜRPRİZLER = [
+const OFFERS=[
   {
-    gun: 1,
-    tarih: "29 Aralık",
-    acilisISO: "2026-12-29",
-    kapanisISO: "2026-12-31",
-    etiket: "MİRA: Laboratuvarda",
-    fiyatEski: "2.850 TL",
-    fiyatYeni: "1.850 TL",
-    fiyatOzel: "",
-    fiyatNot: "Kontenjanla sınırlı",
-    atolye: "16 Ocak",
-    baslik: "MİRA: Laboratuvarda · 16 Ocak",
-    metin: [
-      "16 Ocak'taki atölyede altı oturum boyunca laboratuvarın dilini birlikte kuruyoruz: örnekten veriye, veriden karara.",
-      "Küçük grupla çalışıyoruz; her adımda soru sorabiliyorsunuz.",
-      "İndirim 31 Aralık gecesine kadar geçerli."
+    "gun": 1,
+    "tarih": "29 Aralık",
+    "acilisISO": "2026-12-29",
+    "kapanisISO": "2026-12-31",
+    "etiket": "MİRA: Laboratuvarda",
+    "fiyatEski": "2.850 TL",
+    "fiyatYeni": "1.850 TL",
+    "fiyatOzel": "",
+    "fiyatNot": "Kontenjanla sınırlı",
+    "atolye": "16 Ocak · 11.00–17.00 TSİ",
+    "baslik": "MİRA: Laboratuvarda · 16 Ocak",
+    "metin": [
+      "Kurgusal bir araştırma laboratuvarına MİRA ile girin. Temsili PCR/RFLP, Western Blot ve akış sitometrisi çıktılarında yöntem ve kontrol kararlarını tartışın.",
+      "Öğle molalı 6 kısa uygulama oturumu."
     ],
-    birKelimede: "İçinde: indirim",
-    sure: "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
-    kisaSure: "31 Aralık'a kadar",
-    ctaEtiket: "Yerini ayır",
-    ctaUrl: "https://iyzi.link/AK-rzA"
+    "sure": "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
+    "kisaSure": "31 Aralık'a kadar",
+    "ctaEtiket": "Yerini ayır",
+    "ctaUrl": "https://iyzi.link/AK-rzA",
+    "gift": "YILBAŞINA ÖZEL FİYAT",
+    "details": [
+      [
+        "Eğitmen",
+        "Nilay Dursun"
+      ],
+      [
+        "Kimler için?",
+        "Yaşam bilimleri öğrencileri, yeni mezunlar ve laboratuvara yeni başlayan araştırmacılar."
+      ],
+      [
+        "Çıktı",
+        "Yöntem ve kontrol kararlarını içeren bir laboratuvar notu."
+      ]
+    ],
+    "detailUrl": "/canli/mira-laboratuvarda/"
   },
   {
-    gun: 2,
-    tarih: "30 Aralık",
-    acilisISO: "2026-12-29",
-    kapanisISO: "2026-12-31",
-    etiket: "Western Blot: Temel Prensiplerden Veri Analizine",
-    fiyatEski: "2.100 TL",
-    gift: "YILBAŞINA ÖZEL FİYAT",
-    fiyatYeni: "1.500 TL",
-    fiyatOzel: "",
-    fiyatNot: "Canlı, çevrim içi · iki oturum, tek kayıt",
-    atolye: "18 ve 22 Ocak",
-    baslik: "Western Blot: Temel Prensiplerden Veri Analizine · 18 ve 22 Ocak",
-    metin: [
-      "Küçük grupla çalışıyoruz; her adımda soru sorabiliyorsunuz.",
-      "Gerçek blot görüntüleri üzerinde ölçüm, normalizasyon ve veri yorumlama adımlarını birlikte uyguluyoruz.",
-      "Yılbaşına özel kayıt fiyatı 31 Aralık gecesine kadar geçerli."
+    "gun": 2,
+    "tarih": "30 Aralık",
+    "acilisISO": "2026-12-29",
+    "kapanisISO": "2026-12-31",
+    "etiket": "Western Blot: Temel Prensiplerden Veri Analizine",
+    "fiyatEski": "2.100 TL",
+    "gift": "YILBAŞINA ÖZEL FİYAT",
+    "fiyatYeni": "1.500 TL",
+    "fiyatOzel": "",
+    "fiyatNot": "Canlı, çevrim içi · iki oturum, tek kayıt",
+    "atolye": "18 ve 22 Ocak · 19.00–22.00 TSİ",
+    "baslik": "Western Blot: Temel Prensiplerden Veri Analizine · 18 ve 22 Ocak",
+    "metin": [
+      "Gerçek bir bilimsel yayının blot görüntülerini kullanarak deney planlamadan ölçüm, normalizasyon ve veri yorumlamaya ilerleyin.",
+      "İki canlı, çevrim içi oturum, aralar dahil toplam 6 saat; tek kayıt."
     ],
-    birKelimede: "İçinde: indirim",
-    sure: "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
-    kisaSure: "31 Aralık'a kadar",
-    ctaEtiket: "Yerini ayır",
-    ctaUrl: "https://iyzi.link/AK-sTw"
+    "sure": "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
+    "kisaSure": "31 Aralık'a kadar",
+    "ctaEtiket": "Yerini ayır",
+    "ctaUrl": "https://iyzi.link/AK-sTw",
+    "details": [
+      [
+        "Eğitmen",
+        "Merve Koçoğlu"
+      ],
+      [
+        "Kimler için?",
+        "Yaşam bilimleri öğrencileri, yeni mezunlar, laboratuvara yeni başlayan araştırmacılar."
+      ],
+      [
+        "Çıktı",
+        "Deney planı, Fiji ile bant ölçümü, normalize edilmiş tablo ve yorumlanmış grafik."
+      ]
+    ],
+    "detailUrl": "/canli/western-blot-veri-analizi/"
   },
   {
-    gun: 3,
-    tarih: "31 Aralık",
-    acilisISO: "2026-12-29",
-    kapanisISO: "2026-12-31",
-    etiket: "MİRA: İlaç Fabrikasında",
-    fiyatEski: "2.850 TL",
-    fiyatYeni: "1.850 TL",
-    fiyatOzel: "",
-    fiyatNot: "Kontenjanla sınırlı",
-    atolye: "13 Şubat",
-    baslik: "MİRA: İlaç Fabrikasında · 13 Şubat",
-    metin: [
-      "13 Şubat’taki atölyede bir ilaç fabrikasının GMP, kalite kontrol ve validasyon süreçlerini örnek vakalar üzerinden keşfediyoruz.",
-      "Küçük grupla çalışıyoruz; her adımda soru sorabiliyorsunuz.",
-      "İndirim 31 Aralık gecesine kadar geçerli."
+    "gun": 3,
+    "tarih": "31 Aralık",
+    "acilisISO": "2026-12-29",
+    "kapanisISO": "2026-12-31",
+    "etiket": "MİRA: Fabrikada",
+    "fiyatEski": "2.850 TL",
+    "fiyatYeni": "1.850 TL",
+    "fiyatOzel": "",
+    "fiyatNot": "Kontenjanla sınırlı",
+    "atolye": "13 Şubat · 11.00–17.00 TSİ",
+    "baslik": "MİRA: Fabrikada · 13 Şubat",
+    "metin": [
+      "MİRA ile kurgusal bir ilaç tesisinde üretimi büyütürken GMP, kalifikasyon, validasyon ve kalite kararlarını vaka üzerinden ele alın.",
+      "Öğle molalı 6 kısa uygulama oturumu."
     ],
-    birKelimede: "İçinde: indirim",
-    sure: "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
-    kisaSure: "31 Aralık'a kadar",
-    ctaEtiket: "Yerini ayır",
-    ctaUrl: "https://iyzi.link/AK-r9g"
+    "sure": "29–31 Aralık boyunca açık, 31 Aralık 23:59'da kapanıyor.",
+    "kisaSure": "31 Aralık'a kadar",
+    "ctaEtiket": "Yerini ayır",
+    "ctaUrl": "https://iyzi.link/AK-r9g",
+    "gift": "YILBAŞINA ÖZEL FİYAT",
+    "details": [
+      [
+        "Eğitmen",
+        "Nilay Dursun"
+      ],
+      [
+        "Kimler için?",
+        "Biyoteknolojik üretim ve kalite alanına ilgi duyan yaşam bilimleri öğrencileri ve yeni mezunlar."
+      ],
+      [
+        "Çıktı",
+        "Kalite kontrol noktalarını ve gereken kanıtları gösteren bir kontrol listesi."
+      ]
+    ],
+    "detailUrl": "/canli/mira-fabrikada/"
   },
-{
-  "gun": 4,
-  "tarih": "1 Ocak",
-  "etiket": "Tek Hücre RNA-Seq + R Programlama",
-  "baslik": "Tek Hücre RNA-Seq alana R Programlama hediye",
-  "gift": "R Programlama HEDİYE",
-  "tiers": [
-    {
-      "label": "Öğrenci",
-      "before": 8200,
-      "after": 4700
-    },
-    {
-      "label": "Profesyonel",
-      "before": 12200,
-      "after": 6700
-    }
-  ],
-  "metin": [
-    "Tek hücre RNA-seq çalışmalarınızda R temelinizi güçlendirin.",
-    "Tek Hücre RNA-Seq eğitimiyle birlikte R Programlama eğitimi hediye. Öğrenci için 3.500 TL, profesyonel için 5.500 TL değerinde."
-  ],
-  "fiyatNot": "İki eğitim, tek ücret",
-  "atolye": "Kendi hızınızda",
-  "acilisISO": "2027-01-01",
-  "kapanisISO": "2027-01-01",
-  "sure": "1 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 5,
-  "tarih": "2 Ocak",
-  "etiket": "Biyoinformatiğe Giriş",
-  "baslik": "Biyoinformatiğe Giriş · %30 indirim",
-  "tiers": [
-    {
-      "label": "Öğrenci",
-      "before": 2700,
-      "after": 1890
-    },
-    {
-      "label": "Profesyonel",
-      "before": 4700,
-      "after": 3290
-    }
-  ],
-  "gift": "%30 İNDİRİM",
-  "metin": [
-    "Biyoinformatiğe Giriş eğitiminde veritabanlarını, bilimsel araçları ve gerçek veriyle çalışma mantığını keşfedin.",
-    "Yalnızca bugün öğrenci ve profesyonel fiyatlarında %30 indirim."
-  ],
-  "fiyatNot": "Her iki fiyat seçeneğinde %30",
-  "atolye": "Kendi hızınızda",
-  "acilisISO": "2027-01-02",
-  "kapanisISO": "2027-01-02",
-  "sure": "2 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 6,
-  "tarih": "3 Ocak",
-  "etiket": "phyML Filogenetik + Temel Biyoinformatik Araçlar",
-  "baslik": "phyML Filogenetik alana Temel Biyoinformatik Araçlar hediye",
-  "gift": "Temel Biyoinformatik Araçlar HEDİYE",
-  "fiyatOzel": "Kayıt bilgileri için yazın",
-  "metin": [
-    "Filogenetik analizlere giderken biyoinformatik araçlarıyla ilgili temelinizi de güçlendirin.",
-    "phyML Filogenetik eğitimiyle Temel Biyoinformatik Araçlar eğitimi hediye."
-  ],
-  "fiyatNot": "İki eğitim, tek kayıt",
-  "atolye": "Kendi hızınızda",
-  "acilisISO": "2027-01-03",
-  "kapanisISO": "2027-01-03",
-  "sure": "3 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 7,
-  "tarih": "4 Ocak",
-  "etiket": "Yapısal Biyoinformatik + Giriş",
-  "baslik": "Yapısal Biyoinformatik alana Biyoinformatiğe Giriş hediye",
-  "gift": "Biyoinformatiğe Giriş HEDİYE",
-  "tiers": [
-    {
-      "label": "Öğrenci",
-      "before": 6900,
-      "after": 4200
-    },
-    {
-      "label": "Profesyonel",
-      "before": 10900,
-      "after": 6200
-    }
-  ],
-  "metin": [
-    "Protein modellemeye yeni başlayacaklar için birbirini tamamlayan iki eğitim.",
-    "Yapısal Biyoinformatik eğitimiyle Biyoinformatiğe Giriş eğitimini hediye ediyoruz. Öğrenci için 2.700 TL, profesyonel için 4.700 TL değerinde."
-  ],
-  "fiyatNot": "Uzmanlaşırken temelinizi de güçlendirin",
-  "atolye": "Kendi hızınızda",
-  "acilisISO": "2027-01-04",
-  "kapanisISO": "2027-01-04",
-  "sure": "4 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 8,
-  "tarih": "5 Ocak",
-  "etiket": "Mentörlü Biyoinformatik",
-  "baslik": "Mentörlü program · yeni dönem kaydı açıldı",
-  "fiyatEski": "15.000 TL",
-  "fiyatYeni": "11.000 TL",
-  "gift": "4.000 TL YENİ YIL HEDİYESİ",
-  "fiyatNot": "5 kişilik yeni dönem kontenjanı",
-  "atolye": "30 Ocak 2027",
-  "metin": [
-    "7 program, 5 saat bire bir mentörlük ve 2 yıl erişim.",
-    "Yeni dönem 30 Ocak 2027’de başlıyor. 5 Ocak günü 4.000 TL yeni yıl avantajıyla 11.000 TL."
-  ],
-  "acilisISO": "2027-01-05",
-  "kapanisISO": "2027-01-05",
-  "sure": "5 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 9,
-  "tarih": "6 Ocak",
-  "etiket": "Başlangıç Paketi",
-  "baslik": "Başlangıç Paketi · dört ders bir arada",
-  "fiyatEski": "12.300 TL",
-  "fiyatYeni": "5.800 TL",
-  "gift": "4 DERS BİR ARADA",
-  "fiyatNot": "Tek pakette dört ders",
-  "atolye": "Kendi hızınızda",
-  "metin": [
-    "Yeni araştırma becerilerinizi dört dersi bir araya getiren Başlangıç Paketi ile geliştirin.",
-    "12.300 TL yerine 5.800 TL."
-  ],
-  "acilisISO": "2027-01-06",
-  "kapanisISO": "2027-01-06",
-  "sure": "6 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-},
-{
-  "gun": 10,
-  "tarih": "7 Ocak",
-  "etiket": "Veri Analizi Paketi + 2 saat mentörlük",
-  "baslik": "Veri Analizi Paketi alana 2 saat canlı mentörlük hediye",
-  "gift": "2 SAAT CANLI MENTÖRLÜK HEDİYE",
-  "tiers": [
-    {
-      "label": "Öğrenci",
-      "after": 5200
-    },
-    {
-      "label": "Profesyonel",
-      "after": 8200
-    }
-  ],
-  "fiyatNot": "R ve Tek Hücre RNA-Seq pakette",
-  "atolye": "Kendi hızınızda + canlı destek",
-  "metin": [
-    "R Programlama ve Tek Hücre RNA-Seq içeren Veri Analizi Paketi ile öğrenin, iki saatlik bire bir canlı mentörlükte araştırma sorularınızı birlikte değerlendirin.",
-    "Takvimin son gününe özel 2 saat canlı mentörlük hediyesi."
-  ],
-  "acilisISO": "2027-01-07",
-  "kapanisISO": "2027-01-07",
-  "sure": "7 Ocak günü 10.00–23.59 (Türkiye saati).",
-  "ctaUrl": "",
-  "ctaEtiket": "Yerini ayır"
-}
+  {
+    "gun": 4,
+    "tarih": "1 Ocak",
+    "acilisISO": "2027-01-01",
+    "kapanisISO": "2027-01-01",
+    "locked": true
+  },
+  {
+    "gun": 5,
+    "tarih": "2 Ocak",
+    "acilisISO": "2027-01-02",
+    "kapanisISO": "2027-01-02",
+    "locked": true
+  },
+  {
+    "gun": 6,
+    "tarih": "3 Ocak",
+    "acilisISO": "2027-01-03",
+    "kapanisISO": "2027-01-03",
+    "locked": true
+  },
+  {
+    "gun": 7,
+    "tarih": "4 Ocak",
+    "acilisISO": "2027-01-04",
+    "kapanisISO": "2027-01-04",
+    "locked": true
+  },
+  {
+    "gun": 8,
+    "tarih": "5 Ocak",
+    "acilisISO": "2027-01-05",
+    "kapanisISO": "2027-01-05",
+    "locked": true
+  },
+  {
+    "gun": 9,
+    "tarih": "6 Ocak",
+    "acilisISO": "2027-01-06",
+    "kapanisISO": "2027-01-06",
+    "locked": true
+  },
+  {
+    "gun": 10,
+    "tarih": "7 Ocak",
+    "acilisISO": "2027-01-07",
+    "kapanisISO": "2027-01-07",
+    "locked": true
+  }
 ];
-const current=new Date();
-function nowTR(date){const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(date).filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day+"T"+p.hour+":"+p.minute}
-let today=nowTR(current);
-function state(x,t=today){const opens=x.acilisISO+(x.gun<=3?"T00:00":"T10:00");const closes=x.kapanisISO+"T23:59";return t<opens?"future":t>closes?"expired":"open"}
-function amount(v){return Number(String(v).replace(/[^0-9]/g,""))}
-function savings(x){if(x.tiers){const v=x.tiers.filter(t=>typeof t.before==="number"&&t.before>t.after).map(t=>({diff:t.before-t.after,pct:Math.round((t.before-t.after)/t.before*100)}));return v.sort((a,b)=>b.diff-a.diff)[0]||null}const a=amount(x.fiyatEski),b=amount(x.fiyatYeni);return a>b&&b>0?{diff:a-b,pct:Math.round((a-b)/a*100)}:null}
-const tr=n=>n.toLocaleString("tr-TR")+" TL";
+const grid=document.querySelector("#open-grid"),locked=document.querySelector("#locked-grid"),detail=document.querySelector("#detail"),body=document.querySelector("#detail-body");
+const nowTR=date=>{const p=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(date).filter(x=>x.type!=="literal").map(x=>[x.type,x.value]));return p.year+"-"+p.month+"-"+p.day+"T"+p.hour+":"+p.minute};
+let today=nowTR(new Date()),last=null,fetching=false,nextRetry=0;
+function state(x,t=today){let o=x.acilisISO+(x.gun<=3?"T00:00":"T10:00");return t<o?"future":t>x.kapanisISO+"T23:59"?"expired":"open"}
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const day=x=>x.gun<=3?"29–31 Aralık":x.tarih;
-function price(x){if(x.tiers){return '<div class="tier-list">'+x.tiers.map(t=>'<div class="tier"><div class="meta">'+esc(t.label)+'</div>'+(t.before?'<span class="old">'+tr(t.before)+'</span>':'')+'<div class="price">'+tr(t.after)+'</div>'+(t.before?'<div class="adv">'+tr(t.before-t.after)+' avantaj</div>':'')+'</div>').join("")+'</div>'}return x.fiyatYeni?'<div class="prices">'+(x.fiyatEski?'<span class="old">'+esc(x.fiyatEski)+'</span>':'')+'<span class="price">'+esc(x.fiyatYeni)+'</span></div>':'<div class="special">'+esc(x.fiyatOzel)+'</div>'}
-function badge(x){const s=savings(x);const gift=x.gift?'<div class="gift-label">🎁 '+esc(x.gift)+'</div>':'';return gift+(s?'<div class="saving"><strong>'+tr(s.diff)+(x.tiers?'’YE VARAN':'')+' AVANTAJ</strong>'+(x.tiers?'':'<span>%'+s.pct+' indirim</span>')+'</div>':'')}
-const grid=document.querySelector("#open-grid"),locked=document.querySelector("#locked-grid"),detail=document.querySelector("#detail");
-let last=null;function render(){let n=0;grid.innerHTML="";locked.innerHTML="";const active=SÜRPRİZLER.filter(x=>state(x)==="open");const first=active.some(x=>x.gun<=3);document.querySelector("#hero-desc").textContent=first?"Yeni yıla yeni araştırma becerileriyle girin. İlk üç hediyemiz şimdi açık; 31 Aralık gecesine kadar sizi bekliyor.":(today>"2027-01-07T23:59"?"Yeni yıl hediye takvimimiz tamamlandı. İlginize teşekkür ederiz.":"Yeni yıla yeni araştırma becerileriyle girin. Takvimde yeni sürprizler her gün saat 10.00’da açılıyor.");document.querySelector("#hero-deal").textContent=first?"🎁 1.000 TL’ye varan avantaj · İlk 3 hediye":active.length?"🎁 Bugünün yeni yıl hediyesi açık!":"🎁 Yeni yıl hediye takvimi";
-for(const x of SÜRPRİZLER){const st=state(x);
-if(st==="open"){n++;const el=document.createElement("button");el.className="gift gift-open";el.type="button";el.innerHTML='<div class="ribbon '+(x.gun%2?"red":"")+'"><span>HEDİYE '+String(x.gun).padStart(2,"0")+'</span><span class="gift-symbol">🎁</span><span>'+esc(day(x))+'</span></div><div class="cardbody">'+badge(x)+'<h3 class="title">'+esc(x.etiket)+'</h3><p class="meta">'+esc(x.atolye)+'</p>'+price(x)+'<p class="smallnote">'+esc(x.fiyatNot)+'</p><span class="cta-look">Hediyeni aç →</span><p class="deadline">'+(x.gun<=3?"31 Aralık · 23.59’a kadar":"Bugün açık")+'</p></div>';el.onclick=()=>openDetail(x,el);grid.appendChild(el)}
-else{const d=document.createElement("div");d.className="door"+(st==="expired"?" expired":"");d.innerHTML='<span class="day">'+esc(x.tarih)+'</span><span class="num">'+String(x.gun).padStart(2,"0")+'</span><span class="icon">'+(st==="expired"?"✓":"🎁")+'</span><small>'+(st==="expired"?"Kapandı":"10.00’da açılır")+'</small>';locked.appendChild(d)}
-}
-document.querySelector("#open-count").textContent=n+" hediye açık";
-if(!n)grid.textContent=today>"2027-01-07T23:59"?"Yeni yıl takvimimiz tamamlandı. Güncel eğitimleri ana sayfadan inceleyebilirsiniz.":"Şu anda açık hediye yok. Takvime göz atın.";}
-render();setInterval(()=>{const t=nowTR(new Date());const changed=SÜRPRİZLER.some(x=>state(x,t)!==state(x,today));today=t;if(changed){if(detail.open)detail.close();render()}},15000);
-function openDetail(x,el){today=nowTR(new Date());if(state(x)!=="open"){render();return}last=el;const verified=/^https:\/\/iyzi\.link\/[A-Za-z0-9_-]+$/.test(x.ctaUrl);document.querySelector("#detail-body").innerHTML='<span class="brand" style="color:#a3192e">HEDİYE '+String(x.gun).padStart(2,"0")+'</span><h2 id="detail-title">'+esc(x.baslik)+'</h2>'+badge(x)+price(x)+'<p class="meta">'+esc(x.atolye)+' · '+esc(x.fiyatNot)+'</p>'+x.metin.map(t=>'<p>'+esc(t)+'</p>').join("")+'<p class="modal-note">'+esc(x.sure)+'</p>'+(verified?'<a class="modal-link" href="'+esc(x.ctaUrl)+'" target="_blank" rel="noopener noreferrer">Bu fiyattan yerini ayır →</a>':'<a class="modal-link" href="https://wa.me/905313780485?text='+encodeURIComponent("Merhaba ERES Akademi, "+x.tarih+" yeni yıl hediyesi ("+x.etiket+") hakkında kayıt bilgisi almak istiyorum.")+'" target="_blank" rel="noopener noreferrer">Kayıt için bize yazın →</a>');detail.showModal()}
+const tr=n=>Number(n).toLocaleString("tr-TR")+" TL";const amount=v=>Number(String(v).replace(/[^0-9]/g,""));const day=x=>x.gun<=3?"29–31 Aralık":x.tarih;
+function savings(x){if(x.tiers){let d=x.tiers.filter(t=>typeof t.before==="number"&&t.before>t.after).map(t=>t.before-t.after);return d.length?Math.max(...d):0}let a=amount(x.fiyatEski),b=amount(x.fiyatYeni);return a>b&&b>0?a-b:0}
+function price(x){if(x.tiers){return '<div class="tier-list">'+x.tiers.map(t=>'<div class="tier"><div class="meta">'+esc(t.label)+'</div>'+(t.before?'<span class="old">'+tr(t.before)+'</span>':'')+'<div class="price">'+tr(t.after)+'</div>'+(t.before&&t.before>t.after?'<div class="adv">'+tr(t.before-t.after)+' ek avantaj</div>':'')+'</div>').join("")+'</div>'}return x.fiyatYeni?'<div class="prices">'+(x.fiyatEski?'<span class="old">'+esc(x.fiyatEski)+'</span>':'')+'<span class="price">'+esc(x.fiyatYeni)+'</span></div>':'<div class="special">'+esc(x.fiyatOzel||"Ayrıntılar hazırlanıyor")+'</div>'}
+function badge(x){const s=savings(x);return (x.gift?'<div class="gift-label">🎁 '+esc(x.gift)+'</div>':'')+(s?'<div class="saving"><strong>'+tr(s)+(x.tiers?'’YE VARAN':'')+' AVANTAJ</strong></div>':'')}
+function track(event,x,category){const payload={event:"eres_yilbasi_"+event,door:x.gun,date:x.acilisISO,category:category||""};window.dataLayer=window.dataLayer||[];window.dataLayer.push(payload);window.dispatchEvent(new CustomEvent("eres:campaign",{detail:payload}));}
+function wa(text){return "https://wa.me/905313780485?text="+encodeURIComponent(text)}
+function safeCheckout(u){return /^https:\/\/iyzi\.link\/[A-Za-z0-9_-]+$/.test(u||"")||/^https:\/\/kampus\.eresbiotech\.com\/order\?link=[A-Za-z0-9]+&pricing_plan=[A-Za-z0-9]+$/.test(u||"")}
+function checkout(x,url,label,category){if(!safeCheckout(url))return "";return '<a class="modal-link" data-checkout="'+esc(category||"genel")+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(label)+' →</a>'}
+function remind(x){return wa("Merhaba ERES Akademi, "+x.tarih+" saat 10.00’da açılacak yeni yıl sürprizi için bir kez hatırlatma almak istiyorum.")}
+function countdown(x){const end=Date.parse(x.acilisISO+"T10:00:00+03:00");const d=Math.max(0,Math.ceil((end-Date.now())/1000));return Math.floor(d/86400)+" gün "+String(Math.floor(d/3600)%24).padStart(2,"0")+" sa "+String(Math.floor(d/60)%60).padStart(2,"0")+" dk "+String(d%60).padStart(2,"0")+" sn"}
+function updateCountdown(){document.querySelectorAll("[data-countdown]").forEach(e=>{const x=OFFERS.find(a=>a.gun===Number(e.dataset.countdown));if(x)e.textContent=countdown(x)})}
+function pendingCard(x){return '<div class="wait-box"><strong>🎁 Bugünün sürprizi hazırlanıyor</strong><p>Birazdan ayrıntılar burada. Yardım ya da kayıt bilgisi için bize ulaşın.</p><a class="modal-link" href="'+esc(wa("Merhaba ERES Akademi, "+x.tarih+" yılbaşı sürprizi hakkında bilgi almak istiyorum."))+'">WhatsApp’tan yazın →</a></div>'}
+function render(){grid.innerHTML="";locked.innerHTML="";const active=OFFERS.filter(x=>state(x)==="open"),first=active.some(x=>x.gun<=3),next=OFFERS.find(x=>state(x)==="future"),closed=today>"2027-01-07T23:59";document.querySelector("#hero-desc").textContent=first?"Yeni yıla yeni araştırma becerileriyle girin. İlk üç fırsat 31 Aralık gecesine kadar açık.":closed?"Yeni yıl takvimimiz tamamlandı. İlginize teşekkür ederiz.":"Her gün yeni bir bilimsel eğitim fırsatı, Türkiye saatiyle 10.00’da açılıyor.";document.querySelector("#hero-deal").textContent=first?"🎁 1.000 TL’ye varan avantaj · İlk 3 fırsat":active.length?"🎁 Bugünün yeni yıl sürprizi":closed?"🎁 Yeni yıl takvimi tamamlandı":"🎁 Bir sonraki sürpriz çok yakında";
+for(const x of OFFERS){const st=state(x);if(st==="open"){if(x.locked){grid.insertAdjacentHTML("beforeend",pendingCard(x));continue}const el=document.createElement("button");el.className="gift gift-open";el.type="button";el.innerHTML='<div class="ribbon '+(x.gun%2?"red":"")+'"><span>SÜRPRİZ '+String(x.gun).padStart(2,"0")+'</span><span class="gift-symbol">🎁</span><span>'+esc(day(x))+'</span></div><div class="cardbody">'+badge(x)+'<h3 class="title">'+esc(x.etiket)+'</h3><p class="meta">'+esc(x.atolye)+'</p>'+price(x)+'<p class="smallnote">'+esc(x.fiyatNot)+'</p><span class="cta-look">Fiyatı ve içeriği gör →</span><p class="deadline">'+(x.gun<=3?"31 Aralık · 23.59’a kadar":"Bugün 23.59’a kadar")+'</p></div>';el.onclick=()=>openDetail(x,el);grid.appendChild(el)}
+else{const d=document.createElement(st==="future"?"button":"div");d.className="door"+(st==="expired"?" expired":"");if(st==="future"){d.type="button";d.onclick=()=>openFuture(x,d);d.setAttribute("aria-label",x.tarih+" sürprizi, açılış bilgisi")}d.innerHTML='<span class="day">'+esc(x.tarih)+'</span><span class="num">'+String(x.gun).padStart(2,"0")+'</span><span class="icon">'+(st==="expired"?"✓":"🎁")+'</span><small>'+(st==="expired"?"Kapandı":"10.00’da açılır · İncele")+'</small>';locked.appendChild(d)}}
+document.querySelector("#open-count").textContent=active.filter(x=>!x.locked).length+" fırsat açık";if(!active.length){grid.innerHTML=next?'<div class="wait-box"><strong>🎅 Sıradaki sürpriz: '+esc(next.tarih)+' saat 10.00</strong><div class="countdown" data-countdown="'+next.gun+'"></div><p>Yeni yılın sıradaki kapısını kaçırmayın!</p><a class="modal-link" href="'+esc(remind(next))+'" target="_blank" rel="noopener noreferrer">Açılınca bana haber ver →</a></div>':'<div class="wait-box"><strong>Yeni yıl takvimimiz tamamlandı.</strong><p>Güncel eğitimlerimizi keşfetmeye devam edin.</p><a class="modal-link" href="/">ERES Akademi’ye dön →</a></div>'}updateCountdown()}
+function openFuture(x,el){if(state(x)!=="future"){render();return}last=el;body.innerHTML='<span class="brand" style="color:#a3192e">SÜRPRİZ '+String(x.gun).padStart(2,"0")+'</span><h2 id="detail-title">'+esc(x.tarih)+' saat 10.00’da açılıyor!</h2><p>Kapının arkasındaki bilimsel fırsat henüz sürpriz.</p><div class="countdown" data-countdown="'+x.gun+'"></div><a class="modal-link" id="remind-link" href="'+esc(remind(x))+'" target="_blank" rel="noopener noreferrer">Açılınca bana haber ver →</a><p class="modal-note">WhatsApp üzerinden tek seferlik hatırlatma talebinizi bize iletebilirsiniz; mesajı sizin göndermeniz gerekir.</p>';body.querySelector("#remind-link").onclick=()=>track("reminder_request",x);detail.showModal();updateCountdown();track("locked_open",x)}
+function openDetail(x,el){today=nowTR(new Date());if(state(x)!=="open"||x.locked){render();return}last=el;const links=x.tiers?x.tiers.map(t=>checkout(x,t.url,t.label+" · "+tr(t.after)+" — kayıt",t.label)).join(""):checkout(x,x.ctaUrl,"Bu fiyattan yerini ayır","genel");const more=x.detailUrl&&/^\/[A-Za-z0-9/_-]+$/.test(x.detailUrl)?'<a class="detail-link" href="'+esc(x.detailUrl)+'">Eğitim içeriğini ayrıntılı incele →</a>':'';body.innerHTML='<span class="brand" style="color:#a3192e">SÜRPRİZ '+String(x.gun).padStart(2,"0")+'</span><h2 id="detail-title">'+esc(x.baslik)+'</h2>'+badge(x)+price(x)+'<p class="meta">'+esc(x.atolye)+' · '+esc(x.fiyatNot)+'</p>'+x.metin.map(t=>'<p>'+esc(t)+'</p>').join("")+(Array.isArray(x.details)?'<dl class="facts">'+x.details.map(d=>'<dt>'+esc(d[0])+'</dt><dd>'+esc(d[1])+'</dd>').join("")+'</dl>':'')+more+'<p class="modal-note">'+esc(x.sure)+'</p>'+ (links||'<a class="modal-link" href="'+esc(wa("Merhaba ERES Akademi, "+x.tarih+" yeni yıl sürprizi ("+x.etiket+") hakkında kayıt bilgisi almak istiyorum."))+'">Kayıt için bize yazın →</a>');body.querySelectorAll("[data-checkout]").forEach(a=>a.onclick=e=>{today=nowTR(new Date());if(state(x)!=="open"){e.preventDefault();detail.close();render();return}track("checkout_click",x,a.dataset.checkout)});detail.showModal();track("door_open",x)}
+async function fetchOffer(){const x=OFFERS.find(a=>a.locked&&state(a)==="open");if(!x||fetching||Date.now()<nextRetry)return;fetching=true;nextRetry=Date.now()+30000;try{const r=await fetch("/yilbasi/gunler/"+x.acilisISO+".json",{cache:"no-store"});if(!r.ok)return;const a=await r.json();if(a.gun!==x.gun||a.acilisISO!==x.acilisISO||a.kapanisISO!==x.kapanisISO||typeof a.etiket!=="string"||!Array.isArray(a.metin))return;Object.assign(x,a,{locked:false});if(detail.open)detail.close();render()}catch{}finally{fetching=false}}
+render();fetchOffer();setInterval(()=>{const t=nowTR(new Date());const changed=OFFERS.some(x=>state(x,t)!==state(x,today));today=t;if(changed){if(detail.open)detail.close();render()}fetchOffer();updateCountdown()},1000);
 document.querySelector("#close").onclick=()=>detail.close();detail.addEventListener("close",()=>last?.focus());detail.addEventListener("click",e=>{if(e.target===detail){const r=detail.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)detail.close()}});
 </script></body></html>
