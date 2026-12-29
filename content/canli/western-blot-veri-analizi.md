@@ -16,7 +16,12 @@ Bir proteinin düzeyinde gerçekten değişiklik var mı? Genin silindiğini gö
 
 **18 Ocak Pazartesi ve 22 Ocak Cuma 2027 · 19.00–22.00 (TSİ) · Canlı, çevrim içi · Toplam 6 saat (aralar dahil)**
 
-**Kayıt bilgileri yakında.** [Yeni etkinliklerden haberdar olun](/canli/#etkinlik-duyurulari).
+**Normal kayıt ücreti: 2.100 TL (iki oturum için).**
+
+<div id="western-yilbasi" hidden style="background:#fff2e9;border:1px solid #b62a3c;padding:1rem;border-radius:12px;margin:1rem 0"><strong style="color:#a3192e">🎁 Yılbaşı hediyesi · 1.500 TL</strong><p>31 Aralık 2026 saat 23.59’a kadar 600 TL avantaj. <a href="/yilbasi/" style="font-weight:800;color:#a3192e">Yılbaşı hediyesini aç →</a></p></div>
+<script>(function(){var e=document.getElementById("western-yilbasi");function update(){var p=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Istanbul",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()),v={};p.forEach(function(x){v[x.type]=x.value});var d=v.year+"-"+v.month+"-"+v.day;e.hidden=d<"2026-12-29"||d>"2026-12-31"}update();setInterval(update,60000)})();</script>
+
+<a class="btn btn-primary" href="https://iyzi.link/AK-shA" style="display:inline-flex;min-height:44px;align-items:center">Normal kayıt · 2.100 TL</a>
 
 ## 1. Oturum: Western Blot deneyini planlayın
 
@@ -60,4 +65,4 @@ Merve Koçoğlu ile protein verisini laboratuvar deneyinden başlayarak bilimsel
 
 ## Kayıt ve duyurular
 
-Kayıt koşulları ve ücret bilgisi yakında açıklanacak. [Etkinlik duyurularına abone olun](/canli/#etkinlik-duyurulari).
+İki oturum için normal kayıt ücreti **2.100 TL**. [Normal kayıt bağlantısı](https://iyzi.link/AK-shA). Ödeme veya kayıt sorularınız için [WhatsApp’tan bize ulaşabilirsiniz](https://wa.me/905313780485).
