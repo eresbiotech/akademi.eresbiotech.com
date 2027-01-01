@@ -1,0 +1,30 @@
+{
+  "gun": 4,
+  "tarih": "1 Ocak",
+  "acilisISO": "2027-01-01",
+  "kapanisISO": "2027-01-01",
+  "etiket": "Tek Hücre RNA-Seq + R Programlama",
+  "baslik": "Tek Hücre RNA-Seq eğitimine R Programlama hediye",
+  "gift": "R Programlama hediye",
+  "tiers": [
+    {
+      "label": "Öğrenci",
+      "before": 5200,
+      "after": 4700
+    },
+    {
+      "label": "Profesyonel",
+      "before": 8200,
+      "after": 6700
+    }
+  ],
+  "metin": [
+    "Tek hücre RNA-seq verilerini R ile analiz etmeyi öğrenin. Seurat ile kalite kontrolü, kümeleme, hücre tiplerinin yorumlanması ve veri görselleştirme üzerine uygulamalar yapın.",
+    "R Programlama eğitimiyle analizlerinizin temelini güçlendirin. İki eğitim de kendi hızınızda ilerleyebileceğiniz dijital programlardır.",
+    "İki eğitimin tekil fiyat toplamı öğrenci için 8.200 TL, profesyonel için 12.200 TL. Normal Veri Analizi Paketi fiyatına göre bugün 500 TL / 1.500 TL ek avantaj."
+  ],
+  "fiyatNot": "Kendi hızınızda · iki eğitim · WhatsApp kayıt desteği",
+  "atolye": "Dijital eğitim",
+  "sure": "1 Ocak 10.00–23.59 TSİ",
+  "detailUrl": "/program-paketleri/"
+}
