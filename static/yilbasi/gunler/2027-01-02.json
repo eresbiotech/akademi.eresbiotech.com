@@ -1,0 +1,30 @@
+{
+  "gun": 5,
+  "tarih": "2 Ocak",
+  "acilisISO": "2027-01-02",
+  "kapanisISO": "2027-01-02",
+  "etiket": "Biyoinformatiğe Giriş ve Büyük Veri",
+  "baslik": "Biyoinformatiğe Giriş ve Büyük Veri eğitiminde %30 indirim",
+  "gift": "%30 indirim",
+  "tiers": [
+    {
+      "label": "Öğrenci",
+      "before": 2700,
+      "after": 1890
+    },
+    {
+      "label": "Profesyonel",
+      "before": 4700,
+      "after": 3290
+    }
+  ],
+  "metin": [
+    "Biyoinformatiğe nereden başlayacağınızı merak ediyorsanız gerçek biyolojik verilerle ilk adımlarınızı atın. NCBI kayıtlarını okuyun, BLAST ile DNA dizilerini karşılaştırın ve sonuçların anlamını öğrenin.",
+    "GEO2R ile gen ekspresyon verisine ilk bakışınızı yapın. Eğitim videolu, kendi hızınızda ve kodlama deneyimi gerektirmeyen bir başlangıç rotasıdır.",
+    "Bugünkü kampanya fiyatıyla kayıt için bu penceredeki WhatsApp kayıt desteği bağlantısını kullanın. Eğitim detay sayfası normal liste fiyatlarını gösterir."
+  ],
+  "fiyatNot": "Kendi hızınızda · video ve uygulamalar · kampanya kaydı WhatsApp üzerinden",
+  "atolye": "Dijital eğitim",
+  "sure": "2 Ocak 10.00–23.59 TSİ",
+  "detailUrl": "/post/biyoinformatik-giris-egitim-buyuk-veri-kurs/"
+}
